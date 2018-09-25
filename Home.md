@@ -1,0 +1,40 @@
+# BarnOwl: better support for Twitter than HootSuite
+BarnOwl began as a [Twitter rant](https://twitter.com/rsnbrgr/status/1044359119610634241) after the author purchased a $760 Linus laptop just to teach "a thing or two" to the programmers behind the for-profit "HootSuite" application.  The author is an old mainframe analyst who believes HootSuite "make[s its] customers type & mouseclick to the point of tedium so their bosses can see them 'working' all the time."  This project will "tackle the tedium," "add functionality," and "remove arbitrary limitations" found in HootSuite.
+
+Ultimately, BarnOwl exists to encourage HootSuite to incorporate its ideologies into their product line.  The author himself will use BarnOwl to support various Twitter accounts under his control, plus an account to which he contributes.
+
+## Fundamental difference between the two
+HootSuite falls into the "software as a service" category: it exists online using a web-based or app-based user interface.  They do all the administrative work in the cloud and you play only the role of a user.  BarnOwl, on the other hand, operates from a server under your control.  You play the roles of both its administrator and user.
+
+## What separates BarnOwl from HootSuite
+Again, BarnOwl exists to show the HootSuite team how to provide more specific and more robust support for Twitter.
+
+### No arbitrary limits
+HootSuite limits the number of _personas_ based on your subscription level.  This translates to a finite limit of Twitter _personas_.  BarnOwl has no such limits.
+
+Paying subscribers can upload at most 350 tweets at a time to HootSuite.  BarnOwl has no such limits to the number of tweets you create.
+
+HootSuite requires a specific date/time for a tweet if it won't go out immediately.  BarnOwl offers robust options for any number of accounts to issue any number of tweets scheduled by:
+* specific year/month/date/hour/minute
+* daily at given time(s), tweeted in order or picked at random
+* day(s) of the week at given time(s), tweeted in order or picked at random
+* day(s) of the month at given time(s), tweeted in order or picked at random
+* date(s) of the year at given time(s), tweeted in order or picked at random
+This means any given Twitter _persona_ can issue two tweets daily at 1am & 1pm; and a tweet every Monday at 4:17pm; and a tweet every 15th of the month at 1:29am; and a tweet every October 4th at 3:00pm; and a tweet on 25 September 2021 at a default time.
+
+### Robust defaults
+HootSuite assumes many defaults.  BarnOwl lets you tailor the defaults for each account if you wish, with granular defaults for each _type_ of tweet: daily, each day of the week, each day of the month, etc.
+
+### Prepend & append default text to a tweet
+HootSuite doesn't let you change a portion of text across multiple tweets.  BarnOwl lets you prepend & append the text of your choice to each tweet.  This means you can:
+* create a tweet saying "enjoy your day!"
+* prepend "From all of us, to all of you,"
+* append "BarnOwl makes it happen"
+and the tweet will read "From all of us, to all of you, enjoy your day! BarnOwl makes it happen"
+
+Prepend & append is _granular_.  You can specify different text for each account, and for your daily tweets, and for your day-of-the-week tweets, and for your...
+
+Prepend & append is _smart_.  You can specify long, medium, and short versions of text.  BarnOwl will construct the tweet to keep it within Twitter's length limit.
+
+### "Unlike" tweets after a given time
+HootSuite doesn't "unlike" tweets after a given time.  BarnOwl can place a lifespan on your likes if you so choose.  It will check each Twitter _persona_ daily (at a time you can specify) and undo any likes older than NNN days.
