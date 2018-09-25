@@ -4,7 +4,9 @@ BarnOwl began as a [Twitter rant](https://twitter.com/rsnbrgr/status/10443591196
 Ultimately, BarnOwl exists to encourage HootSuite to incorporate its ideologies into their product line.  The author himself will use BarnOwl to support various Twitter accounts under his control, plus an account for which he contributes.
 
 ## Fundamental difference between the two
-HootSuite falls into the "software as a service" category: it exists online using a web-based or app-based user interface.  They do all the administrative work in the cloud and you play only the role of a user.  BarnOwl, on the other hand, operates from a server under your control.  You play the roles of both its administrator and user.
+HootSuite falls into the "software as a service" category: it exists online using a web-based or app-based user interface.  They do all the administrative work in the cloud and you play only the role of a user.
+
+BarnOwl, on the other hand, operates from a server under your control.  You play the roles of both its administrator and user.
 
 ## What separates BarnOwl from HootSuite
 Again, BarnOwl exists to show the HootSuite team how to provide more specific and more robust support for Twitter.
