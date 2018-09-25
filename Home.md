@@ -20,6 +20,7 @@ HootSuite requires a specific date/time for a tweet if it won't go out immediate
 * day(s) of the week at given time(s), tweeted in order or picked at random
 * day(s) of the month at given time(s), tweeted in order or picked at random
 * date(s) of the year at given time(s), tweeted in order or picked at random
+
 This means any given Twitter _persona_ can issue two tweets daily at 1am & 1pm; and a tweet every Monday at 4:17pm; and a tweet every 15th of the month at 1:29am; and a tweet every October 4th at 3:00pm; and a tweet on 25 September 2021 at a default time.
 
 ### Robust defaults
