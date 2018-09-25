@@ -15,16 +15,16 @@ HootSuite limits the number of _personas_ based on your subscription level.  Thi
 Paying subscribers can upload at most 350 tweets at a time to HootSuite.  BarnOwl has no such limits to the number of tweets you create.
 
 HootSuite requires a specific date/time for a tweet if it won't go out immediately.  BarnOwl offers robust options for any number of accounts to issue any number of tweets scheduled by:
-* specific year/month/date/hour/minute
+* specific year/month/date, at a specific hour/min or at a default time
 * daily at given time(s), tweeted in order or picked at random
 * day(s) of the week at given time(s), tweeted in order or picked at random
 * day(s) of the month at given time(s), tweeted in order or picked at random
 * date(s) of the year at given time(s), tweeted in order or picked at random
 
-This means any given Twitter _persona_ can issue two tweets daily at 1am & 1pm; and a tweet every Monday at 4:17pm; and a tweet every 15th of the month at 1:29am; and a tweet every October 4th at 3:00pm; and a tweet on 25 September 2021 at a default time.
+This means any given Twitter _persona_ can issue two tweets daily; and a tweet every Monday; and three tweets every 15th of the month; and a tweet every October 4th; and a tweet on 25 September 2021.
 
 ### Robust defaults
-HootSuite assumes many defaults.  BarnOwl lets you tailor the defaults for each account if you wish, with granular defaults for each _type_ of tweet: daily, each day of the week, each day of the month, etc.
+HootSuite assumes many defaults.  BarnOwl lets you tailor the defaults for each account if you wish, with granular defaults for each _type_ of tweet.  This means you can send out daily tweets at 1am & 1pm; tweets on Mondays at 4:17pm; tweets every 15th of the month at 1:29am; tweets every October 4th at 3:00pm; and a tweet on 25 Sep 2021 at 8:30am.
 
 ### Prepend & append default text to a tweet
 HootSuite doesn't let you change a portion of text across multiple tweets.  BarnOwl lets you prepend & append the text of your choice to each tweet.  This means you can:
