@@ -28,11 +28,11 @@ HootSuite assumes many defaults.  BarnOwl lets you tailor the defaults for each 
 
 ### Prepend & append default text to a tweet
 HootSuite doesn't let you change a portion of text across multiple tweets.  BarnOwl lets you prepend & append the text of your choice to each tweet.  This means you can:
-* create a tweet saying "enjoy your day!"
-* specify to prepend "From all of us, to all of you,"
-* specify to append "BarnOwl makes it happen"
+* create a series of tweets each with just a Twitter handle
+* specify to prepend "Our #ff this week is"
+* specify to append "... BarnOwl makes it happen!"
 
-and the tweet will read "From all of us, to all of you, enjoy your day! BarnOwl makes it happen"
+and a randomly generated tweet on Fridays might read "Our #ff this week is @SwiftOnSecurity ... BarnOwl makes it happen!"
 
 Prepend & append is _granular_.  You can specify different text for each account, and for your daily tweets, and for your day-of-the-week tweets, and for your...
 
