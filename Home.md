@@ -38,4 +38,4 @@ Prepend & append is _granular_.  You can specify different text for each account
 Prepend & append is _smart_.  You can specify long, medium, and short versions of text.  BarnOwl will construct the tweet to keep it within Twitter's length limit.
 
 ### "Unlike" tweets after a given time
-HootSuite doesn't "unlike" tweets after a given time.  BarnOwl can place a lifespan on your likes if you so choose.  It will check each Twitter _persona_ daily (at a time you can specify) and undo any likes older than NNN days.
+HootSuite doesn't "unlike" tweets after a given time.  BarnOwl can place a lifespan on your likes if you so choose.  It will check each Twitter _persona_ daily (at a time you can specify) and undo any likes older than NNN days.  Each _persona_ can specify a different lifespan or leave them alone.
