@@ -1,7 +1,7 @@
 # BarnOwl: better support for Twitter than HootSuite
 BarnOwl began as a [Twitter rant](https://twitter.com/rsnbrgr/status/1044359119610634241) after the author purchased a $760 Linux laptop just to teach "a thing or two" to the programmers behind the for-profit "HootSuite" application.  The author is an old mainframe analyst who believes HootSuite "make[s its] customers type & mouseclick to the point of tedium so their bosses can see them 'working' all the time."  This project will "tackle the tedium," "add functionality," and "remove arbitrary limitations" found in HootSuite.
 
-Ultimately, BarnOwl exists to encourage HootSuite to incorporate its ideologies into their product line.  The author himself will use BarnOwl to support various Twitter accounts under his control, plus an account to which he contributes.
+Ultimately, BarnOwl exists to encourage HootSuite to incorporate its ideologies into their product line.  The author himself will use BarnOwl to support various Twitter accounts under his control, plus an account for which he contributes.
 
 ## Fundamental difference between the two
 HootSuite falls into the "software as a service" category: it exists online using a web-based or app-based user interface.  They do all the administrative work in the cloud and you play only the role of a user.  BarnOwl, on the other hand, operates from a server under your control.  You play the roles of both its administrator and user.
