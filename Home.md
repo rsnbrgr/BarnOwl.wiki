@@ -14,7 +14,7 @@ Again, BarnOwl exists to show the HootSuite team how to provide more specific an
 ### No arbitrary limits
 HootSuite limits the number of _personas_ based on your subscription level.  This translates to a finite limit of Twitter _personas_.  BarnOwl has no such limits.
 
-Paying subscribers can upload at most 350 tweets at a time to HootSuite.  BarnOwl has no such limits to the number of tweets you create.
+Paying subscribers can upload at most 350 tweets at a time to HootSuite.  BarnOwl has no such limits to the number of tweets you supply it at one time.
 
 HootSuite requires a specific date/time for a tweet if it won't go out immediately.  BarnOwl offers robust options for any number of accounts to issue any number of tweets scheduled by:
 * specific year/month/date, at a specific hour/min or at a default time
