@@ -38,7 +38,5 @@ and a randomly generated tweet on Fridays might read "Our #ff this week is @Swif
 
 Prepend & append is _granular_.  You can specify different text for each account, and for your daily tweets, and for your day-of-the-week tweets, and for your...
 
-Prepend & append is _smart_.  You can specify long, medium, and short versions of text.  BarnOwl will construct the tweet to keep it within Twitter's length limit.
-
 ### Give your "likes" a _lifespan_
 HootSuite doesn't "unlike" tweets after a given time.  BarnOwl can place a lifespan on your likes if you so choose.  It will check each Twitter _persona_ daily (at a time you can specify) and undo any likes older than NNN days.  Each _persona_ can specify a different lifespan or leave them alone.
