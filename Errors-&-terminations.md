@@ -12,6 +12,10 @@ BarnOwl _needs_ application tokens in order to work with Twitter's API.  This pr
 ### Terminates if error during rate handling
 BarnOwl can handle Twitter's "rate limits."  But if an unexpected error occurs during this handling process, it will write an error message to its log file and terminate.  Linux users can run the ./repeat_BarnOwl script when Internet service is unreliable.
 
+### Day of the week is not a known value
+BarnOwl can send tweets on a specific day of the week, `e.g.` every Sunday.  If for some reason it encounters a bizarre value, it will write an error message to its log file and terminate.
+
+
 ## Non-terminating errors
 
 ### Won't send tweets longer than allowed length
@@ -25,8 +29,3 @@ BarnOwl will write an error message to its log file and move on if Twitter fails
 
 ### Unknown error while un-liking a tweet
 BarnOwl will write an error message to its log file and move on if it fails for some reason to un-like a tweet.  NOTE: in some (but not all) cases, BarnOwl can get around Twitter's efforts to stop people from un-liking tweets via the API.
-
-### Day of the week is not a known value
-BarnOwl can send tweets on a specific day of the week, `e.g.` every Sunday.  If for some reason it encounters a bizarre value, it will write an error message to its log file.
-
-**NOTE TO SELF: THIS NEEDS TO TERMINATE**
