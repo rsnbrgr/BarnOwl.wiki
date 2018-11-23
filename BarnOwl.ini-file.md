@@ -85,7 +85,7 @@ If you start a date with its year, BarnOwl will send your tweet on that specific
 NOTE: you _can_ place comments in this file even if you use hashtags at the start of a tweet.
 
 ## Unlike tweets
-BarnOwl can "un-like" your tweets after a given number of days.  This may prove useful if you don't want people to see what you **used** to like a long time ago.  Set this value to zero to leave your likes as-is.  If you change the value to a positive integer, then BarnOwl will un-like any tweets older than this many days.
+BarnOwl can "un-like" your tweets after a given number of days.  This may prove useful if you don't want people to see what you **used** to like a long time ago.  Set this value to zero to leave your likes as-is.  If you set this value to a positive integer, then BarnOwl will un-like any tweets older than this many days.
 * `UnlikeTweetsOlderThanThisManyDays = 0`
 
 BarnOwl can "un-like" tweets from specified accounts.  This may prove useful if your favorite politician or celebrity falls from grace and you just can't live with it.  If you accidentally click "like" on a tweet from them in the future, BarnOwl will un-like it for you.  Put a space between multiple accounts; you can use multiple lines if you indent each subsequent line with spaces or tabs.
