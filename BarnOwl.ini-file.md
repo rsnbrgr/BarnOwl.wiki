@@ -83,3 +83,19 @@ If you start a date with its year, BarnOwl will send your tweet on that specific
 * `RandomDatedTweetsTemplate = {0}`
 
 NOTE: you _can_ place comments in this file even if you use hashtags at the start of a tweet.
+
+## Unlike tweets
+BarnOwl can "un-like" your tweets after a given number of days.  This may prove useful if you don't want people to see what you **used** to like a long time ago.  Set this value to zero to leave your likes as-is.  If you change the value to a positive integer, then BarnOwl will un-like any tweets older than this many days.
+* `UnlikeTweetsOlderThanThisManyDays = 0`
+
+BarnOwl can "un-like" tweets from specified accounts.  This may prove useful if your favorite politician or celebrity falls from grace and you just can't live with it.  If you accidentally click "like" on a tweet from them in the future, BarnOwl will un-like it for you.  Put a space between multiple accounts; you can use multiple lines if you indent each subsequent line with spaces or tabs.
+* `UnlikeTweetsFromTheseAccounts = @example`
+
+BarnOwl can leave untouched the tweets you like from specified accounts.  This may prove useful if, oh, maybe your pesky in-laws expect you to like every photo they ever took of your child and your spouse is a computer programmer who will review your .ini file to make sure you-- hey, you know what?  Never mind.  Put a space between multiple accounts you can use multiple lines if you indent each subsequent line with spaces or tabs.
+* `NeverUnlikeTweetsFromTheseAccounts = @SwiftOnSecurity @DwiYork`
+
+If you configure BarnOwl to "un-like" tweets, it will perform the task daily at a time you specify.  This may prove time-consuming, so schedule it when you don't need tweets to go out around that time.  Specify a number in "HHMM" format where "1430" is 2:30 PM local time.
+* `UnlikeTweetsAtThisTime = 0100`
+
+BarnOwl can unlike tweets you specify by numeric ID, each on its own line in a text file.  This is useful in situations where Twitter blocks API access to your "ancient" likes.  See this wiki page for full details.
+* UnlikeTweetIDsInThisFile = unlike_these_tweets.txt
