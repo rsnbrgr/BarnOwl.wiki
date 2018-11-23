@@ -2,7 +2,7 @@ The `BarnOwl.ini` file initializes many parameters for the overall program and e
 
 # A note about comments, templates, and blank lines
 ## Comments
-BarnOwl allows **comments** in most of the files you supply.  Each comment line begins with a "#".  However, Twitter users like to include "#" hashtags in their tweets -- and this can create problems if you wish to use a hashtag at the very start of a tweet!  Look at this two-line example file:
+BarnOwl allows **comments** in most of the files you supply.  Each comment line begins with a "#" as the _first character_ of a line.  However, Twitter users like to include "#" hashtags in their tweets -- and this can create problems if you wish to use a hashtag at the very start of a tweet!  Look at this two-line example file:
 1. `# This is a comment line`
 2. `#hashtag in the first character of this tweet`
 
