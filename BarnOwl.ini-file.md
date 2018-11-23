@@ -69,7 +69,7 @@ BarnOwl can send a random tweet on a specific day of the week (Sunday thru Satur
 
 Hint: You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
 
-## Random dated tweets
+## Random _dated_ tweets
 BarnOwl can send a random dated tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file in the form of either:
 * `yyyy-mm-dd Tweet text`
 * `mm-dd Tweet text`
