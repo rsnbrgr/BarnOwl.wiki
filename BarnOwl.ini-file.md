@@ -98,4 +98,4 @@ If you configure BarnOwl to "un-like" tweets, it will perform the task daily at 
 * `UnlikeTweetsAtThisTime = 0100`
 
 BarnOwl can unlike tweets you specify by numeric ID, each on its own line in a text file.  This is useful in situations where Twitter blocks API access to your "ancient" likes.  See this wiki page for full details.
-* UnlikeTweetIDsInThisFile = unlike_these_tweets.txt
+* `UnlikeTweetIDsInThisFile = unlike_these_tweets.txt`
