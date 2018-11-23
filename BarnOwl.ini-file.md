@@ -54,7 +54,7 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 * `MaxTweetLength = 280`
 
 ## Random daily tweets
-BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your daily tweets via the "Template" value (see above for a full explanation).  You can decide if your daily tweets file allows comments via the "AllowComments" value (see above for a full explanation).
+BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your daily tweets via the `...Template` value (see above for a full explanation).  You can decide if your daily tweets file allows comments via the `...AllowComments` value (see above for a full explanation).
 * `RandomDailyTweetsFile = daily.txt`
 * `RandomDailyTweetsAtThisTime = 0130`
 * `RandomDailyTweetsTemplate = {0}`
