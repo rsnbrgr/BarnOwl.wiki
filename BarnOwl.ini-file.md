@@ -6,7 +6,16 @@ BarnOwl allows **comments** in most of the files you supply.  Each comment line 
 1. `# This is a comment line`
 2. `#hashtag in the first character of this tweet`
 
-BarnOwl will see both lines as comments because the "#" appears in the first character.  You can control this behavior by setting the appropriate default or account's `...AllowComments` value to `True` or `False`.
+BarnOwl will see both lines as comments because the "#" appears in the first character.  You can control this behavior by setting the appropriate `...AllowComments` value to `True` or `False`, as in:
+* `[DEFAULT]`
+* `RandomSundayTweetsTemplate = {0}`
+* `[BibleCryptogram]`
+* `RandomSundayTweetsTemplate = Can you solve today's KJV Bible verse #cryptogram? No letter represents itself:\n\n{0}`
+
+You can also use the appropriate `...Template` value to place a hashtag in the first position.  For example, you might issue a "follow friend" or "Friday follow" tweet like so:
+* `[BibleCryptogram]`
+* `RandomFridayTweetsTemplate = #ff {0}`
+ 
 
 ## Templates
 BarnOwl constructs tweets based on a template that can be unique for each file of tweets you supply.  By default the template is `{0}` which just gets replaced with the tweet it pulls from a given file.  You can surround `{0}` with any text and it will be added to every tweet.
