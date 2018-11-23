@@ -80,4 +80,4 @@ If you start a date with its year, BarnOwl will send your tweet on that specific
 * `RandomDatedTweetsAtThisTime = 0145`
 * `RandomDatedTweetsTemplate = {0}`
 
-NOTE: you _can_ place comments in this file if you use hashtags at the start of a tweet.
+NOTE: you _can_ place comments in this file even if you use hashtags at the start of a tweet.
