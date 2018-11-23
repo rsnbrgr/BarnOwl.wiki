@@ -54,20 +54,20 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 * `MaxTweetLength = 280`
 
 ## Random daily tweets
-BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your daily tweets via the `...Template` value (see above for a full explanation).  You can decide if your daily tweets file allows comments via the `...AllowComments` value (see above for a full explanation).
+BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` value (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` value (see above for a full explanation).
 * `RandomDailyTweetsFile = daily.txt`
 * `RandomDailyTweetsAtThisTime = 0130`
 * `RandomDailyTweetsTemplate = {0}`
 * `RandomDailyTweetsAllowComments = True`
 
 ## Random day-of-the-week tweets
-BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your daily tweets via the "Template" value (see above for a full explanation).  You can decide if your daily tweets file allows comments via the "AllowComments" value (see above for a full explanation).  Just replace `Sunday` with the appropriate day of the week:
+BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` value (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` value (see above for a full explanation).  Just replace `Sunday` with the appropriate day of the week:
 * `RandomSundayTweetsFile = daily.txt`
 * `RandomSundayTweetsAtThisTime = 0131`
 * `RandomSundayTweetsTemplate = {0}`
 * `RandomSundayTweetsAllowComments = True`
 
-Hint: Linux users can use symlinks to point various days at the same tweets file.
+Hint: Linux users can set `...TweetsFile` so various days point to the same tweets file if, for example, you want to use it on Tuesdays & Saturdays.
 
 ## Random dated tweets
 BarnOwl can send a random dated tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file in the form of either:
