@@ -77,7 +77,7 @@ Place each tweet on a line of its own in the file in the form of either:
 * `mm-dd Tweet text`
 * `dd Tweet text`
 
-If you start a date with its year, BarnOwl will send your tweet on that specific date.  If you start a date with its month, it will tweet on that date every year.  If you supply only the date, then it will tweet on that date every month.  Any `yyyy-mm-dd` tweet(s) supercede `mm-dd` tweet(s) which supercede `dd` tweet(s) if they fall on the same date.  BarnOwl will pick at random if it finds multiple tweets in a given format for a given date.  You can add headers & footers to your daily tweets via the "Template" value (see above for a full explanation).
+If you start a date with its year, BarnOwl will send your tweet on that specific date.  If you start a date with its month, it will tweet on that date every year.  If you supply only the date, then it will tweet on that date every month.  Any `yyyy-mm-dd` tweet(s) **supercede** `mm-dd` tweet(s) which **supercede** `dd` tweet(s) if they fall on the same date.  You can add headers & footers to your daily tweets via the "Template" value (see above for a full explanation).
 * `RandomDatedTweetsFile = dated.txt`
 * `RandomDatedTweetsAtThisTime = 0145`
 * `RandomDatedTweetsTemplate = {0}`
