@@ -18,7 +18,7 @@ You can also use the appropriate `...Template` value to place a hashtag in the f
 
 
 ## Templates
-BarnOwl constructs tweets based on a template that can be unique for each file of tweets you supply.  By default the template is `{0}` which just gets replaced with the tweet it pulls from a given file.  You can surround `{0}` with any text and it will be added to every tweet, as in:
+BarnOwl constructs tweets based on a **template** that can be unique for each file of tweets you supply.  By default the template is `{0}` which just gets replaced with the tweet it pulls from a given file.  You can surround `{0}` with any text and it will be added to every tweet, as in:
 * `[DEFAULT]`
 * `RandomDailyTweetsTemplate = {0}`
 * `[BibleCryptogram]`
@@ -26,8 +26,10 @@ BarnOwl constructs tweets based on a template that can be unique for each file o
 
 NOTE: the max length for a given tweet will be _reduced_ if you include text in that tweet's template.
 
+
 ## Blank lines in tweets
 BarnOwl looks at a tweet as a single line in a file but you can start a new line inside a tweet with `\n`.  Use `\n\n` to insert a blank line anywhere in a tweet.  Don't worry: BarnOwl counts `\n` as one character, not two, when it calculates your tweet's total length.
+
 
 # Program defaults
 We begin with the default program options.  If you work with just one Twitter account, then this is probably the easiest place to set defaults.  If you work with _multiple_ accounts, you can set different defaults for each account (see below).  You can override any or all of these default values for each Twitter account.
