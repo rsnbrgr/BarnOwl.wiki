@@ -20,7 +20,7 @@ BarnOwl can send tweets on a specific day of the week, _e.g._ every Sunday.  If 
 ## Doesn't send tweets longer than allowed length
 BarnOwl will check the length of a tweet before it tries to send it.  If it exceeds your `MaxTweetLength` value, BarnOwl will write an error message to its log file and move on.
 
-## Twitter calls duplicate tweet
+## Twitter flags a duplicate tweet
 BarnOwl will write an error message to its log file and move on if Twitter rejects a tweet for duplicating the last tweet.
 
 ## Unknown error when sending tweet
