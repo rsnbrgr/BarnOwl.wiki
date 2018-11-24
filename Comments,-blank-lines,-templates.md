@@ -13,7 +13,7 @@ BarnOwl will see both tweets as comments because the "#" appears in the first ch
 * `RandomSundayTweetsAllowComments = False`
 
 You can also use the appropriate `...Template` option (see below) to place a hashtag in the first position.  For example, you might issue a "follow friend" or "Friday follow" tweet like so:
-* `[BibleCryptogram]`
+* `[@BibleCryptogram]`
 * `RandomFridayTweetsTemplate = #ff {0}`
 
 
