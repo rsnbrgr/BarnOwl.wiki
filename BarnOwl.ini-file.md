@@ -12,7 +12,7 @@ BarnOwl will see both lines as comments because the "#" appears in the first cha
 * `[BibleCryptogram]`
 * `RandomSundayTweetsAllowComments = False`
 
-You can also use the appropriate `...Template` value (see below) to place a hashtag in the first position.  For example, you might issue a "follow friend" or "Friday follow" tweet like so:
+You can also use the appropriate `...Template` option (see below) to place a hashtag in the first position.  For example, you might issue a "follow friend" or "Friday follow" tweet like so:
 * `[BibleCryptogram]`
 * `RandomFridayTweetsTemplate = #ff {0}`
 
@@ -25,7 +25,7 @@ BarnOwl looks at a tweet as a single line in a file but you can start a new line
 BarnOwl constructs tweets based on a **template** that can be unique for each file of tweets you supply.  By default the template is `{0}` which just gets replaced with the tweet it pulls from a given file.  You can surround `{0}` with any text and it will be added to every tweet, as in:
 * `[DEFAULT]`
 * `RandomDailyTweetsTemplate = {0}`
-* `[BibleCryptogram]`
+* `[@BibleCryptogram]`
 * `RandomDailyTweetsTemplate = Can you solve today's KJV Bible verse #cryptogram? No letter represents itself:\n\n{0}`
 
 NOTE: the max length for a given tweet will be _reduced_ if you include text in that tweet's template.
@@ -41,12 +41,12 @@ Twitter requires BarnOwl be registered for use with two application codes that i
 * `ApplicationSecret = value`
 
 ## Account tokens
-BarnOwl requires two authorization "tokens" for each account it works with.  You can specify account tokens here if you only use one account.  If BarnOwl will operate with multiple accounts, then you must specify the tokens within each account's default values (see below).
+BarnOwl requires two authorization "tokens" for each account it works with.  You can specify account tokens here if you only use one account.  If BarnOwl will operate with multiple accounts, then you must specify the tokens within each account's default options (see below).
 * `OAuthToken = value or blank`
 * `OAuthSecret = value or blank`
 
 ## Base path for account folders
-BarnOwl needs to know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this value.  You can specify the base path here or you can specify a different base path for each account.
+BarnOwl needs to know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this option.  You can specify the base path here or you can specify a different base path for each account.
 * `BasePathForAccountFolders = /path/to/Twitter/accounts`
 
 ## Maximum tweet length
@@ -54,14 +54,14 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 * `MaxTweetLength = 280`
 
 ## Random daily tweets
-BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` value (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` value (see above for a full explanation).
+BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` option (see above for a full explanation).
 * `RandomDailyTweetsFile = daily.txt`
 * `RandomDailyTweetsAtThisTime = 0130`
 * `RandomDailyTweetsTemplate = {0}`
 * `RandomDailyTweetsAllowComments = True`
 
 ## Random day-of-the-week tweets
-BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` value (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` value (see above for a full explanation).  Just replace `Sunday` with the appropriate day of the week:
+BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` option (see above for a full explanation).  Just replace `Sunday` with the appropriate day of the week:
 * `RandomSundayTweetsFile = daily.txt`
 * `RandomSundayTweetsAtThisTime = 0131`
 * `RandomSundayTweetsTemplate = {0}`
@@ -77,7 +77,7 @@ Place each tweet on a line of its own in the file in the form of either:
 * `mm-dd Tweet text`
 * `dd Tweet text`
 
-If you start a date with its year, BarnOwl will send your tweet on that specific date.  If you start a date with its month, it will tweet on that date every year.  If you supply only the date, then it will tweet on that date every month.  Any `yyyy-mm-dd` tweet(s) **supercede** `mm-dd` tweet(s) which **supercede** `dd` tweet(s) if they fall on the same date.  You can add headers & footers to your tweets via the `...Template` value (see above for a full explanation).
+If you start a date with its year, BarnOwl will send your tweet on that specific date.  If you start a date with its month, it will tweet on that date every year.  If you supply only the date, then it will tweet on that date every month.  Any `yyyy-mm-dd` tweet(s) **supercede** `mm-dd` tweet(s) which **supercede** `dd` tweet(s) if they fall on the same date.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).
 * `RandomDatedTweetsFile = dated.txt`
 * `RandomDatedTweetsAtThisTime = 0145`
 * `RandomDatedTweetsTemplate = {0}`
@@ -85,7 +85,7 @@ If you start a date with its year, BarnOwl will send your tweet on that specific
 NOTE: you _can_ place comments in this file even if you use hashtags at the start of a tweet.
 
 ## Unlike tweets
-BarnOwl can "un-like" your tweets after a given number of days.  This may prove useful if you don't want people to see what you **used** to like a long time ago.  Set this value to zero to leave your likes as-is.  If you set this value to a positive integer, then BarnOwl will un-like any tweets older than this many days.
+BarnOwl can "un-like" your tweets after a given number of days.  This may prove useful if you don't want people to see what you **used** to like a long time ago.  Set this option to zero to leave your likes as-is.  If you set it to a positive integer, then BarnOwl will un-like any tweets older than this many days.
 * `UnlikeTweetsOlderThanThisManyDays = 0`
 
 BarnOwl can "un-like" tweets from specified accounts.  This may prove useful if your favorite politician or celebrity falls from grace and you just can't live with it.  If you accidentally click "like" on a tweet from them in the future, BarnOwl will un-like it for you.  Put a space between multiple accounts; you can use multiple lines if you indent each subsequent line with spaces or tabs.
@@ -99,3 +99,26 @@ If you configure BarnOwl to "un-like" tweets, it will perform the task daily at 
 
 BarnOwl can unlike tweets you specify by numeric ID, each on its own line in a text file.  This is useful in situations where Twitter blocks API access to your "ancient" likes.  See this wiki page for full details.
 * `UnlikeTweetIDsInThisFile = unlike_these_tweets.txt`
+
+This concludes the `[DEFAULTS]` section.  After this comes the account defaults...
+
+
+# Account defaults
+BarnOwl knows which account(s) to work with because they appear in brackets, `e.g.` `[@example]`.  It will process accounts in the order they appear.
+
+Each account can override _any_ default program option.  This is especially important if you work with multiple accounts.  Place each account name in brackets and list its defaults below it.
+
+You only need to include options that must override a default value.  For example:
+* `[@BibleCryptogram]`
+* `OAuthToken = value`
+* `OAuthSecret = value`
+* `RandomDailyTweetsTemplate = Can you solve today's KJV Bible verse #cryptogram? No letter represents itself:\n\n{0}`
+* `RandomFridayTweetsAtThisTime = 1200`
+* `# We don't want this account to be a narcissist, so...`
+* `UnlikeTweetsFromTheseAccounts = @BibleCryptogram`
+* #
+* `[@rsnbrgr]`
+* `OAuthToken = value`
+* `OAuthSecret = value`
+
+Here we see @BibleCryptogram gives its two account tokens; it changes one tweet template; it sets the random Friday tweets to go out at noon; and it tells BarnOwl to un-like its own tweets.  @rsnbrgr just gives its two account tokens and accepts the defaults for everything else.
