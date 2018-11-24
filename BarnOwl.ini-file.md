@@ -52,6 +52,12 @@ BarnOwl requires two authorization "tokens" for each account it works with.  You
 BarnOwl needs to know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this option.  You can specify the base path here or you can specify a different base path for each account.
 * `BasePathForAccountFolders = /path/to/Twitter/accounts`
 
+Let's say we want BarnOwl to work with @BibleCryptogram and @rsnbrgr.  We'll create two folders in the base path **without the @ sign**:
+* /path/to/Twitter/accounts/BibleCryptogram
+* /path/to/Twitter/accounts/rsnbrgr
+
+You'll see below that it's easy to configure BarnOwl so multiple accounts can share files.  For example, they might all issue a shameless plug on a different day each week using the same tweets file.
+
 ## Maximum tweet length
 BarnOwl can construct a tweet in various ways.  When it does so, it will make decisions based on a maximum length value.  Twitter _currently_ allows up to 280 characters.  However you might decide to reduce this value.  This may prove useful if you obtain a text file of inspirational quotes but you only want to tweet the short & pithy ones.  If you tell BarnOwl to randomly build tweets from that file, it will skip any lines that push the tweet over this value.
 * `MaxTweetLength = 280`
