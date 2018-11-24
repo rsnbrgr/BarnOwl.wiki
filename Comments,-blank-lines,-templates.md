@@ -9,7 +9,7 @@ Consider this example three-line tweets file:
 BarnOwl will see both tweets as comments because the "#" appears in the first character.  You can control this behavior by default, or for each account, by setting the appropriate `...AllowComments` value to `True` or `False`, as in:
 * `[DEFAULT]`
 * `RandomSundayTweetsAllowComments = True`
-* `[BibleCryptogram]`
+* `[@BibleCryptogram]`
 * `RandomSundayTweetsAllowComments = False`
 
 You can also use the appropriate `...Template` option (see below) to place a hashtag in the first position.  For example, you might issue a "follow friend" or "Friday follow" tweet like so:
