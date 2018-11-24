@@ -116,7 +116,7 @@ You only need to include options that must override a default value.  For exampl
 * `RandomFridayTweetsAtThisTime = 1200`
 * `# We don't want this account to be a narcissist, so...`
 * `UnlikeTweetsFromTheseAccounts = @BibleCryptogram`
-* #
+* 
 * `[@rsnbrgr]`
 * `OAuthToken = value`
 * `OAuthSecret = value`
