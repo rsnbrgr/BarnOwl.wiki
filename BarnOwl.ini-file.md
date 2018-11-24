@@ -4,11 +4,12 @@ The `BarnOwl.ini` file initializes many parameters for the overall program and e
 ## Comments
 BarnOwl allows **comments** in the files you supply it.  Each comment line begins with a "#" as the _first character_ of a line.  However, Twitter users like to include "#" hashtags in their tweets -- and this can create problems if you wish to use a hashtag at the very start of a tweet!
 
-Consider this two-line example file:
+Consider this example three-line tweets file:
 1. `# This is a comment line`
 2. `#hashtag in the first character of this tweet`
+3. `#hashtag also in the first character of this tweet`
 
-BarnOwl will see both lines as comments because the "#" appears in the first character.  You can control this behavior by default, or for each account, by setting the appropriate `...AllowComments` value to `True` or `False`, as in:
+BarnOwl will see both tweets as comments because the "#" appears in the first character.  You can control this behavior by default, or for each account, by setting the appropriate `...AllowComments` value to `True` or `False`, as in:
 * `[DEFAULT]`
 * `RandomSundayTweetsAllowComments = True`
 * `[BibleCryptogram]`
@@ -20,7 +21,7 @@ You can also use the appropriate `...Template` option (see below) to place a has
 
 
 ## Blank lines in tweets
-BarnOwl looks at a tweet as a single line in a file but you can start a new line inside a tweet with `\n`.  Use `\n\n` to insert a blank line anywhere in a tweet.  Don't worry: BarnOwl counts `\n` as one character, not two, when it calculates your tweet's total length.
+BarnOwl looks at a tweet as a single line in a file but you can start a new line _inside_ a tweet with `\n`.  Use `\n\n` to insert a blank line anywhere in a tweet.  Don't worry: BarnOwl counts `\n` as one character, not two, when it calculates your tweet's total length.
 
 
 ## Templates
