@@ -33,6 +33,7 @@ BarnOwl constructs tweets based on a **template** that can be unique for each fi
 
 NOTE: the max length for a given tweet will be _reduced_ if you include text in that tweet's template.
 
+_HootSuite cannot yet provide a template feature for its bulk uploads._
 
 # Program defaults
 We begin with the default program options.  If you work with just one Twitter account, then this is probably the easiest place to set defaults.  If you work with _multiple_ accounts, you can set different defaults for each account (see below).  You can override any or all of these default values for each Twitter account.
@@ -69,6 +70,8 @@ BarnOwl can send a random daily tweet from a file you specify at a time of your 
 * `RandomDailyTweetsTemplate = {0}`
 * `RandomDailyTweetsAllowComments = True`
 
+_HootSuite cannot yet send a random daily tweet for its customers._
+
 ## Random day-of-the-week tweets
 BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` option (see above for a full explanation).  Just replace `Sunday` with the appropriate day of the week:
 * `RandomSundayTweetsFile = daily.txt`
@@ -77,6 +80,8 @@ BarnOwl can send a random tweet on a specific day of the week (Sunday thru Satur
 * `RandomSundayTweetsAllowComments = True`
 
 Hint: You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
+
+_HootSuite cannot yet send a random day-of-the-week tweet for its customers._
 
 ## Random _dated_ tweets
 BarnOwl can send a random dated tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  This can prove useful if you want to tweet a "10 YEARS AGO TODAY" series, for example.
@@ -92,6 +97,8 @@ If you start a date with its year, BarnOwl will send your tweet on that specific
 * `RandomDatedTweetsTemplate = {0}`
 
 NOTE: you _can_ place comments in this file even if you use hashtags at the start of a tweet.
+
+_HootSuite cannot yet send a tweet on a given date monthly or a given date annually._
 
 ## Unlike tweets
 BarnOwl can "un-like" your tweets after a given number of days.  This may prove useful if you don't want people to see what you **used** to like a long time ago.  Set this option to zero to leave your likes as-is.  If you set it to a positive integer, then BarnOwl will un-like any tweets older than this many days.
@@ -109,11 +116,13 @@ If you configure BarnOwl to "un-like" tweets, it will perform the task daily at 
 BarnOwl can unlike tweets you specify by numeric ID, each on its own line in a text file.  This is useful in situations where Twitter blocks API access to your "ancient" likes.  See this wiki page for full details.
 * `UnlikeTweetIDsInThisFile = unlike_these_tweets.txt`
 
+_HootSuite cannot yet un-like tweets for its customers._
+
 This concludes the `[DEFAULTS]` section.  After this comes the account defaults...
 
 
 # Account defaults
-BarnOwl knows which account(s) to work with because they appear in brackets, `e.g.` `[@example]`.  It will process accounts in the order they appear.
+BarnOwl knows which account(s) to work with because they appear in brackets, `e.g.` `[@example]`.  It will process accounts in the order they appear.  Unlike HootSuite, BarnOwl has no limits on the number of accounts you process.
 
 Each account can override _any_ default program option.  This is especially important if you work with multiple accounts.  Place each account name in brackets and list its defaults below it.
 
@@ -131,3 +140,5 @@ You only need to include options that must override a default value.  For exampl
 * `OAuthSecret = value`
 
 Here we see @BibleCryptogram gives its two account tokens; it changes one tweet template; it sets the random Friday tweets to go out at noon; and it tells BarnOwl to un-like its own tweets.  @rsnbrgr just gives its two account tokens and accepts the defaults for everything else.
+
+_HootSuite does not yet allow such granular control of defaults for Twitter accounts._
