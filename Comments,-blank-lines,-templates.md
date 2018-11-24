@@ -22,7 +22,7 @@ BarnOwl looks at a tweet as a single line in a file but you can start a new line
 
 
 # Templates
-BarnOwl constructs tweets based on a **template** that can be unique for each file of tweets you supply.  By default the template is `{0}` which just gets replaced with the tweet it pulls from a given file.  You can surround `{0}` with any text and it will be added to every tweet, as in:
+BarnOwl constructs tweets based on a **template** that can be unique for each file of tweets you supply.  A default template contains `{0}` which just gets replaced with the tweet it pulls from a given file.  You can surround `{0}` with any text and it will be added to every tweet, as in:
 * `[DEFAULT]`
 * `RandomDailyTweetsTemplate = {0}`
 * `[@BibleCryptogram]`
