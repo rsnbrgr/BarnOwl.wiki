@@ -36,7 +36,7 @@ We begin with the default program options.  If you work with just one Twitter ac
 * `[DEFAULT]`
 
 ## Application tokens
-Twitter requires BarnOwl be registered for use with two application codes that identify the product's author.  This product is part of a case study so it does not qualify as an application in the traditional sense.  If you use it outside the case study, then you must specify your own application codes.
+Twitter requires that BarnOwl users [obtain a pair of developer application codes](https://apps.twitter.com).  This product is part of a case study, _not_ an app in the traditional sense.  Specify your application codes here:
 * `ApplicationToken = value`
 * `ApplicationSecret = value`
 
