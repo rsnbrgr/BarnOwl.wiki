@@ -28,6 +28,6 @@ BarnOwl constructs tweets based on a **template** that can be unique for each fi
 * `[@BibleCryptogram]`
 * `RandomDailyTweetsTemplate = Can you solve today's KJV Bible verse #cryptogram? No letter represents itself:\n\n{0}`
 
-NOTE: the max length for a given tweet will be _reduced_ if you include text in that tweet's template.
+NOTE: the max length for a given tweet includes any text in that tweet's template.
 
 _HootSuite cannot yet provide a template feature for its bulk uploads._
