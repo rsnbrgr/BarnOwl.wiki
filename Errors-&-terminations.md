@@ -8,14 +8,14 @@ BarnOwl _must_ open a connection to Twitter at startup for every account you con
 ## Program lacks application tokens
 BarnOwl _needs_ application tokens in order to work with Twitter's API.  This product is a "case study" and so its author CANNOT supply his application tokens.  You gotta get your own tokens from Twitter.  Take it up with Twitter if you don't like it -- it's their rule.  BarnOwl will write an error message to its log file and terminate.
 
-## Unknown error while handling rate limits
-BarnOwl can handle Twitter's "rate limits."  But if an unexpected error occurs during this handling process, it will write an error message to its log file and terminate.  Linux users can run the ./repeat_BarnOwl script if their Internet service proves unreliable.
-
 ## Unknown value for day of the week
 BarnOwl can send tweets on a specific day of the week, _e.g._ every Sunday.  If for some reason it encounters a bizarre value for the day of the week, it will write an error message to its log file and terminate.
 
 
 # Non-terminating errors
+
+## Unknown error while handling rate limits
+BarnOwl can handle Twitter's "rate limits."  But if an unexpected error occurs during this handling process, it will write an error message to its log file.  Such errors can occur on unreliable Internet connections, _e.g._ the author's Sprint wifi hotspot.
 
 ## Tweet longer than allowed length
 BarnOwl will check the length of a tweet before it tries to send it.  If it exceeds your `MaxTweetLength` value, BarnOwl will write an error message to its log file and move on.
