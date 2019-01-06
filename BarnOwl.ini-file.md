@@ -38,9 +38,11 @@ BarnOwl can "thread" multiple immediate tweets in a file as a series of replies.
 
 * `ImmediateTweetsAreThreaded = True`
 
+_HootSuite cannot yet send tweets as a thread for its customers._
+
 BarnOwl can make immediate tweets reply to another tweet by its ID number.  This may prove useful if, say, you want all Friday tweets to be a reply to some "master" tweet for a series.  NOTE: if you set this value AND you choose to thread multiple immediate tweets, then the first tweet will be a reply to the ID number and subsequent tweets in the immediate file will "thread" from the first tweet in the file.
 
-_HootSuite cannot yet send tweets as a thread for its customers._
+* `ImmediateTweetsReplyToID = 0`
 
 ## Random daily tweets
 BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
