@@ -8,7 +8,7 @@ Consider this example three-line tweets file:
 
 BarnOwl will see both tweets as comments because the "#" appears in the first character.
 
-You can control this behavior by default, or for each account, by setting the appropriate `...AllowComments` value to `True` or `False`, as in:
+You can **control** this behavior by default, or for each account, by setting the appropriate `...AllowComments` value to `True` or `False`, as in:
 * `[DEFAULT]`
 * `RandomSundayTweetsAllowComments = True`
 * `[@BibleCryptogram]`
