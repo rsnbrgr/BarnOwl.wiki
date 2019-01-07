@@ -1,5 +1,5 @@
 # Comments
-BarnOwl allows **comments** in the files you supply it.  Each comment line begins with a "#" as the _first character_ of a line.  However, Twitter users like to include "#" hashtags in their tweets -- and this can create problems if you wish to use a hashtag at the very start of a tweet!
+BarnOwl allows **comments** in the files you supply it.  Each comment line begins with a "#" as the _first character_ of a line.  However, Twitter users like to include "#" hashtags in their tweets -- so this can create problems if you wish to use a hashtag at the very start of a tweet!
 
 Consider this example three-line tweets file:
 1. `# This is a comment line`
