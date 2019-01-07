@@ -22,6 +22,8 @@ You can also use the appropriate `...Template` option (see below) to place a has
 # Blank lines in tweets
 BarnOwl looks at a tweet as a single line in a file but you can start a new line _inside_ a tweet with `\n`.  Use `\n\n` to insert a blank line anywhere in a tweet.  Don't worry: BarnOwl counts `\n` as one character, not two, when it calculates your tweet's total length.
 
+* Can't resist the thought\nof SPAM e-mail with haiku.\nI flood your mailbox!\n\nhttp://web.mit.edu/jync/www/spam/5901-6000.html
+
 
 # Templates
 BarnOwl constructs tweets based on a **template** that can be unique for each file of tweets you supply.  A default template contains `{0}` which just gets replaced with the tweet it pulls from a given file.  You can surround `{0}` with any text and it will be added to every tweet, as in:
