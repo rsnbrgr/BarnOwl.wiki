@@ -28,7 +28,8 @@ You'll see below that it's easy to configure BarnOwl so multiple accounts can sh
 BarnOwl can construct a tweet in various ways.  When it does so, it will make decisions based on a maximum length value.  Twitter _currently_ allows up to 280 characters but you might decide to reduce this value.  This may prove useful if you obtain a text file of inspirational quotes but you only want to tweet the short & pithy ones.  If you tell BarnOwl to randomly build tweets from that file, it will skip any lines that push the tweet over this value.
 * `MaxTweetLength = 280`
 
-## Immediate tweets
+## Tweet controls
+### Immediate tweets
 BarnOwl can of course send tweet(s) immediately from a file you specify.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
 * `ImmediateTweetsFile = daily.txt`
 * `ImmediateTweetsTemplate = {0}`
@@ -44,7 +45,7 @@ BarnOwl can make immediate tweets reply to another tweet by its ID number which 
 
 * `ImmediateTweetsReplyToID = 0`
 
-## Random daily tweets
+### Random daily tweets
 BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
 * `RandomDailyTweetsFile = daily.txt`
 * `RandomDailyTweetsAtThisTime = 0130`
@@ -53,7 +54,7 @@ BarnOwl can send a random daily tweet from a file you specify at a time of your 
 
 _HootSuite cannot yet send a random daily tweet for its customers_
 
-## Random day-of-the-week tweets
+### Random day-of-the-week tweets
 BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  Just replace `Sunday` with the appropriate day of the week:
 * `RandomSundayTweetsFile = daily.txt`
 * `RandomSundayTweetsAtThisTime = 0131`
@@ -64,7 +65,7 @@ BarnOwl can send a random tweet on a specific day of the week (Sunday thru Satur
 
 _HootSuite cannot yet send a random day-of-the-week tweet for its customers_
 
-## Random _dated_ tweets
+### Random _dated_ tweets
 BarnOwl can send a random dated tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  This can prove useful if you want to tweet a "10 YEARS AGO TODAY" series, for example.
 
 Place each tweet on a line of its own in the file in the form of either:
