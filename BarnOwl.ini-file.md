@@ -34,13 +34,13 @@ BarnOwl can of course send tweet(s) immediately from a file you specify.  You ca
 * `ImmediateTweetsTemplate = {0}`
 * `ImmediateTweetsAllowComments = True`
 
-BarnOwl can "thread" multiple immediate tweets in a file as a series of replies.  If you set this to "False", then multiple immediate tweets in a file will go out each as its own independent status, not as a reply or a thread.
+BarnOwl can "thread" multiple immediate tweets in a file as a series of replies.  If you set this to "False", then multiple immediate tweets in a file will go out each as its own independent status, not as a reply or as a thread.
 
 * `ImmediateTweetsAreThreaded = True`
 
 _HootSuite cannot yet send tweets as a thread for its customers._
 
-BarnOwl can make immediate tweets reply to another tweet by its ID number.  This may prove useful if, say, you want all Friday tweets to be a reply to some "master" tweet for a series.  NOTE: if you set this value AND you choose to thread multiple immediate tweets, then the first tweet will be a reply to the ID number and subsequent tweets in the immediate file will "thread" from the first tweet in the file.
+BarnOwl can make immediate tweets reply to another tweet by its ID number which you can find at the end of its URL.  This may prove useful if, say, you want all "Friday" tweets to be a reply to some "master" tweet for a series.  NOTE: if you set this value AND you choose to thread multiple immediate tweets, then the first tweet will be a reply to the ID number and subsequent tweets in the immediate file will "thread" from the first tweet in the file.  IMPORTANT: if you set this value to a tweet ID number created by a _different_ account, then you _must_ begin the first tweet with that account's Twitter handle.
 
 * `ImmediateTweetsReplyToID = 0`
 
