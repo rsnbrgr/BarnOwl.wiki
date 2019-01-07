@@ -11,11 +11,11 @@ BarnOwl will see both tweets as comments because the "#" appears in the first ch
 You can **control** this behavior by default, or for each account, by setting the appropriate `...AllowComments` value to `True` or `False`, as in:
 * `[DEFAULT]`
 * `RandomSundayTweetsAllowComments = True`
-* `[@BibleCryptogram]`
+* `[@QuoteCryptogram]`
 * `RandomSundayTweetsAllowComments = False`
 
 You can also use the appropriate `...Template` option (see below) to place a hashtag in the first position.  For example, you might issue a "follow friend" or "Friday follow" tweet like so:
-* `[@BibleCryptogram]`
+* `[@QuoteCryptogram]`
 * `RandomFridayTweetsTemplate = #ff {0}`
 
 
@@ -27,9 +27,9 @@ BarnOwl looks at a tweet as a single line in a file but you can start a new line
 BarnOwl constructs tweets based on a **template** that can be unique for each file of tweets you supply.  A default template contains `{0}` which just gets replaced with the tweet it pulls from a given file.  You can surround `{0}` with any text and it will be added to every tweet, as in:
 * `[DEFAULT]`
 * `RandomDailyTweetsTemplate = {0}`
-* `[@BibleCryptogram]`
-* `RandomDailyTweetsTemplate = Can you solve today's KJV Bible verse #cryptogram? No letter represents itself:\n\n{0}`
+* `[@QuoteCryptogram]`
+* `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{0}`
 
 NOTE: the max length for a given tweet includes any text in that tweet's template.
 
-_HootSuite cannot yet provide a template feature for its bulk uploads._
+_HootSuite cannot yet provide a template feature for its bulk uploads_
