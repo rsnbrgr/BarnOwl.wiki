@@ -102,7 +102,7 @@ _HootSuite cannot yet un-like tweets for its customers._
 This concludes the `[DEFAULTS]` section.  After this comes the account defaults...
 
 
-# Account defaults
+# Account defaults / overrides
 BarnOwl knows which account(s) to work with because they appear in brackets, `e.g.` `[@example]`.  It will process accounts in the order they appear.  Unlike HootSuite, BarnOwl has no limit on the number of accounts you process.
 
 Each account can override _any_ default program option.  This is especially important if you work with multiple accounts.  Place each account name in brackets and list its defaults below it.
