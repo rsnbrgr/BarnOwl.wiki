@@ -6,7 +6,9 @@ Consider this example three-line tweets file:
 2. `#hashtag in the first character of this tweet`
 3. `#hashtag also in the first character of this tweet`
 
-BarnOwl will see both tweets as comments because the "#" appears in the first character.  You can control this behavior by default, or for each account, by setting the appropriate `...AllowComments` value to `True` or `False`, as in:
+BarnOwl will see both tweets as comments because the "#" appears in the first character.
+
+You can control this behavior by default, or for each account, by setting the appropriate `...AllowComments` value to `True` or `False`, as in:
 * `[DEFAULT]`
 * `RandomSundayTweetsAllowComments = True`
 * `[@BibleCryptogram]`
