@@ -25,7 +25,7 @@ Let's say we want BarnOwl to work with @BibleCryptogram and @rsnbrgr.  We'll cre
 You'll see below that it's easy to configure BarnOwl so multiple accounts can share files.  For example, they might all issue a shameless plug on a different day each week using the same tweets file.
 
 ## Maximum tweet length
-BarnOwl can construct a tweet in various ways.  When it does so, it will make decisions based on a maximum length value.  Twitter _currently_ allows up to 280 characters.  However you might decide to reduce this value.  This may prove useful if you obtain a text file of inspirational quotes but you only want to tweet the short & pithy ones.  If you tell BarnOwl to randomly build tweets from that file, it will skip any lines that push the tweet over this value.
+BarnOwl can construct a tweet in various ways.  When it does so, it will make decisions based on a maximum length value.  Twitter _currently_ allows up to 280 characters but you might decide to reduce this value.  This may prove useful if you obtain a text file of inspirational quotes but you only want to tweet the short & pithy ones.  If you tell BarnOwl to randomly build tweets from that file, it will skip any lines that push the tweet over this value.
 * `MaxTweetLength = 280`
 
 ## Immediate tweets
@@ -38,9 +38,9 @@ BarnOwl can "thread" multiple immediate tweets in a file as a series of replies.
 
 * `ImmediateTweetsAreThreaded = True`
 
-_HootSuite cannot yet send tweets as a thread for its customers._
+_HootSuite cannot yet send tweets as a thread for its customers_
 
-BarnOwl can make immediate tweets reply to another tweet by its ID number which you can find at the end of its URL.  This may prove useful if, say, you want all "Friday" tweets to be a reply to some "master" tweet for a series.  NOTE: if you set this value AND you choose to thread multiple immediate tweets, then the first tweet will be a reply to the ID number and subsequent tweets in the immediate file will "thread" from the first tweet in the file.  IMPORTANT: if you set this value to a tweet ID number created by a _different_ account, then you _must_ begin the first tweet with that account's Twitter handle.
+BarnOwl can make immediate tweets reply to another tweet by its ID number which you can find at the end of its URL.  This may prove useful if, say, you want all "Friday" tweets to be a reply to some "master" tweet for a series.  **NOTE:** if you set this value AND you choose to thread multiple immediate tweets, then the first tweet will be a reply to the ID number and subsequent tweets in the immediate file will "thread" from the first tweet in the file.  **IMPORTANT:** if you set this value to a tweet ID number created by a _different_ account, then you _must_ begin the first tweet with that account's Twitter handle.
 
 * `ImmediateTweetsReplyToID = 0`
 
@@ -51,7 +51,7 @@ BarnOwl can send a random daily tweet from a file you specify at a time of your 
 * `RandomDailyTweetsTemplate = {0}`
 * `RandomDailyTweetsAllowComments = True`
 
-_HootSuite cannot yet send a random daily tweet for its customers._
+_HootSuite cannot yet send a random daily tweet for its customers_
 
 ## Random day-of-the-week tweets
 BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  Just replace `Sunday` with the appropriate day of the week:
@@ -60,9 +60,9 @@ BarnOwl can send a random tweet on a specific day of the week (Sunday thru Satur
 * `RandomSundayTweetsTemplate = {0}`
 * `RandomSundayTweetsAllowComments = True`
 
-Hint: You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
+**Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
 
-_HootSuite cannot yet send a random day-of-the-week tweet for its customers._
+_HootSuite cannot yet send a random day-of-the-week tweet for its customers_
 
 ## Random _dated_ tweets
 BarnOwl can send a random dated tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  This can prove useful if you want to tweet a "10 YEARS AGO TODAY" series, for example.
@@ -79,7 +79,7 @@ If you start a date with its year, BarnOwl will send your tweet on that specific
 
 NOTE: you _can_ place [comments](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) in this file even if you use hashtags at the start of a tweet.
 
-_HootSuite cannot yet send a tweet on a given date monthly or a given date annually._
+_HootSuite cannot yet send a tweet on a given date monthly or a given date annually_
 
 ## Unlike tweets
 BarnOwl can "un-like" your tweets after a given number of days.  This may prove useful if you don't want people to see what you **used** to like a long time ago.  Set this option to zero to leave your likes as-is.  If you set it to a positive integer, then BarnOwl will un-like any tweets older than this many days.
@@ -97,13 +97,15 @@ If you configure BarnOwl to "un-like" tweets, it will perform the task daily at 
 BarnOwl can unlike tweets you specify by numeric ID, each on its own line in a text file.  This is useful in situations where Twitter blocks API access to your "ancient" likes.  See this wiki page for full details.
 * `UnlikeTweetIDsInThisFile = unlike_these_tweets.txt`
 
-_HootSuite cannot yet un-like tweets for its customers._
+_HootSuite cannot yet un-like tweets for its customers_
 
 This concludes the `[DEFAULTS]` section.  After this comes the account defaults...
 
 
 # Account defaults / overrides
-BarnOwl knows which account(s) to work with because they appear in brackets, `e.g.` `[@example]`.  It will process accounts in the order they appear.  Unlike HootSuite, BarnOwl has no limit on the number of accounts you process.
+BarnOwl knows which account(s) to work with because they appear in brackets, `e.g.` `[@example]`.  It will process accounts in the order they appear.  BarnOwl has no limit on the number of accounts you process.
+
+_HootSuite limits the number of accounts based on what a customer will pay_
 
 Each account can override _any_ default program option.  This is especially important if you work with multiple accounts.  Place each account name in brackets and list its defaults below it.
 
@@ -122,4 +124,4 @@ You only need to include options that must override a default value.  For exampl
 
 Here we see @BibleCryptogram supplies its two account tokens; it changes one tweet template; it sets the random Friday tweets to go out at noon; and it tells BarnOwl to un-like its own tweets.  @rsnbrgr only supplies its two account tokens and accepts the defaults for everything else.
 
-_HootSuite does not yet allow such granular control of defaults for Twitter accounts._
+_HootSuite does not yet allow such granular control of defaults for Twitter accounts_
