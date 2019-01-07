@@ -1,7 +1,7 @@
 The `BarnOwl.ini` file initializes many parameters for the overall program and each Twitter account.  Please store it in the same location as BarnOwl.py.  This file allows for [comments and blank lines](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates)
 
 # Program defaults
-We begin with the default program options.  If you work with just one Twitter account, then this is probably the easiest place to set defaults.  If you work with _multiple_ accounts, you can set different defaults for each account (see below).  You can override any or all of these default values for each Twitter account.
+We begin with the default program options.  If you work with just one Twitter account, then this is probably the easiest place to set defaults.  If you work with _multiple_ accounts, you can set different defaults for each account (see below).  You can **override** any or all of these default values for **each** Twitter account.
 * `[DEFAULT]`
 
 ## Application tokens
