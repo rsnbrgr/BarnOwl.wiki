@@ -56,7 +56,7 @@ _HootSuite cannot yet send a random daily tweet for its customers_
 
 ### Random day-of-the-week tweets
 BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  Just replace `Sunday` with the appropriate day of the week:
-* `RandomSundayTweetsFile = daily.txt`
+* `RandomSundayTweetsFile = sunday.txt`
 * `RandomSundayTweetsAtThisTime = 0131`
 * `RandomSundayTweetsTemplate = {0}`
 * `RandomSundayTweetsAllowComments = True`
