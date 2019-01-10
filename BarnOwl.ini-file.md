@@ -86,8 +86,8 @@ BarnOwl can send an ordered series of tweets on a specific day of the week (Sund
 
 _HootSuite cannot yet send a sequence of day-of-the-week tweets for its customers_
 
-### Random _dated_ tweets
-BarnOwl can send a random dated tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  This can prove useful if you want to tweet a "10 YEARS AGO TODAY" series, for example.
+###_Dated_ tweets
+BarnOwl can send a dated tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  This can prove useful if you want to tweet a "10 YEARS AGO TODAY" series, for example.
 
 Place each tweet on a line of its own in the file in the form of either:
 * `yyyy-mm-dd Tweet text`
@@ -95,9 +95,9 @@ Place each tweet on a line of its own in the file in the form of either:
 * `dd Tweet text`
 
 If you start a date with its year, BarnOwl will send your tweet on that specific date.  If you start a date with its month, it will tweet on that date every year.  If you supply only the date, then it will tweet on that date every month.  Any `yyyy-mm-dd` tweet(s) **supercede** `mm-dd` tweet(s) which **supercede** `dd` tweet(s) if they fall on the same date.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).
-* `RandomDatedTweetsFile = dated.txt`
-* `RandomDatedTweetsAtThisTime = 0145`
-* `RandomDatedTweetsTemplate = {0}`
+* `DatedTweetsFile = dated.txt`
+* `DatedTweetsAtThisTime = 0150`
+* `DatedTweetsTemplate = {0}`
 
 NOTE: you _can_ place [comments](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) in this file even if you use hashtags at the start of a tweet.
 
