@@ -18,8 +18,8 @@ BarnOwl requires two authorization "tokens" for each account it works with.  You
 BarnOwl needs to know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this option.  You can specify the base path here or you can specify a different base path for each account.
 * `BasePathForAccountFolders = /path/to/Twitter/accounts`
 
-Let's say we want BarnOwl to work with @BibleCryptogram and @rsnbrgr.  We'll create two folders in the base path **without the @ sign**:
-* /path/to/Twitter/accounts/BibleCryptogram
+Let's say we want BarnOwl to work with @QuoteCryptogram and @rsnbrgr.  We'll create two folders in the base path **without the @ sign**:
+* /path/to/Twitter/accounts/QuoteCryptogram
 * /path/to/Twitter/accounts/rsnbrgr
 
 You'll see below that it's easy to configure BarnOwl so multiple accounts can share files.  For example, they might all issue a shameless plug on a different day each week using the same tweets file.
@@ -132,18 +132,40 @@ _HootSuite limits the number of accounts based on what a customer will pay_
 Each account can override _any_ default program option.  This is especially important if you work with multiple accounts.  Place each account name in brackets and list its defaults below it.
 
 You only need to include options that must override a default value.  For example:
-* `[@BibleCryptogram]`
+* `[@QuoteCryptogram]`
 * `OAuthToken = value`
 * `OAuthSecret = value`
-* `RandomDailyTweetsTemplate = Can you solve today's KJV Bible verse #cryptogram? No letter represents itself:\n\n{0}`
+* `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{0}`
 * `RandomFridayTweetsAtThisTime = 1200`
 * `# We don't want this account to be a narcissist, so...`
-* `UnlikeTweetsFromTheseAccounts = @BibleCryptogram`
+* `UnlikeTweetsFromTheseAccounts = @Quote### Random day-of-the-week tweets
+BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name specifies the day of the week in place of `daily...`, _e.g._:
+* `RandomSundayTweetsFile = random_sunday.txt`
+* `RandomSundayTweetsAtThisTime = 0131`
+* `RandomSundayTweetsTemplate = {0}`
+* `RandomSundayTweetsAllowComments = True`
+
+**Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
+
+_HootSuite cannot yet send a sequence of day-of-the-week tweets for its customers_
+
+Cryptogram`
 * 
 * `[@rsnbrgr]`
 * `OAuthToken = value`
 * `OAuthSecret = value`
 
-Here we see @BibleCryptogram supplies its two account tokens; it changes one tweet template; it sets the random Friday tweets to go out at noon; and it tells BarnOwl to un-like its own tweets.  @rsnbrgr only supplies its two account tokens and accepts the defaults for everything else.
+Here we see @Quote### Random day-of-the-week tweets
+BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name specifies the day of the week in place of `daily...`, _e.g._:
+* `RandomSundayTweetsFile = random_sunday.txt`
+* `RandomSundayTweetsAtThisTime = 0131`
+* `RandomSundayTweetsTemplate = {0}`
+* `RandomSundayTweetsAllowComments = True`
+
+**Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
+
+_HootSuite cannot yet send a sequence of day-of-the-week tweets for its customers_
+
+Cryptogram supplies its two account tokens; it changes one tweet template; it sets the random Friday tweets to go out at noon; and it tells BarnOwl to un-like its own tweets.  @rsnbrgr only supplies its two account tokens and accepts the defaults for everything else.
 
 _HootSuite does not yet allow such granular control of defaults for Twitter accounts_
