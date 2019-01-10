@@ -31,7 +31,7 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 ## Tweet controls
 ### Immediate tweets
 BarnOwl can of course send tweet(s) immediately from a file you specify.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
-* `ImmediateTweetsFile = daily.txt`
+* `ImmediateTweetsFile = immediate.txt`
 * `ImmediateTweetsTemplate = {0}`
 * `ImmediateTweetsAllowComments = True`
 
