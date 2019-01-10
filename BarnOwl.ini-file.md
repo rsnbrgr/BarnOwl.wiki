@@ -47,7 +47,7 @@ BarnOwl can make immediate tweets reply to another tweet by its ID number which 
 
 ### Random daily tweets
 BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option (see above for a full explanation).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
-* `RandomDailyTweetsFile = daily.txt`
+* `RandomDailyTweetsFile = random_daily.txt`
 * `RandomDailyTweetsAtThisTime = 0130`
 * `RandomDailyTweetsTemplate = {0}`
 * `RandomDailyTweetsAllowComments = True`
@@ -56,17 +56,31 @@ _HootSuite cannot yet send a random daily tweet for its customers_
 
 ### Sequential daily tweets
 BarnOwl can send a sequence of daily tweets from a file you specify at a time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name begins with `Sequential...`.
+* `SequentialDailyTweetsFile = sequential_daily.txt`
+* `SequentialDailyTweetsAtThisTime = 0140`
+* `SequentialDailyTweetsTemplate = {0}`
+* `SequentialDailyTweetsAllowComments = True`
 
-Sequential daily tweets have an extra option to restart the series when BarnOwl reaches the end.  Set this value to "True" if you want it to repeat; set it to "False" if it is a one-time series of sequential tweets.
-
+Sequential daily tweets have an extra option to restart the series when BarnOwl reaches the end.  Set this value to "True" if you want it to repeat; set it to "False" if it is a one-time series of sequential tweets:
 * `SequentialDailyTweetsRestartAtEnd = False`
 
 ### Random day-of-the-week tweets
 BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name specifies the day of the week in place of `daily...`, _e.g._:
-* `RandomSundayTweetsFile = sunday.txt`
+* `RandomSundayTweetsFile = random_sunday.txt`
 * `RandomSundayTweetsAtThisTime = 0131`
 * `RandomSundayTweetsTemplate = {0}`
 * `RandomSundayTweetsAllowComments = True`
+
+**Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
+
+_HootSuite cannot yet send random day-of-the-week tweets for its customers_
+
+### Sequential day-of-the-week tweets
+BarnOwl can send an ordered series of tweets on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random day-of-the-week tweets (see above) except the option's name begins with `Sequential...`, _e.g._:
+* `SequentialSundayTweetsFile = sequential_sunday.txt`
+* `SequentialSundayTweetsAtThisTime = 0131`
+* `SequentialSundayTweetsTemplate = {0}`
+* `SequentialSundayTweetsAllowComments = True`
 
 **Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
 
