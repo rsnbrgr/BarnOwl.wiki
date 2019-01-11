@@ -138,36 +138,4 @@ You only need to include options that must override a default value.  For exampl
 * `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{0}`
 * `RandomFridayTweetsAtThisTime = 1200`
 * `# We don't want this account to be a narcissist, so...`
-* `UnlikeTweetsFromTheseAccounts = @QuoteCryptogram
-
-### Random day-of-the-week tweets
-BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name specifies the day of the week in place of `daily...`, _e.g._:
-* `RandomSundayTweetsFile = random_sunday.txt`
-* `RandomSundayTweetsAtThisTime = 0131`
-* `RandomSundayTweetsTemplate = {0}`
-* `RandomSundayTweetsAllowComments = True`
-
-**Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
-
-_HootSuite cannot yet send a sequence of day-of-the-week tweets for its customers_
-
-Cryptogram`
-* 
-* `[@rsnbrgr]`
-* `OAuthToken = value`
-* `OAuthSecret = value`
-
-### Random day-of-the-week tweets
-BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name specifies the day of the week in place of `daily...`, _e.g._:
-* `RandomSundayTweetsFile = random_sunday.txt`
-* `RandomSundayTweetsAtThisTime = 0131`
-* `RandomSundayTweetsTemplate = {0}`
-* `RandomSundayTweetsAllowComments = True`
-
-**Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
-
-_HootSuite cannot yet send a sequence of day-of-the-week tweets for its customers_
-
-Cryptogram supplies its two account tokens; it changes one tweet template; it sets the random Friday tweets to go out at noon; and it tells BarnOwl to un-like its own tweets.  @rsnbrgr only supplies its two account tokens and accepts the defaults for everything else.
-
-_HootSuite does not yet allow such granular control of defaults for Twitter accounts_
+* `UnlikeTweetsFromTheseAccounts = @QuoteCryptogram`
