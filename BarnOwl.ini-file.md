@@ -86,7 +86,7 @@ BarnOwl can send an ordered series of tweets on a specific day of the week (Sund
 
 _HootSuite cannot yet send a sequence of day-of-the-week tweets for its customers_
 
-###_Dated_ tweets
+### _Dated_ tweets
 BarnOwl can send a dated tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  This can prove useful if you want to tweet a "10 YEARS AGO TODAY" series, for example.
 
 Place each tweet on a line of its own in the file in the form of either:
