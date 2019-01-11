@@ -138,7 +138,9 @@ You only need to include options that must override a default value.  For exampl
 * `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{0}`
 * `RandomFridayTweetsAtThisTime = 1200`
 * `# We don't want this account to be a narcissist, so...`
-* `UnlikeTweetsFromTheseAccounts = @Quote### Random day-of-the-week tweets
+* `UnlikeTweetsFromTheseAccounts = @QuoteCryptogram
+
+### Random day-of-the-week tweets
 BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name specifies the day of the week in place of `daily...`, _e.g._:
 * `RandomSundayTweetsFile = random_sunday.txt`
 * `RandomSundayTweetsAtThisTime = 0131`
@@ -155,7 +157,7 @@ Cryptogram`
 * `OAuthToken = value`
 * `OAuthSecret = value`
 
-Here we see @Quote### Random day-of-the-week tweets
+### Random day-of-the-week tweets
 BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name specifies the day of the week in place of `daily...`, _e.g._:
 * `RandomSundayTweetsFile = random_sunday.txt`
 * `RandomSundayTweetsAtThisTime = 0131`
