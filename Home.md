@@ -5,7 +5,7 @@ Ultimately, BarnOwl exists to encourage HootSuite to incorporate its ideologies 
 * **[BibleCryptogram](https://twitter.com/BibleCryptogram):** daily cryptogram puzzles for the faithful who prefer the King James Version of the Holy Bible
 * **[ObamaCryptogram](https://twitter.com/ObamaCryptogram):** daily cryptogram puzzles of tweets from the 44th President of the United States
 * **[QuoteCryptogram](https://twitter.com/QuoteCryptogram):** daily cryptogram puzzles of famous quotes throughout history, no F-bombs
-* **[SolveCryptogram](https://twitter.com/SolveCryptogram):** a helpful bot that solves cryptogram puzzles ([documented here](https://github.com/rsnbrgr/SolveCryptogram/wiki/SolveCryptogram))
+* **[SolveCryptogram](https://twitter.com/SolveCryptogram):** a bot that helps you solve cryptogram puzzles ([documented here](https://github.com/rsnbrgr/SolveCryptogram/wiki/SolveCryptogram))
 * **[rsnbrgr](https://twitter.com/rsnbrgr):** the author's _personal_ Twitter account
 * **[vmyths](https://twitter.com/vmyths):** the author's _professional_ Twitter account
 
