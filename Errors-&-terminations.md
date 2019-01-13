@@ -3,19 +3,18 @@ BarnOwl is robust in its handling of Internet hiccups ... mainly because its aut
 # Terminating errors
 
 ## Any account fails to connect at startup
-BarnOwl **must** open a connection to Twitter at startup for every account you configure it to handle.  If _any_ account fails to connect, BarnOwl will write an error message to its log file and terminate.
+BarnOwl **must** open a connection to Twitter at startup for every account you configure it to handle.  If _any_ account fails to connect, BarnOwl will terminate after writing an error message to its log file.
 
 ## Program lacks application tokens
-BarnOwl **needs** application tokens in order to work with Twitter's API.  This product is a "case study" and so its author CANNOT supply his application tokens.  You gotta get your own tokens from Twitter.  Take it up with Twitter if you don't like it -- it's their rule.  BarnOwl will write an error message to its log file and terminate.
+BarnOwl **needs** application tokens in order to work with Twitter's API.  This product is a "case study" and so its author CANNOT supply his application tokens.  You gotta get your own tokens from Twitter.  Take it up with Twitter if you don't like it -- it's their rule.  BarnOwl will terminate after writing an error message to its log file.
 
 ## Program cannot rename a file extension
 BarnOwl **requires** permission to rename certain a file's extension in these situations:
 * after sending the last tweet an `ImmediateTweetsFile` file
 * after sending the last tweet in a `...TweetsFile` file where a daily or day-of-the-week tweet series has finished _and_ the corresponding `...RepeatAtEnd` option is "False".
 
-BarnOwl will rename the extension to .NNN, a numeric value.  This does two things: (1) it takes the file out of the lineup so it doesn't get re-processed, and (2) it archives the file in case you want to make small adjustments to it.
-
-If BarnOwl **fails** to rename the file extension, it will identify the file in an error message and terminate so the file doesn't get re-processed.
+BarnOwl will rename the extension to .NNN, a numeric value.  This does two things: (1) it takes the file out of the lineup so it doesn't get re-processed, and (2) it archives the file in case you want to make small adjustments to it. 
+ If it _fails_ to rename the file, BarnOwl will terminate after writing a message to its log file identifying the file it couldn't rename.
 
 # Non-terminating errors
 
