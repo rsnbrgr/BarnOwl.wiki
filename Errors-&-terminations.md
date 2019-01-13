@@ -8,9 +8,14 @@ BarnOwl _must_ open a connection to Twitter at startup for every account you con
 ## Program lacks application tokens
 BarnOwl _needs_ application tokens in order to work with Twitter's API.  This product is a "case study" and so its author CANNOT supply his application tokens.  You gotta get your own tokens from Twitter.  Take it up with Twitter if you don't like it -- it's their rule.  BarnOwl will write an error message to its log file and terminate.
 
-## Unknown value for day of the week
-BarnOwl can send tweets on a specific day of the week, _e.g._ every Sunday.  If for some reason it encounters a bizarre value for the day of the week, it will write an error message to its log file and terminate.
+## Program cannot rename a file extension
+BarnOwl **needs** permission to rename certain a file's extension in these situations:
+* after sending the last tweet an `ImmediateTweetsFile` file
+* after sending the last tweet in a `...TweetsFile` file where a daily or day-of-the-week tweet series has finished _and_ the corresponding `...RepeatAtEnd` option is "False".
 
+BarnOwl will rename the extension to .NNN, a numeric value.  This does two things: (1) it takes the file out of the lineup so it doesn't get re-processed, and (2) it archives the file in case you want to make small adjustments to it.
+
+If BarnOwl **fails** to rename the file extension, it will identify the file in an error message and terminate so the file doesn't get re-processed.
 
 # Non-terminating errors
 
