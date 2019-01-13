@@ -23,7 +23,7 @@ HootSuite requires a specific date/time for a tweet if it won't publish immediat
 * day(s) of the month at given time(s), tweeted in order or picked at random
 * date(s) of the year at given time(s), tweeted in order or picked at random
 
-This means any given Twitter _persona_ can issue two tweets daily; and a tweet every Monday; and three tweets every 15th of the month; and a tweet every October 4th; and a tweet on 25 September 2021.
+This means any given Twitter _persona_ can issue two tweets daily; and a tweet every Monday; and a tweet every 15th of the month; and a tweet every October 4th; and a tweet on 25 September 2021.
 
 ### Robust defaults
 HootSuite assumes many defaults.  BarnOwl lets you [tailor the defaults for each account](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file) if you wish, with granular defaults for each _type_ of tweet.  This means you can send out daily tweets at 1:29am & 2:11pm; tweets on Mondays at 4:17pm; tweets every 15th of the month at 3:23am; tweets every October 4th at 6:09pm; and a tweet on 25 Sep 2021 at 8:30am.
