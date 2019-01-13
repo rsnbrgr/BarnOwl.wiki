@@ -1,7 +1,7 @@
 # BarnOwl: better support for Twitter than HootSuite
 BarnOwl began as a [Twitter rant](https://twitter.com/rsnbrgr/status/1044359119610634241) after the author purchased a $760 Linux laptop just to teach "a thing or two" to the programmers behind the for-profit "HootSuite" application.  The author is an old mainframe analyst who believes HootSuite "make[s its] customers type & mouseclick to the point of tedium so their bosses can see them 'working' all the time."  This project will "tackle the tedium," "add functionality," and "remove arbitrary limitations" found in HootSuite.
 
-Ultimately, BarnOwl exists to encourage HootSuite to incorporate its ideologies into their product line.  The author himself will use BarnOwl to support various Twitter accounts under his control:
+Ultimately, BarnOwl exists to encourage HootSuite to incorporate its ideologies into their product line.  The author himself uses it to support various Twitter accounts under his control:
 * **[BibleCryptogram](https://twitter.com/BibleCryptogram):** daily cryptogram puzzles for the faithful who prefer the King James Version of the Holy Bible
 * **[ObamaCryptogram](https://twitter.com/ObamaCryptogram):** daily cryptogram puzzles of tweets from the 44th President of the United States
 * **[QuoteCryptogram](https://twitter.com/QuoteCryptogram):** daily cryptogram puzzles of famous quotes throughout history, no F-bombs
