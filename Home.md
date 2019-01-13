@@ -35,13 +35,13 @@ This means any given Twitter _persona_ can issue two tweets daily; and a tweet e
 HootSuite assumes many defaults.  BarnOwl lets you [tailor the defaults for each account](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file) if you wish, with granular defaults for each _type_ of tweet.  This means you can send out daily tweets at 1:29am & 2:11pm; tweets on Mondays at 4:17pm; tweets every 15th of the month at 3:23am; tweets every October 4th at 6:09pm; and a tweet on 25 Sep 2021 at 8:30am.
 
 ### Prepend & append text
-HootSuite doesn't let you arbitrarily specify or change standard portions of text across multiple tweets.  BarnOwl lets you specify _templates_ -- with different templates for each day of the week, for tweets sent randomly, for tweets sent sequentially, and so on.  For example, if you set up a random Friday series of tweets, this means you could:
+HootSuite doesn't let you arbitrarily specify or change standard portions of text across multiple tweets.  BarnOwl lets you specify numerous granular _templates_.  For example, if you set up a random Friday series of tweets, this means you could:
 * create a tweets file with just one Twitter handle per line
 * specify a template "Our #ff this week is {0} ... BarnOwl makes it happen!"
 
 and a randomly generated tweet on Fridays might read "Our #ff this week is @SwiftOnSecurity ... BarnOwl makes it happen!"
 
-Prepend & append is _granular_.  You can specify different text for each account, and for your daily tweets, and for your day-of-the-week tweets, and for tweets sent out immediately, and for tweets sent out in random order, and for tweets sent out in sequential order, and for...
+Prepend & append is _granular_.  Within each account you can specify different templates for daily random/sequential tweets, and for random/sequential day-of-the-week tweets, and for tweets sent out immediately, and for tweets sent out on specific dates...
 
 ### Give your "likes" a _lifespan_
 HootSuite doesn't "unlike" tweets after a given time.  BarnOwl can place a lifespan on your likes if you so choose.  It will check each Twitter _persona_ daily (at a time you can specify) and undo any likes older than NNN days.  Each _persona_ can specify a different lifespan or leave them alone.
