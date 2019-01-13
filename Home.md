@@ -2,12 +2,12 @@
 BarnOwl began as a [Twitter rant](https://twitter.com/rsnbrgr/status/1044359119610634241) after the author purchased a $760 Linux laptop just to teach "a thing or two" to the programmers behind the for-profit "HootSuite" application.  The author is an old mainframe analyst who believes HootSuite "make[s its] customers type & mouseclick to the point of tedium so their bosses can see them 'working' all the time."  This project will "tackle the tedium," "add functionality," and "remove arbitrary limitations" found in HootSuite.
 
 Ultimately, BarnOwl exists to encourage HootSuite to incorporate its ideologies into their product line.  The author himself will use BarnOwl to support various Twitter accounts under his control:
-* **BibleCryptogram:** daily cryptogram puzzles for the faithful who prefer the King James Version of the Holy Bible
-* **ObamaCryptogram:** daily cryptogram puzzles of tweets from the 44th President of the United States
-* **QuoteCryptogram:** daily cryptogram puzzles of famous quotes throughout history, no F-bombs
-* **SolveCryptogram:** a helpful bot that solves cryptogram puzzles ([documented here](https://github.com/rsnbrgr/SolveCryptogram/wiki/SolveCryptogram))
-* **rsnbrgr:** the author's personal Twitter account
-* **vmyths:** the author's professional Twitter account
+* **[BibleCryptogram](https://twitter.com/BibleCryptogram):** daily cryptogram puzzles for the faithful who prefer the King James Version of the Holy Bible
+* **[ObamaCryptogram=](https://twitter.com/ObamaCryptogram):** daily cryptogram puzzles of tweets from the 44th President of the United States
+* **[QuoteCryptogram](https://twitter.com/QuoteCryptogram):** daily cryptogram puzzles of famous quotes throughout history, no F-bombs
+* **[SolveCryptogram](https://twitter.com/SolveCryptogram):** a helpful bot that solves cryptogram puzzles ([documented here](https://github.com/rsnbrgr/SolveCryptogram/wiki/SolveCryptogram))
+* **[rsnbrgr](https://twitter.com/rsnbrgr):** the author's _personal_ Twitter account
+* **[vmyths](https://twitter.com/vmyths):** the author's _professional_ Twitter account
 
 ## Fundamental difference between the two
 HootSuite falls into the "software as a service" category: it exists online using a web-based or app-based user interface.  They do all the administrative work in the cloud and you play only the role of a user.
