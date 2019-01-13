@@ -13,7 +13,9 @@ BarnOwl **requires** permission to rename a file's extension in these situations
 * after sending the last tweet an `ImmediateTweetsFile` file
 * after sending the last tweet in a `...TweetsFile` file where a daily or day-of-the-week tweet series has finished _and_ the corresponding `...RepeatAtEnd` option is "False".
 
-BarnOwl will rename the extension to .NNN, a numeric value.  This does two things: (1) it takes the file out of the lineup so it doesn't get re-processed, and (2) it archives the file in case you want to make adjustments to it and go again.  If it _fails_ to rename the file, BarnOwl will terminate after writing a message to its log file identifying the file it couldn't rename.
+BarnOwl will rename the extension to .NNN, a numeric value.  This does two things: (1) it takes the file out of the lineup so it doesn't get re-processed, and (2) it archives the file in case you want to make adjustments to it and go again.
+
+If it _fails_ to rename the file, BarnOwl will terminate after writing a message to its log file identifying the file it couldn't rename.
 
 # Non-terminating errors
 
