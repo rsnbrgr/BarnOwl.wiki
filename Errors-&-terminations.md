@@ -9,7 +9,7 @@ BarnOwl **must** open a connection to Twitter at startup for every account you c
 BarnOwl **needs** application tokens in order to work with Twitter's API.  This product is a "case study" and so its author CANNOT supply his application tokens.  You gotta get your own tokens from Twitter.  Take it up with Twitter if you don't like it -- it's their rule.  BarnOwl will terminate after writing an error message to its log file.
 
 ## Program cannot rename a file extension
-BarnOwl **requires** permission to rename certain a file's extension in these situations:
+BarnOwl **requires** permission to rename a file's extension in these situations:
 * after sending the last tweet an `ImmediateTweetsFile` file
 * after sending the last tweet in a `...TweetsFile` file where a daily or day-of-the-week tweet series has finished _and_ the corresponding `...RepeatAtEnd` option is "False".
 
