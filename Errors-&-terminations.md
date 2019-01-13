@@ -3,13 +3,13 @@ BarnOwl is robust in its handling of Internet hiccups ... mainly because its aut
 # Terminating errors
 
 ## Any account fails to connect at startup
-BarnOwl _must_ open a connection to Twitter at startup for every account you configure it to handle.  If _any_ account fails to connect, BarnOwl will write an error message to its log file and terminate.  Linux users can run the ./repeat_BarnOwl script if their Internet service proves unreliable.
+BarnOwl **must** open a connection to Twitter at startup for every account you configure it to handle.  If _any_ account fails to connect, BarnOwl will write an error message to its log file and terminate.
 
 ## Program lacks application tokens
-BarnOwl _needs_ application tokens in order to work with Twitter's API.  This product is a "case study" and so its author CANNOT supply his application tokens.  You gotta get your own tokens from Twitter.  Take it up with Twitter if you don't like it -- it's their rule.  BarnOwl will write an error message to its log file and terminate.
+BarnOwl **needs** application tokens in order to work with Twitter's API.  This product is a "case study" and so its author CANNOT supply his application tokens.  You gotta get your own tokens from Twitter.  Take it up with Twitter if you don't like it -- it's their rule.  BarnOwl will write an error message to its log file and terminate.
 
 ## Program cannot rename a file extension
-BarnOwl **needs** permission to rename certain a file's extension in these situations:
+BarnOwl **requires** permission to rename certain a file's extension in these situations:
 * after sending the last tweet an `ImmediateTweetsFile` file
 * after sending the last tweet in a `...TweetsFile` file where a daily or day-of-the-week tweet series has finished _and_ the corresponding `...RepeatAtEnd` option is "False".
 
