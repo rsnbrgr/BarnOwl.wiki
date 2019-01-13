@@ -35,10 +35,9 @@ This means any given Twitter _persona_ can issue two tweets daily; and a tweet e
 HootSuite assumes many defaults.  BarnOwl lets you [tailor the defaults for each account](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file) if you wish, with granular defaults for each _type_ of tweet.  This means you can send out daily tweets at 1:29am & 2:11pm; tweets on Mondays at 4:17pm; tweets every 15th of the month at 3:23am; tweets every October 4th at 6:09pm; and a tweet on 25 Sep 2021 at 8:30am.
 
 ### Prepend & append text
-HootSuite doesn't let you arbitrarily specify or change standard portions of text across multiple tweets.  BarnOwl lets you prepend & append the text of your choice to each tweet.  This means you can:
-* create a series of tweets each with just a Twitter handle
-* specify to prepend "Our #ff this week is"
-* specify to append "... BarnOwl makes it happen!"
+HootSuite doesn't let you arbitrarily specify or change standard portions of text across multiple tweets.  BarnOwl lets you specify templates for your tweets -- and you can set up different templates for each day of the week.  If you set up a random Friday series of tweets, for example, this means you could:
+* create a tweets file with just one Twitter handle per line
+* specify a template "Our #ff this week is {0}... BarnOwl makes it happen!"
 
 and a randomly generated tweet on Fridays might read "Our #ff this week is @SwiftOnSecurity ... BarnOwl makes it happen!"
 
