@@ -133,9 +133,9 @@ BarnOwl knows which account(s) to work with because they appear in brackets, `e.
 
 _HootSuite limits the number of accounts based on what a customer will pay_
 
-Each account can override _any_ default program option.  This is especially important if you work with multiple accounts.  Place each account name in brackets and list its defaults below it.
+Each account can override _any_ default program option.  This is especially important if you work with multiple accounts.  Place each account name in brackets and list any override values below it.
 
-You only need to include options that must override a default value.  For example:
+**ADVICE:** don't touch the default values.  You only need to include options that must _override_ a default value.  For example:
 * `[@QuoteCryptogram]`
 * `OAuthToken = value`
 * `OAuthSecret = value`
