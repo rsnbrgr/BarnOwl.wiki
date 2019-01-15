@@ -25,8 +25,10 @@ Let's say we want BarnOwl to work with @QuoteCryptogram and @rsnbrgr.  We'll cre
 You'll see below that it's easy to configure BarnOwl so multiple accounts can share files.  For example, they might all issue a shameless plug on a different day each week using the same tweets file.
 
 ## Maximum tweet length
-BarnOwl can construct a tweet in various ways.  When it does so, it will make decisions based on a maximum length value.  Twitter _currently_ allows up to 280 characters but you might decide to reduce this value.  This may prove useful if you obtain a text file of inspirational quotes but you only want to tweet the short & pithy ones.  If you tell BarnOwl to randomly build tweets from that file, it will skip any lines that push the tweet over this value.
+BarnOwl can construct a tweet in various ways.  When it does so, it will make decisions based on a maximum length value.  Twitter _currently_ allows up to 280 characters but you might decide to reduce this value for certain account(s).  This may prove useful if you obtain a text file of inspirational quotes but you only want to tweet the short & pithy ones.  If you tell BarnOwl to randomly build tweets from that file, it will skip any lines that push the tweet over this value.
 * `MaxTweetLength = 280`
+
+**ADVICE:** don't touch the _default_ `MaxTweetLength` value.  Instead, override it only for the account(s) that need a smaller value.
 
 ## Tweet controls
 ### Immediate tweets
