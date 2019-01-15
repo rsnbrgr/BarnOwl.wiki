@@ -1,6 +1,13 @@
 Twitter is a finicky beast -- and we can describe BarnOwl as a finicky beast, too, in that you work with it via text files.  Things can happen.  Let's troubleshoot your problem!
 
 # Length issues
-If you create tweet files in some automated fashion, e.g. you parsed a list of memorable quotes, some of them may be too long for Twitter to accept.  BarnOwl watches the .ini file's `MaxTweetLength` value ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#maximum-tweet-length) for details) and it ,will **ignore** tweets that exceed the length you specify.
-* Is your tweet longer than Twitter's allowed limit (currently 280 characters)?
-* Is your tweet longer than the `MaxTweetLength` value in BarnOwl.ini file?
+Realize that some lines may be too long if you build tweet files in some automated fashion, _e.g._ you parsed each line from Shakespeare's sonnet #18.  Check the following:
+* Is the tweet longer than Twitter's 280-character limit?  Shorten it if you can.
+* Is the tweet longer than the `MaxTweetLength` value in [BarnOwl.ini](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#maximum-tweet-length)?  Shorten it if you can.
+* Does the tweet contain one or more long URLs?  Use your favorite URL shortener.
+
+# Duplication issues
+Twitter doesn't like duplicate tweets.  Check the following:
+* Are you testing BarnOwl and you tried to send the same tweet twice in a row?  **Stop doing that, Rob!**
+* Is the tweet identical to the previous tweet you sent _even if you deleted it_?  Change the text so Twitter doesn't flag it as a duplicate of the previous (deleted) tweet.
+* Are you using a relatively small random file and BarnOwl randomly sent the same tweet twice in a row?  Send the file sequentially instead.  **Note:** Unix and PowerShell have commands to randomize a text file's content; then you can configure BarnOwl to tweet it sequentially.
