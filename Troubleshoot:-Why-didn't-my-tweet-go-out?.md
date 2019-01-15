@@ -3,7 +3,9 @@ Twitter is a finicky beast -- and we can describe BarnOwl as a finicky beast, to
 # Length issues
 Realize that some lines may be too long if you build tweet files in some automated fashion, _e.g._ you parsed each line from Shakespeare's sonnet #18.  Check the following:
 * Is the tweet longer than Twitter's 280-character limit?  Shorten it if you can.
-* Is the tweet longer than the `MaxTweetLength` value in [BarnOwl.ini](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#maximum-tweet-length)?  Shorten it if you can.
+* Is the tweet longer than the `MaxTweetLength` value in [BarnOwl.ini](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#maximum-tweet-length)?
+** Shorten the tweet if you can
+** Set the _default_ `MaxTweetLength` value to 280 and override it only for the account(s) that need a smaller value.
 * Does the tweet contain one or more long URLs?  Use your favorite URL shortener.
 
 # Duplication issues
