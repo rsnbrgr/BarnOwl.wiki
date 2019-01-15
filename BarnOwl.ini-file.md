@@ -10,7 +10,7 @@ Twitter requires that BarnOwl users [obtain a pair of developer application code
 * `ApplicationSecret = value`
 
 ## Account tokens
-BarnOwl requires two authorization "tokens" for each account it works with.  You can specify account tokens here if you only use one account.  If BarnOwl will operate with multiple accounts, then you must specify the tokens within each account's default options (see below).
+BarnOwl requires two authorization "tokens" for each account it works with.  You can specify account tokens here if you only use one account.  If BarnOwl will operate with multiple accounts, then you must specify the tokens within each account's options (see below).
 * `OAuthToken = value or blank`
 * `OAuthSecret = value or blank`
 
