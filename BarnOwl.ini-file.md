@@ -4,14 +4,14 @@ The `BarnOwl.ini` file initializes many parameters for the overall program and f
 We begin with the default program options.  You can **override** any or all of these default values for **each** Twitter account BarnOwl processes ([see below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides)).
 * `[DEFAULT]`
 
-## Development options
-BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate after performing one round of duties by setting this option to "True":
-* `StopAfterOneRoundOfDuties = False`
-
 ## Application tokens
 Twitter requires that BarnOwl users [obtain a pair of developer application codes](https://apps.twitter.com).  This product is part of a case study, _not_ an app in the traditional sense -- so you'll need to specify your own application codes here:
 * `ApplicationToken = value`
 * `ApplicationSecret = value`
+
+## Development options
+BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate after performing one round of duties by setting this option to "True":
+* `StopAfterOneRoundOfDuties = False`
 
 ## Account tokens
 BarnOwl requires two authorization "tokens" for each account it works with.  If BarnOwl will operate with multiple accounts, then you _must_ specify the tokens within each account's options (see below).
