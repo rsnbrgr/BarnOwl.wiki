@@ -5,7 +5,7 @@ We begin with the default program options.  You can **override** any or all of t
 * `[DEFAULT]`
 
 ## Application tokens
-Twitter requires that BarnOwl users [obtain a pair of developer application codes](https://apps.twitter.com).  This product is part of a case study, _not_ an app in the traditional sense.  Specify your application codes here:
+Twitter requires that BarnOwl users [obtain a pair of developer application codes](https://apps.twitter.com).  This product is part of a case study, _not_ an app in the traditional sense -- so you'll need to specify your own application codes here:
 * `ApplicationToken = value`
 * `ApplicationSecret = value`
 
