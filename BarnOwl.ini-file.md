@@ -9,16 +9,16 @@ Twitter requires that BarnOwl users [obtain a pair of developer application code
 * `ApplicationToken = value`
 * `ApplicationSecret = value`
 
-## Development options
-BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate after performing one round of duties by setting this option to "True":
-* `StopAfterOneRoundOfDuties = False`
-
 ## Account tokens
 BarnOwl requires two authorization "tokens" for each account it works with.  If BarnOwl will operate with multiple accounts, then you _must_ specify the tokens within each account's options (see below).
 * `OAuthToken = value or blank`
 * `OAuthSecret = value or blank`
 
 **ADVICE:** don't touch these default `OAuth..` values.  You should _override them_ for each account.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
+
+## Testing options
+BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate after performing one round of duties by setting this option to "True":
+* `StopAfterOneRoundOfDuties = False`
 
 ## Base path for account folders
 BarnOwl needs to know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this option.  You can specify the base path here or you can specify a different base path for each account.
