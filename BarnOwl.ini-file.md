@@ -34,7 +34,7 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 ### Immediate tweets
 BarnOwl can of course send tweet(s) immediately from a file you specify.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
 * `ImmediateTweetsFile = immediate.txt`
-* `ImmediateTweetsTemplate = {0}`
+* `ImmediateTweetsTemplate = {tweet}`
 * `ImmediateTweetsAllowComments = True`
 
 BarnOwl can "thread" multiple immediate tweets in a file as a series of replies.  If you set this to "False", then multiple immediate tweets in a file will go out each as its own independent status, not as a reply or as a thread.
@@ -53,7 +53,7 @@ BarnOwl can make immediate tweets reply to another tweet by its ID number which 
 BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
 * `RandomDailyTweetsFile = random_daily.txt`
 * `RandomDailyTweetsAtThisTime = 0130`
-* `RandomDailyTweetsTemplate = {0}`
+* `RandomDailyTweetsTemplate = {tweet}`
 * `RandomDailyTweetsAllowComments = True`
 
 _HootSuite cannot yet send a random daily tweet for its customers_
@@ -62,7 +62,7 @@ _HootSuite cannot yet send a random daily tweet for its customers_
 BarnOwl can send a sequence of daily tweets from a file you specify at a time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name begins with `Sequential...`.
 * `SequentialDailyTweetsFile = sequential_daily.txt`
 * `SequentialDailyTweetsAtThisTime = 0140`
-* `SequentialDailyTweetsTemplate = {0}`
+* `SequentialDailyTweetsTemplate = {tweet}`
 * `SequentialDailyTweetsAllowComments = True`
 
 Sequential daily tweets have an extra option to restart the series when BarnOwl reaches the end.  Set this value to "True" if you want it to repeat; set it to "False" if it is a one-time series of sequential tweets:
@@ -72,7 +72,7 @@ Sequential daily tweets have an extra option to restart the series when BarnOwl 
 BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name specifies the day of the week in place of `daily...`, _e.g._:
 * `RandomSundayTweetsFile = random_sunday.txt`
 * `RandomSundayTweetsAtThisTime = 0131`
-* `RandomSundayTweetsTemplate = {0}`
+* `RandomSundayTweetsTemplate = {tweet}`
 * `RandomSundayTweetsAllowComments = True`
 
 **Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
@@ -83,7 +83,7 @@ _HootSuite cannot yet send random day-of-the-week tweets for its customers_
 BarnOwl can send an ordered series of tweets on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random day-of-the-week tweets (see above) except the option's name begins with `Sequential...`, _e.g._:
 * `SequentialSundayTweetsFile = sequential_sunday.txt`
 * `SequentialSundayTweetsAtThisTime = 0131`
-* `SequentialSundayTweetsTemplate = {0}`
+* `SequentialSundayTweetsTemplate = {tweet}`
 * `SequentialSundayTweetsAllowComments = True`
 
 **Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
@@ -101,7 +101,7 @@ Place each tweet on a line of its own in the file in the form of either:
 If you start a date with its year, BarnOwl will send your tweet on that specific date.  If you start a date with its month, it will tweet on that date every year.  If you supply only the date, then it will tweet on that date every month.  Any `yyyy-mm-dd` tweet(s) **supercede** `mm-dd` tweet(s) which **supercede** `dd` tweet(s) if they fall on the same date.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).
 * `DatedTweetsFile = dated.txt`
 * `DatedTweetsAtThisTime = 0150`
-* `DatedTweetsTemplate = {0}`
+* `DatedTweetsTemplate = {tweet}`
 
 NOTE: you _can_ place [comments](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) in this file even if you use hashtags at the start of a tweet.
 
@@ -141,7 +141,7 @@ Each account can override _any_ default program option.  This is especially impo
 * `OAuthSecret = value`
 * `# We want pithy quotes for this account, so reduce the max tweet length...`
 * `MaxTweetLength = 210`
-* `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{0}`
+* `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{tweet}`
 * `RandomFridayTweetsAtThisTime = 1200`
 * `# We don't want this account to be a narcissist, so...`
 * `UnlikeTweetsFromTheseAccounts = @QuoteCryptogram`
