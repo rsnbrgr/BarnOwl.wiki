@@ -35,3 +35,10 @@ BarnOwl constructs tweets based on a **template** that can be unique for each fi
 NOTE: the max length for a given tweet includes any text in that tweet's template.
 
 _HootSuite cannot yet provide a template feature for its bulk uploads_
+
+## SECURITY DECISION
+[Python PEP 3101](https://www.python.org/dev/peps/pep-3101/#id29) discusses the "security considerations" for the type of string formatting used for the `...Template` options.  BarnOwl's author has considered this.
+
+BarnOwl **trusts** the template formatting commands you specify in the .ini file.  This gives you the _power_ to decide where to insert a tweet within the template -- _plus_ you can take full advantage of other features in Python's `string.format()` method if (repeat: "if") you know the language.  But you must restart the program if you change a template; BarnOwl provides no mechanism to change templates on-the-fly.
+
+BarnOwl **disregards** formatting commands (and every other type of command) in the text of a tweet.  This gives you the _security_ to write or append to tweet files on-the-fly; you don't need to restart the program.  For example, you might [scrape the Dow Jones index each day at the closing bell](https://stackoverflow.com/questions/26790955/scraping-yahoo-finance-for-dow-index-in-python) and write it to an immediate.txt file.  If by some chance a dangerous über-hacker injected a cyber pathogen into your text, it would go out as ... well, _plain ol' text_.
