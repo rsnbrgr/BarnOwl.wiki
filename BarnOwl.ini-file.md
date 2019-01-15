@@ -14,9 +14,13 @@ BarnOwl requires two authorization "tokens" for each account it works with.  You
 * `OAuthToken = value or blank`
 * `OAuthSecret = value or blank`
 
+**ADVICE:** don't touch these default `OAuth..` values.  You can _override them_ for each account.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
+
 ## Base path for account folders
 BarnOwl needs to know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this option.  You can specify the base path here or you can specify a different base path for each account.
 * `BasePathForAccountFolders = /path/to/Twitter/accounts`
+
+**ADVICE:** You can _override it_ for an account(s) that resides in a special location, _e.g._ a shared folder for team collaborations.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
 
 Let's say we want BarnOwl to work with @QuoteCryptogram and @rsnbrgr.  We'll create two folders in the base path **without the @ sign**:
 * /path/to/Twitter/accounts/QuoteCryptogram
@@ -28,7 +32,7 @@ You'll see below that it's easy to configure BarnOwl so multiple accounts can sh
 BarnOwl can construct a tweet in various ways.  When it does so, it will make decisions based on a maximum length value.  Twitter _currently_ allows up to 280 characters but you might decide to reduce this value for certain account(s).  This may prove useful if you obtain a text file of inspirational quotes but you only want to tweet the short & pithy ones.  If you tell BarnOwl to randomly build tweets from that file, it will skip any lines that push the tweet over this value.
 * `MaxTweetLength = 280`
 
-**ADVICE:** don't touch the default `MaxTweetLength` value.  You can _override it_ for the specific account(s) that need a smaller value.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
+**ADVICE:** don't touch this default `MaxTweetLength` value.  You can _override it_ for the specific account(s) that need a smaller value.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
 
 ## Tweet controls
 ### Immediate tweets
