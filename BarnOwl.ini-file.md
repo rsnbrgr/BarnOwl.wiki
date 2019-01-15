@@ -139,7 +139,7 @@ You only need to include options that must override a default value.  For exampl
 * `[@QuoteCryptogram]`
 * `OAuthToken = value`
 * `OAuthSecret = value`
-* # We want pithy quotes for this account, so reduce the max tweet length...
+* `# We want pithy quotes for this account, so reduce the max tweet length...`
 * `MaxTweetLength = 210`
 * `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{0}`
 * `RandomFridayTweetsAtThisTime = 1200`
