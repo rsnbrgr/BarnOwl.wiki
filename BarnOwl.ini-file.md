@@ -28,7 +28,7 @@ You'll see below that it's easy to configure BarnOwl so multiple accounts can sh
 BarnOwl can construct a tweet in various ways.  When it does so, it will make decisions based on a maximum length value.  Twitter _currently_ allows up to 280 characters but you might decide to reduce this value for certain account(s).  This may prove useful if you obtain a text file of inspirational quotes but you only want to tweet the short & pithy ones.  If you tell BarnOwl to randomly build tweets from that file, it will skip any lines that push the tweet over this value.
 * `MaxTweetLength = 280`
 
-**ADVICE:** don't touch the _default_ `MaxTweetLength` value.  Instead, override it only for the account(s) that need a smaller value.
+**ADVICE:** don't touch the default `MaxTweetLength` value.  You can _override it_ for the specific account(s) that need a smaller value.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
 
 ## Tweet controls
 ### Immediate tweets
@@ -139,6 +139,8 @@ You only need to include options that must override a default value.  For exampl
 * `[@QuoteCryptogram]`
 * `OAuthToken = value`
 * `OAuthSecret = value`
+* # We want pithy quotes for this account, so reduce the max tweet length...
+* `MaxTweetLength = 210`
 * `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{0}`
 * `RandomFridayTweetsAtThisTime = 1200`
 * `# We don't want this account to be a narcissist, so...`
