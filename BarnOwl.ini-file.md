@@ -5,7 +5,7 @@ We begin with the default program options.  You can **override** any or all of t
 * `[DEFAULT]`
 
 ## Development options
-BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop (or the code you modify).  You can make BarnOwl terminate after performing one round of duties by setting this option to "True":
+BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate after performing one round of duties by setting this option to "True":
 * `StopAfterOneRoundOfDuties = False`
 
 ## Application tokens
