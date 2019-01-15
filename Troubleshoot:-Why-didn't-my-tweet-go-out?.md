@@ -13,3 +13,6 @@ Twitter doesn't like duplicate tweets.  Check the following:
 * Are you testing BarnOwl and you tried to send the same tweet twice in a row?  **Stop doing that, Rob!**
 * Is the tweet identical to the previous tweet you sent _even if you deleted it_?  Change the text so Twitter doesn't flag it as a duplicate of the previous (deleted) tweet.
 * Are you using a relatively small random file and BarnOwl randomly sent the same tweet twice in a row?  Send the file sequentially instead.  **Note:** Unix and PowerShell have commands to randomize a text file's content; then you can configure BarnOwl to tweet it sequentially.
+
+# Hashtag issues
+* Did you start off with a "#" hashtag as the first character in the tweet?  Set the corresponding `...AllowsComments` option in the .ini file to "False"  to allow hashtags in the first character of a tweet.
