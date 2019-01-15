@@ -1,4 +1,4 @@
-The `BarnOwl.ini` file initializes many parameters for the overall program and each Twitter account.  Please store it in the same location as BarnOwl.py.  This file allows for [comments and blank lines](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates).
+The `BarnOwl.ini` file initializes many parameters for the overall program and for each Twitter account.  Please store it in the same location as BarnOwl.py.  This file allows for [comments and blank lines](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates).
 
 # Program defaults
 We begin with the default program options.  You can **override** any or all of these default values for **each** Twitter account BarnOwl processes ([see below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides)).
