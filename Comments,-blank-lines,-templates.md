@@ -34,7 +34,7 @@ BarnOwl constructs tweets based on a **template** that can be unique for each fi
 
 
 ## Security decision for templates
-[Python PEP 3101](https://www.python.org/dev/peps/pep-3101/#id29) discusses the "security considerations" for the type of string formatting used for the `...Template` options.  BarnOwl's author has considered this.
+[Python PEP 3101](https://www.python.org/dev/peps/pep-3101/#id29) discusses the "security considerations" for the type of string formatting used for BarnOwl's `...Template` options.  The author has considered this.
 
 BarnOwl **trusts** the template formatting commands you specify in the .ini file.  This gives you the _power_ to decide where to insert a tweet within the template -- _plus_ you can take full advantage of other features in Python's `string.format()` method if (repeat: "if") you know the language.  But you must restart the program if you change a template; BarnOwl provides no mechanism to change templates on-the-fly.
 
