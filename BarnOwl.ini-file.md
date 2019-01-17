@@ -4,23 +4,23 @@ The `BarnOwl.ini` file initializes many parameters for the overall program and f
 We begin with the default program options.  You can **override** any or all of these default values for **each** Twitter account BarnOwl processes ([see below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides)).
 * `[DEFAULT]`
 
-## Application tokens
+## Tokens
+Twitter requires four _tokens_ to verify both your application and your account access.
+
+### Application tokens
 Twitter requires that BarnOwl users [obtain a pair of developer application codes](https://apps.twitter.com).  This product is part of a case study, _not_ an app in the traditional sense -- so you'll need to specify your own application codes here:
 * `ApplicationToken = value`
 * `ApplicationSecret = value`
 
-## Account tokens
+### Account tokens
 BarnOwl requires two authorization "tokens" for each account it works with.  If BarnOwl will operate with multiple accounts, then you _must_ specify the tokens within each account's options (see below).
 * `OAuthToken = value or blank`
 * `OAuthSecret = value or blank`
 
 **ADVICE:** don't touch these default `OAuth..` values.  You should _override them_ for each account.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
 
-## Testing options
-BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate after performing one round of duties by setting this option to "True":
-* `StopAfterOneRoundOfDuties = False`
-
-## Base path for account folders
+## Other options
+### Base path for account folders
 BarnOwl needs to know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this option.  You can specify the base path here or you can specify a different base path for each account.
 * `BasePathForAccountFolders = /path/to/Twitter/accounts`
 
@@ -32,11 +32,15 @@ Let's say we want BarnOwl to work with @QuoteCryptogram and @rsnbrgr.  We'll cre
 
 You'll see below that it's easy to configure BarnOwl so multiple accounts can share files.  For example, they might all issue a shameless plug on a different day each week using the same tweets file.
 
-## Maximum tweet length
+### Maximum tweet length
 BarnOwl can construct a tweet in various ways.  When it does so, it will make decisions based on a maximum length value.  Twitter _currently_ allows up to 280 characters but you might decide to reduce this value for certain account(s).  This may prove useful if you obtain a text file of inspirational quotes but you only want to tweet the short & pithy ones.  If you tell BarnOwl to randomly build tweets from that file, it will skip any lines that push the tweet over this value.
 * `MaxTweetLength = 280`
 
 **ADVICE:** don't touch this default `MaxTweetLength` value.  You can _override it_ for the specific account(s) that need a smaller value.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
+
+### Testing options
+BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate after performing one round of duties by setting this option to "True":
+* `StopAfterOneRoundOfDuties = False`
 
 ## Tweet controls
 **ADVICE:** only change these default values if you want to apply them to every account.  (For example, a German speaker might change "friday.txt" to "freitag.txt".)  Otherwise you can _override them_ as needed for any particular account.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
@@ -44,7 +48,7 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 ### Immediate tweets
 BarnOwl can of course send tweet(s) immediately from a file you specify.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
 * `ImmediateTweetsFile = immediate.txt`
-* `ImmediateTweetsTemplate = {tweet}`
+* `ImmediateTweetsTemplate = {text}`
 * `ImmediateTweetsAllowComments = True`
 
 BarnOwl can "thread" multiple immediate tweets in a file as a series of replies.  If you set this to "False", then multiple immediate tweets in a file will go out each as its own independent status, not as a reply or as a thread.
@@ -63,7 +67,7 @@ BarnOwl can make immediate tweets reply to another tweet by its ID number which 
 BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
 * `RandomDailyTweetsFile = random_daily.txt`
 * `RandomDailyTweetsAtThisTime = 0130`
-* `RandomDailyTweetsTemplate = {tweet}`
+* `RandomDailyTweetsTemplate = {text}`
 * `RandomDailyTweetsAllowComments = True`
 
 _HootSuite cannot yet send a random daily tweet for its customers_
@@ -72,7 +76,7 @@ _HootSuite cannot yet send a random daily tweet for its customers_
 BarnOwl can send a sequence of daily tweets from a file you specify at a time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name begins with `Sequential...`.
 * `SequentialDailyTweetsFile = sequential_daily.txt`
 * `SequentialDailyTweetsAtThisTime = 0140`
-* `SequentialDailyTweetsTemplate = {tweet}`
+* `SequentialDailyTweetsTemplate = {text}`
 * `SequentialDailyTweetsAllowComments = True`
 
 Sequential daily tweets have an extra option to restart the series when BarnOwl reaches the end.  Set this value to "True" if you want it to repeat; set it to "False" if it is a one-time series of sequential tweets:
@@ -82,7 +86,7 @@ Sequential daily tweets have an extra option to restart the series when BarnOwl 
 BarnOwl can send a random tweet on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name specifies the day of the week in place of `daily...`, _e.g._:
 * `RandomSundayTweetsFile = random_sunday.txt`
 * `RandomSundayTweetsAtThisTime = 0131`
-* `RandomSundayTweetsTemplate = {tweet}`
+* `RandomSundayTweetsTemplate = {text}`
 * `RandomSundayTweetsAllowComments = True`
 
 **Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
@@ -93,7 +97,7 @@ _HootSuite cannot yet send random day-of-the-week tweets for its customers_
 BarnOwl can send an ordered series of tweets on a specific day of the week (Sunday thru Saturday), each day at a different time of your choosing.  Each of the options works the same as for random day-of-the-week tweets (see above) except the option's name begins with `Sequential...`, _e.g._:
 * `SequentialSundayTweetsFile = sequential_sunday.txt`
 * `SequentialSundayTweetsAtThisTime = 0131`
-* `SequentialSundayTweetsTemplate = {tweet}`
+* `SequentialSundayTweetsTemplate = {text}`
 * `SequentialSundayTweetsAllowComments = True`
 
 **Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
@@ -111,7 +115,7 @@ Place each tweet on a line of its own in the file in the form of either:
 If you start a date with its year, BarnOwl will send your tweet on that specific date.  If you start a date with its month, it will tweet on that date every year.  If you supply only the date, then it will tweet on that date every month.  Any `yyyy-mm-dd` tweet(s) **supercede** `mm-dd` tweet(s) which **supercede** `dd` tweet(s) if they fall on the same date.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).
 * `DatedTweetsFile = dated.txt`
 * `DatedTweetsAtThisTime = 0150`
-* `DatedTweetsTemplate = {tweet}`
+* `DatedTweetsTemplate = {text}`
 
 NOTE: you _can_ place [comments](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) in this file even if you use hashtags at the start of a tweet.
 
@@ -151,7 +155,7 @@ Each account can override _any_ default program option.  This is especially impo
 * `OAuthSecret = value`
 * `# We want pithy quotes for this account, so reduce the max tweet length...`
 * `MaxTweetLength = 210`
-* `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{tweet}`
+* `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{text}`
 * `RandomFridayTweetsAtThisTime = 1200`
 * `# We don't want this account to be a narcissist, so...`
 * `UnlikeTweetsFromTheseAccounts = @QuoteCryptogram`
