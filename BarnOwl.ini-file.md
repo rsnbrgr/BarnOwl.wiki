@@ -19,7 +19,7 @@ BarnOwl requires two authorization "tokens" for each account it works with.  If 
 
 **ADVICE:** don't touch these default `OAuth..` values.  You should _override them_ for each account.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
 
-## Other options
+## Control options
 ### Base path for account folders
 BarnOwl needs to know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this option.  You can specify the base path here or you can specify a different base path for each account.
 * `BasePathForAccountFolders = /path/to/Twitter/accounts`
@@ -52,16 +52,20 @@ BarnOwl can of course send tweet(s) immediately from a file you specify.  You ca
 * `ImmediateTweetsAllowComments = True`
 
 BarnOwl can "thread" multiple immediate tweets in a file as a series of replies.  If you set this to "False", then multiple immediate tweets in a file will go out each as its own independent status, not as a reply or as a thread.
-
 * `ImmediateTweetsAreThreaded = True`
 
 _HootSuite cannot yet send tweets as a thread for its customers_
 
 BarnOwl can make immediate tweets reply to another tweet by its ID number which you can find at the end of its URL.  This may prove useful if, say, you want all "Friday" tweets to be a reply to some "master" tweet for a series.  **NOTE:** if you set this value AND you choose to thread multiple immediate tweets, then the first tweet will be a reply to the ID number and subsequent tweets in the immediate file will "thread" from the first tweet in the file.
-
 * `ImmediateTweetsReplyToID = 0`
 
 **IMPORTANT:** if you set this value to a tweet ID number, then you _must_ begin your first immediate tweet with the Twitter handle (usually your own) that created the tweet.
+
+BarnOwl can _avoid_ certain lines in a tweet file if they contain one or more strings in the tweet.  Likewise, it can _require_ lines in a tweet file to contain one or more strings in the tweet.  This may prove useful if, say, you want to make sure your tweets never include a swear word.  Place each string on a line of its own; you can use multiple lines if you indent each subsequent line with spaces or tabs.
+* `ImmediateTweetsAvoidStrings =`
+* `ImmediateTweetsRequireStrings =`
+
+**Logic:** BarnOwl will not send it a tweet if it contains _any_ of the avoidance string you specify. It will only send a tweet that contains _every_ required string you specify.
 
 ### Random daily tweets
 BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
@@ -72,14 +76,34 @@ BarnOwl can send a random daily tweet from a file you specify at a time of your 
 
 _HootSuite cannot yet send a random daily tweet for its customers_
 
+BarnOwl can "thread" multiple daily tweets in a file as a series of replies.  If you set this to "False", then multiple daily tweets in a file will go out each as its own independent status, not as a reply or as a thread.
+* `RandomDailyTweetsAreThreaded = True`
+
+_HootSuite cannot yet send tweets as a thread for its customers_
+
+BarnOwl can make daily tweets reply to another tweet by its ID number which you can find at the end of its URL.  This may prove useful if, say, you want all daily tweets to be a reply to some "master" tweet for a series.  **NOTE:** if you set this value AND you choose to thread multiple daily tweets, then the first tweet will be a reply to the ID number and subsequent tweets in the daily file will "thread" from the first tweet in the file.
+* `RandomDailyTweetsReplyToID = 0`
+
+**IMPORTANT:** if you set this value to a tweet ID number, then you _must_ begin your first immediate tweet with the Twitter handle (usually your own) that created the tweet.
+
+BarnOwl can _avoid_ certain lines in a random daily tweet file if they contain one or more strings in the tweet.  Likewise, it can _require_ lines in a random daily tweet file to contain one or more strings in the tweet.  This may prove useful if, say, you want to make sure your tweets never include a swear word.  Place each string on a line of its own; you can use multiple lines if you indent each subsequent line with spaces or tabs.
+* `RandomDailyTweetsAvoidStrings =`
+* `RandomDailyTweetsRequireStrings =`
+
+**Logic:** BarnOwl will not send it a tweet if it contains _any_ of the avoidance string you specify. It will only send a tweet that contains _every_ required string you specify.
+
 ### Sequential daily tweets
-BarnOwl can send a sequence of daily tweets from a file you specify at a time of your choosing.  Each of the options works the same as for random daily tweets (see above) except the option's name begins with `Sequential...`.
+Sequential daily tweets operate like random daily tweets except that BarnOwl keeps track of the last line it processed so it can tweet the file in order.  The option names all begin with `Sequential...`.
 * `SequentialDailyTweetsFile = sequential_daily.txt`
 * `SequentialDailyTweetsAtThisTime = 0140`
 * `SequentialDailyTweetsTemplate = {text}`
 * `SequentialDailyTweetsAllowComments = True`
+* `SequentialDailyTweetsAreThreaded = True`
+* `SequentialDailyTweetsReplyToID = 0`
+* `SequentialDailyTweetsAvoidStrings =`
+* `SequentialDailyTweetsRequireStrings =`
 
-Sequential daily tweets have an extra option to restart the series when BarnOwl reaches the end.  Set this value to "True" if you want it to repeat; set it to "False" if it is a one-time series of sequential tweets:
+Sequential daily tweets have an extra option to _restart_ the series when BarnOwl reaches the end.  Set this value to "True" if you want it to repeat; set it to "False" if it is a one-time series of sequential tweets:
 * `SequentialDailyTweetsRestartAtEnd = False`
 
 ### Random day-of-the-week tweets
@@ -88,6 +112,10 @@ BarnOwl can send a random tweet on a specific day of the week (Sunday thru Satur
 * `RandomSundayTweetsAtThisTime = 0131`
 * `RandomSundayTweetsTemplate = {text}`
 * `RandomSundayTweetsAllowComments = True`
+* `RandomSundayTweetsAreThreaded = True`
+* `RandomSundayTweetsReplyToID = 0`
+* `RandomSundayTweetsAvoidStrings =`
+* `RandomSundayTweetsRequireStrings =`
 
 **Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
 
@@ -99,6 +127,11 @@ BarnOwl can send an ordered series of tweets on a specific day of the week (Sund
 * `SequentialSundayTweetsAtThisTime = 0131`
 * `SequentialSundayTweetsTemplate = {text}`
 * `SequentialSundayTweetsAllowComments = True`
+* `SequentialSundayTweetsAreThreaded = True`
+* `SequentialSundayTweetsReplyToID = 0`
+* `SequentialSundayTweetsAvoidStrings =`
+* `SequentialSundayTweetsRequireStrings =`
+* `SequentialSundayTweetsRestartAtEnd = False`
 
 **Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
 
