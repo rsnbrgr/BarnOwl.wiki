@@ -149,6 +149,11 @@ If you start a date with its year, BarnOwl will send your tweet on that specific
 * `DatedTweetsFile = dated.txt`
 * `DatedTweetsAtThisTime = 0150`
 * `DatedTweetsTemplate = {text}`
+* `DatedTweetsAllowComments=True`
+* `DatedTweetsAreThreaded=True`
+* `DatedTweetsReplyToID=0`
+* `DatedTweetsAvoidStrings=`
+* `DatedTweetsRequireStrings=`
 
 NOTE: you _can_ place [comments](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) in this file even if you use hashtags at the start of a tweet.
 
