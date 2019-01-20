@@ -46,11 +46,12 @@ BarnOwl operates in an _endless loop_ to perform a "round of duties" at the star
 **ADVICE:** only change these default values if you want to apply them to every account.  (For example, a German speaker might change "friday.txt" to "freitag.txt".)  Otherwise you can _override them_ as needed for any particular account.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
 
 ### Random daily tweets
-BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
+BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
 * `RandomDailyTweetsFile = random_daily.txt`
 * `RandomDailyTweetsAtThisTime = 0130`
 * `RandomDailyTweetsTemplate = {text}`
 * `RandomDailyTweetsAllowComments = True`
+* `RandomDailyTweetsAllowMedia = True`
 
 _HootSuite cannot yet send a random daily tweet for its customers_
 
@@ -76,6 +77,7 @@ Sequential daily tweets operate like random daily tweets except that BarnOwl kee
 * `SequentialDailyTweetsAtThisTime = 0140`
 * `SequentialDailyTweetsTemplate = {text}`
 * `SequentialDailyTweetsAllowComments = True`
+* `SequentialDailyTweetsAllowMedia = True`
 * `SequentialDailyTweetsAreThreaded = True`
 * `SequentialDailyTweetsReplyToID = 0`
 * `SequentialDailyTweetsAvoidStrings =`
@@ -90,6 +92,7 @@ BarnOwl can send a random tweet on a specific day of the week (Sunday thru Satur
 * `RandomSundayTweetsAtThisTime = 0131`
 * `RandomSundayTweetsTemplate = {text}`
 * `RandomSundayTweetsAllowComments = True`
+* `RandomSundayTweetsAllowMedia = True`
 * `RandomSundayTweetsAreThreaded = True`
 * `RandomSundayTweetsReplyToID = 0`
 * `RandomSundayTweetsAvoidStrings =`
@@ -105,6 +108,7 @@ BarnOwl can send an ordered series of tweets on a specific day of the week (Sund
 * `SequentialSundayTweetsAtThisTime = 0131`
 * `SequentialSundayTweetsTemplate = {text}`
 * `SequentialSundayTweetsAllowComments = True`
+* `SequentialSundayTweetsAllowMedia = True`
 * `SequentialSundayTweetsAreThreaded = True`
 * `SequentialSundayTweetsReplyToID = 0`
 * `SequentialSundayTweetsAvoidStrings =`
@@ -116,10 +120,11 @@ BarnOwl can send an ordered series of tweets on a specific day of the week (Sund
 _HootSuite cannot yet send a sequence of day-of-the-week tweets for its customers_
 
 ### Immediate tweets
-BarnOwl can of course send tweet(s) immediately from a file you specify.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).
+BarnOwl can of course send tweet(s) immediately from a file you specify.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
 * `ImmediateTweetsFile = immediate.txt`
 * `ImmediateTweetsTemplate = {text}`
 * `ImmediateTweetsAllowComments = True`
+* `ImmediateTweetsAllowMedia = True`
 
 BarnOwl can "thread" multiple immediate tweets in a file as a series of replies.  If you set this to "False", then multiple immediate tweets in a file will go out each as its own independent status, not as a reply or as a thread.
 * `ImmediateTweetsAreThreaded = True`
@@ -151,11 +156,12 @@ You can add headers & footers to your tweets via the `...Template` option ([clic
 * `DatedTweetsFile = dated.txt`
 * `DatedTweetsAtThisTime = 0150`
 * `DatedTweetsTemplate = {text}`
-* `DatedTweetsAllowComments=True`
+* `DatedTweetsAllowComments = True`
+* `DatedTweetsAllowMedia = True`
 * `DatedTweetsAreThreaded=True`
-* `DatedTweetsReplyToID=0`
-* `DatedTweetsAvoidStrings=`
-* `DatedTweetsRequireStrings=`
+* `DatedTweetsReplyToID = 0`
+* `DatedTweetsAvoidStrings =`
+* `DatedTweetsRequireStrings =`
 
 NOTE: you _can_ place [comments](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) in this file even if you use hashtags at the start of a tweet.
 
