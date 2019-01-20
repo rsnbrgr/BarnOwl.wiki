@@ -65,7 +65,7 @@ BarnOwl can make daily tweets reply to another tweet by its ID number which you 
 
 **IMPORTANT:** if you set this value to a tweet ID number, then you _must_ begin your first immediate tweet with the Twitter handle (usually your own) that created the tweet.
 
-BarnOwl can _avoid_ certain lines in a random daily tweet file if they contain one or more strings in the tweet.  Likewise, it can _require_ lines in a random daily tweet file to contain one or more strings in the tweet.  This may prove useful if, say, you want to make sure your tweets never include a swear word.  Place each string on a line of its own; you can use multiple lines if you indent each subsequent line with spaces or tabs.
+BarnOwl can _avoid_ certain lines in a random daily tweet file if they contain one or more strings in the tweet.  This may prove useful if, say, you want to make sure your tweets never include a swear word.  Likewise, it can _require_ lines in a random daily tweet file to contain one or more strings in the tweet.  Place each string on a line of its own; you can use multiple lines if you indent each subsequent line with spaces or tabs.
 * `RandomDailyTweetsAvoidStrings =`
 * `RandomDailyTweetsRequireStrings =`
 
