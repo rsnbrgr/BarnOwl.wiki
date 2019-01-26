@@ -10,8 +10,9 @@ BarnOwl **needs** application tokens in order to work with Twitter's API.  This 
 
 ## Program cannot rename a file extension
 BarnOwl **requires** permission to rename a file's extension in these situations:
-* after sending the last tweet an `ImmediateTweetsFile` file
-* after sending the last tweet in a `...TweetsFile` file where a daily or day-of-the-week tweet series has finished _and_ the corresponding `...RepeatAtEnd` option is "False".
+* after reading an `ImmediateTweetsFile` file (before it sends a tweet from the file);
+* after reading a `...TweetsFile` file where a daily or day-of-the-week tweet series has finished _and_ the corresponding `...RepeatAtEnd` option is "False" (before it sends a tweet from the file);
+* after reading an unlike-by-UDs file.
 
 BarnOwl will rename the extension to .NNN, a numeric value.  This does two things: (1) it takes the file out of the lineup so it doesn't get re-processed, and (2) it archives the file in case you want to make adjustments to it and go again.
 
