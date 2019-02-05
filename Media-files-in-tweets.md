@@ -12,4 +12,4 @@ IMPORTANT: if you submit multiple tweets as a thread AND you set the .INI file's
 # Absolute / relative paths
 You can specify media files with absolute or relative paths -- but please note that relative paths start from the `BasePathForAccountFolders` for the specific account that will send the tweet.  Consider using absolute paths if multiple accounts will upload the same media file.  (Advanced users can of course use hard links.)
 
-For example, the @rsnbrgr account uses relative paths in [this file](https://github.com/rsnbrgr/BarnOwl/blob/master/Tallil_2003.txt).  The BarnOwl.ini file sets `BasePathForAccountFolders = /home/rob/Twitter/accounts` for @rsnbrgr, hence relative paths start from /home/rob/Twitter/accounts/rsnbrgr.
+For example, the @rsnbrgr account uses relative paths in [this file that uploads photos](https://github.com/rsnbrgr/BarnOwl/blob/master/Tallil_2003.txt).  The BarnOwl.ini file sets `BasePathForAccountFolders = /home/rob/Twitter/accounts` for @rsnbrgr, hence relative paths start from /home/rob/Twitter/accounts/rsnbrgr.
