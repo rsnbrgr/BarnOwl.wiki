@@ -17,3 +17,4 @@ Twitter doesn't like duplicate tweets.  Check the following:
 
 # Media upload issues
 * Did you use single-brackets instead of double-brackets?  Remember: `[[path/to/file1]] [[path/to/file2]] Tweet text here`
+* Did you specify a relative path? See the discussion on [how BarnOwl determines the relative path for each specified account](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets#absolute--relative-paths)
