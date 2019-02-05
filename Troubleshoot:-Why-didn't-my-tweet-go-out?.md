@@ -1,4 +1,4 @@
-Twitter is a finicky beast -- and we can describe BarnOwl as a finicky beast, too, in that you work with it via text files.  Things can happen.  Let's troubleshoot your problem!
+Twitter is a finicky beast -- and we can describe BarnOwl as a finicky beast, too, in that you work with it via text files.  _Things can happen._  Let's troubleshoot your problem!
 
 # Length issues
 Realize that some lines may be too long if you build tweet files in some automated fashion, _e.g._ you parsed each line from Shakespeare's sonnet #18.  Check the following:
