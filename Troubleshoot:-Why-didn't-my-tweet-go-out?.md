@@ -13,7 +13,7 @@ Twitter doesn't like duplicate tweets.  Check the following:
 * Are you using a relatively small random file and BarnOwl randomly sent the same tweet twice in a row?  Send the file sequentially instead.  **Note:** Unix and PowerShell have commands to randomize a text file's content; then you can configure BarnOwl to tweet it sequentially.
 
 # Hashtag issues
-* Did you start off with a "#" hashtag in the first character in the tweet?  Set the corresponding `...AllowsComments` option in the .ini file to "False"  to allow hashtags in the first character of a tweet.
+* Did you start off with a "#" hashtag in the first character in the tweet?  Set the corresponding `...AllowsComments` option in the [BarnOwl.ini file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file) to "False"  to allow hashtags in the first character of a tweet.
 
 # Media upload issues
 * Did you use **single**-brackets instead of double-brackets?  See the discussion on [media files in tweets](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets).  Remember: `[[path/to/file1]] [[path/to/file2]] Tweet text here`
