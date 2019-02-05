@@ -1,4 +1,4 @@
-BarnOwl can process media files in tweets.  You can use the [template.media file](https://github.com/rsnbrgr/BarnOwl/blob/master/template.media) as a starting point.
+BarnOwl can process media files in tweets.  You can use the [template.media file](https://github.com/rsnbrgr/BarnOwl/blob/master/template.media) as a starting point, and you can look at [this file](https://github.com/rsnbrgr/BarnOwl/blob/master/Tallil_2003.txt) to see how it's used in a real-world situation.
 
 Media file(s) come **before** tweet text. Use double brackets to encapsulate a media file, _e.g._:
 
