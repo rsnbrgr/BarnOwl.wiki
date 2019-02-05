@@ -7,6 +7,6 @@ Media file(s) come **before** tweet text. Use double brackets to encapsulate a m
 
 Twitter currently accepts up to _four_ photos **or** _one_ animated .gif **or** _one_ video.  BarnOwl ignores any white space between the double brackets.  The text of a tweet begins after any white space after the last media file you specify.
 
-Note that relative file paths start from the `BasePathForAccountFolders` for the specific account that will send the tweet.  Advanced users might prefer 
+You can specify media files with absolute or relative paths -- but please note that relative paths start from the `BasePathForAccountFolders` for the specific account that will send the tweet.  Consider using absolute paths if multiple accounts will upload the same media file.  (Advanced users can of course use soft or hard links.)
 
-IMPORTANT: if you use this template for multiple tweets AND you set the .INI file's "...TweetsReplyToID" option to a Twitter status ID number to create a thread, then your first tweet MUST start with the Twitter handle (usually your own) that created the tweet you will initially reply to.
+IMPORTANT: if you submit multiple tweets as a thread AND you set the .INI file's "...TweetsReplyToID" option to a Twitter status ID number to create a thread, then your first tweet MUST start with the Twitter handle (usually your own) that created the tweet you will initially reply to.
