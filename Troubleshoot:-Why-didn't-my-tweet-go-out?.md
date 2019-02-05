@@ -16,5 +16,5 @@ Twitter doesn't like duplicate tweets.  Check the following:
 * Did you start off with a "#" hashtag in the first character in the tweet?  Set the corresponding `...AllowsComments` option in the .ini file to "False"  to allow hashtags in the first character of a tweet.
 
 # Media upload issues
-* Did you use **single**-brackets instead of double-brackets?  Remember: `[[path/to/file1]] [[path/to/file2]] Tweet text here`
+* Did you use **single**-brackets instead of double-brackets?  See the discussion on [media files in tweets](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets).  Remember: `[[path/to/file1]] [[path/to/file2]] Tweet text here`
 * Did you specify a **relative** path? See the discussion on [how BarnOwl determines the relative path for each specified account](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets#absolute--relative-paths).
