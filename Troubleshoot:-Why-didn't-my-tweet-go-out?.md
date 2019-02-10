@@ -1,5 +1,8 @@
 Twitter is a finicky beast -- and we can describe BarnOwl as a finicky beast, too, in that you work with it via text files.  _Things can happen._  Let's troubleshoot your problem!
 
+# Login issues
+* Did Twitter lock your account, Rob?  Try to access the account.  If successful, comment out the whole account in BarnOwl.ini and carefully un-comment each line until you find the offending line.
+
 # Length issues
 Realize that some lines may be too long if you build tweet files in some automated fashion, _e.g._ you parsed each line from Shakespeare's sonnet #18.  Check the following:
 * Is the tweet longer than Twitter's 280-character limit?  Shorten it if you can.
