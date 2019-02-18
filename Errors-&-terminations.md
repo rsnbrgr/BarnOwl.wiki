@@ -8,6 +8,9 @@ BarnOwl **must** open a connection to Twitter at startup for every account you c
 ## Program lacks application tokens
 BarnOwl **needs** application tokens in order to work with Twitter's API.  This product is a "case study" and so its author CANNOT supply his application tokens.  You gotta get your own tokens from Twitter.  Take it up with Twitter if you don't like it -- it's their rule.  BarnOwl will terminate after writing an error message to its log file.
 
+## Too many _consecutive_ errors while handling rate limits
+BarnOwl can handle errors in Twitter's "rate limits" (see below) but the program will terminate if counts too many errors in a row.  Intermittent connectivity is fine as this error counter resets each time BarnOwl completes a round of duties for _any_ account.
+
 ## Program cannot rename a file extension
 BarnOwl **requires** permission to rename a file's extension in these situations:
 * after reading an `ImmediateTweetsFile` file;
@@ -21,7 +24,7 @@ If it _fails_ to rename the file, BarnOwl will terminate after writing a message
 # Non-terminating errors
 
 ## Unknown error while handling rate limits
-BarnOwl can handle Twitter's "rate limits."  But if an unexpected error occurs during this handling process, it will write an error message to its log file.  Such errors can occur on unreliable Internet connections, _e.g._ the author's Sprint wifi hotspot.
+BarnOwl can handle Twitter's "rate limits" (except as noted above).  If an unexpected error occurs during this handling process, it will write an error message to its log file.  Such errors can occur on unreliable Internet connections, _e.g._ the author's Sprint wifi hotspot.
 
 ## Tweet longer than allowed length
 BarnOwl will check the length of a tweet before it tries to send it.  If it exceeds your `MaxTweetLength` value, BarnOwl will write an error message to its log file and move on.
