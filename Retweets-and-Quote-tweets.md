@@ -24,6 +24,6 @@ Please note: you **DON'T** need to set an `...AllowRetweetID` option if your twe
 ## Quote-tweets
 
 BarnOwl treats quote-tweets, _aka_ "QTs," just like a regular tweet.  Specify the whole URL for the tweet you wish to cite (usually at the end) like so:
-* `If you click on the tweet below in your browser, and you look at the URL, you'll see this tweet has an insanely low ID of 20: https://twitter.com/jack/status/20`
+* `If you click on the tweet below in your browser and look at the URL, you'll see this tweet has an insanely low ID of 20: https://twitter.com/jack/status/20`
 
 The length of a **contemporary tweet URL** will consume ~55 characters of your total tweet length; a tweet photo URL will consume ~64 characters.  Consider using a URL shortener if you need more room to make a statement in your tweet.
