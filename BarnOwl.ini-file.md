@@ -38,6 +38,16 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 
 **ADVICE:** don't touch this default `MaxTweetLength` value.  You can _override it_ for the specific account(s) that need a smaller value.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
 
+### Daily & Dated suffix range
+BarnOwl provides flexibility for immediate, daily, day-of-week, and dated tweets.  But in some cases you might want, say, _multiple_ random Wednesday tweets or _multiple_ dated tweets for a specific Twitter account.  BarnOwl provides a special `...SuffixRange` option to give you much more flexibility:
+* `DailyDatedSuffixRange = 99`
+
+In essence, this suffix range gives you the power to control a dated tweet file _plus 99 suffixed_ files for a total of 100.  Every one of the daily, day-of-week, and dated tweet options can be suffixed to provide full granular control over any tweet series you wish to create.  We'll discuss this below in more detail.
+
+Each type of tweet file, plus the default 99 suffixes, gives you a total of 100 tweet files to work with.  This means each Twitter account under your control could issue 100 different random daily tweets, 100 different sequential daily tweets, 100 different random Sunday to Saturday tweets (total 700), 100 different sequential Sunday to Saturday tweets (another 700), and 100 different dated tweets.  Again, we'll discuss it below in more detail.
+
+This suffix value **also** gives you to the power to work with 100 different _immediate_ tweet files.  You can create various "tweet series" for each of your products, each of your high-profile employees, each of your hobbies, each of your kids, etc.  And yes, we'll discuss it below in more detail.
+
 ### Testing options
 BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate after performing one round of duties by setting this option to "True":
 * `StopAfterOneRoundOfDuties = False`
