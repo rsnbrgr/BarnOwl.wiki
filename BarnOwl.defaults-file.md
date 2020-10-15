@@ -22,14 +22,14 @@ BarnOwl requires two authorization "tokens" for each account it works with.  If 
 * `OAuthToken = value`
 * `OAuthSecret = value`
 
-**ADVICE:** don't touch these default `OAuth...` values.  _Override them_ in [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file) for each account you create, even if it's for just one account.
+**ADVICE:** _Override_ these parameters in [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file) for each account you create, even if it's for just one account.
 
 ## Control options
 ### Base path for account folders
-BarnOwl needs to know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this option.  You can specify the base path here or you can specify a different base path for each account.
+BarnOwl must know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this option.  You can specify the base path here or you can specify a different base path for each account.
 * `BasePathForAccountFolders = /path/to/Twitter/accounts`
 
-**ADVICE:** don't touch this default value.  You should _override it_ in `BarnOwl.ini` even if it's just for one account.  See [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file) for details.
+**ADVICE:** _Override_ this parameter in [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file) even if it's just for one account.
 
 ### Maximum tweet length
 BarnOwl can construct a tweet in various ways.  When it does so, it will make decisions based on a maximum length value.  Twitter _currently_ allows up to 280 characters but you might decide to reduce this value for certain account(s).  This may prove useful if you obtain a text file of inspirational quotes but you only want to tweet the short & pithy ones.  If you tell BarnOwl to randomly build tweets from that file, it will skip any lines that push the tweet over this value.
