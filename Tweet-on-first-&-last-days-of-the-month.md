@@ -11,13 +11,9 @@ In any dated tweets file you can send a **random** tweet every first day of each
 * `01 On the first day of every month this tweet will go out`
 * `01 Every month on the first day this tweet goes out`
 
-In the scenario above, BarnOwl chooses one at random on the first day of each month.
-
-Ah, but what if you want every month _except February_ to send a default tweet?  It will look something like this:
+Ah, but what if you want every month _except February_ to send a default tweet?  In this example the "02-01" tweet takes precedence over the "01" tweet:
 * `01 This tweet goes out on the first day of every month except February`
 * `02-01 This tweet goes out the first day each February`
-
-In the scenario above, the "02-01" tweet takes precedence over the "01" tweet.
 
 ## Last day of the month
 BarnOwl makes it easier than HootSuite to send a tweet on the last day of any given month in any given dated tweets file:
