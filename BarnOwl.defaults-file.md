@@ -7,7 +7,7 @@ Some of these parameters originally appeared in [the BarnOwl.ini file](https://g
 * `BarnOwl.ini` _overrides_ the default parameters
 
 # Program defaults
-All these parameters set default options within the program.  Use ([the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides)). You can **override** any or all of these default values for **each** Twitter account BarnOwl processes.
+All these parameters set default options within the program.  Use [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) to **override** any or all of these default values for **each** Twitter account BarnOwl processes.
 * `[DEFAULT]`
 
 ## Tokens
