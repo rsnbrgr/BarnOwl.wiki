@@ -51,12 +51,12 @@ This suffix value **also** gives you to the power to work with 100 different _im
 BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate each time after performing one round of duties by setting this option to "True":
 * `StopAfterOneRoundOfDuties = False`
 
-BarnOwl operates in an _endless loop_ but it will check each time after performing a "round of duties" for the existence of a certain file in the same location as `BarnOwl.py`.  A German speaker might want to change "BarnOwl.stop" to "BarnOwl.halt".  You can change the filename here:
+BarnOwl operates in an _endless loop_ but it will check each time after performing a "round of duties" for the existence of a certain file in the same location as `BarnOwl.py`.  A German speaker might want to change "BarnOwl.stop" to "BarnOwl.halt".  Change the filename in [the BarnOwl.ini file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file).
 * `ProgramStopsIfFileExists = BarnOwl.stop`
 
-BarnOwl will write into its log the fact it found the file when it stops.
+NOTE: BarnOwl will write into its log file the fact it found a stop file.
 
-This file can contain anything; only its existence matters.  Linux users can issue the shell command `touch BarnOwl.stop` to create it.
+The stop file can contain anything; only its existence matters.  Linux users can issue the shell command `touch BarnOwl.stop` at any time to create it.
 
 ## Tweet controls
 **ADVICE:** only change these default values if you want to apply them to every account.  (For example, a German speaker might change "friday.txt" to "freitag.txt".)  Otherwise you can _override them_ as needed for any particular account.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
