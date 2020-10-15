@@ -2,10 +2,10 @@ The `BarnOwl.ini` file initializes many parameters for the overall program and f
 
 # Program defaults
 We begin with the default program options.  You can **override** any or all of these default values for **each** Twitter account BarnOwl processes ([see below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides)).
-* `[DEFAULT]`
+* `[DEFAULT]` <- designates the default section
 
 ## Tokens
-Twitter requires four _tokens_ to verify both your application and your account access.
+Twitter requires _tokens_ to verify both the BarnOwl application and each Twitter account it will process.
 
 ### Application tokens
 Twitter requires that BarnOwl users [obtain a pair of developer application codes](https://apps.twitter.com).  This product is part of a case study, _not_ an app in the traditional sense -- so you'll need to specify your own application codes here:
@@ -13,11 +13,10 @@ Twitter requires that BarnOwl users [obtain a pair of developer application code
 * `ApplicationSecret = value`
 
 ### Account tokens
-BarnOwl requires two authorization "tokens" for each account it works with.  If BarnOwl will operate with multiple accounts, then you _must_ specify the tokens within each account's options (see below).
-* `OAuthToken = value or blank`
-* `OAuthSecret = value or blank`
-
-**ADVICE:** don't touch these default `OAuth..` values.  You should _override them_ for each account.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
+BarnOwl requires two authorization "tokens" for each Twitter account it will process.  If BarnOwl will operate with multiple accounts, then you _must_ specify these tokens within each account's section (see below).
+* `[@TwitterAccount]` <- designates the Twitter account parameters
+* `OAuthToken = value`
+* `OAuthSecret = value`
 
 ## Control options
 ### Base path for account folders
