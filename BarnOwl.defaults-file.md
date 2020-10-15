@@ -1,8 +1,8 @@
 The `BarnOwl.defaults` file initializes **all** program-level parameters.  Please store it in the same location as `BarnOwl.py`.  This file allows for [comments and blank lines](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates).
 
-This file is LONG: it contains nearly 30,000 lines of parameters with their settings.  Why?  Because unlike HootSuite, you can change all of BarnOwl's default behaviors if you wish!
+This file is LONG: it contains nearly **30,000 lines** of parameters with their settings.  Why?  Because unlike HootSuite, you can change ALL of BarnOwl's default behaviors if you wish!
 
-Some of these parameters originally appeared in [the BarnOwl.ini file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file).  However, the introduction of [the `DailyDatedSuffixRange` option](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#daily--dated-suffix-range) created far too many new parameters; everything _had_ to move into a default file.  As a bonus, it streamlined `BarnOwl.ini` and the two files now complement each other:
+Some of these parameters originally appeared in [the BarnOwl.ini file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file).  However, the introduction of the `DailyDatedSuffixRange` option (see below) created far too many new parameters; everything _had_ to move into a default file.  As a bonus, it streamlined `BarnOwl.ini` and the two files now complement each other:
 * `BarnOwl.defaults` _specifies_ the default parameters
 * `BarnOwl.ini` _overrides_ the default parameters
 
@@ -23,26 +23,20 @@ BarnOwl requires two authorization "tokens" for each account it works with.  If 
 * `OAuthToken = value`
 * `OAuthSecret = value`
 
-**ADVICE:** don't touch these default `OAuth..` values.  You should _override them_ in [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file) for each account you create, even if it's for just one account.
+**ADVICE:** don't touch these default `OAuth...` values.  You should _override them_ in [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file) for each account you create, even if it's for just one account.
 
 ## Control options
 ### Base path for account folders
 BarnOwl needs to know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this option.  You can specify the base path here or you can specify a different base path for each account.
 * `BasePathForAccountFolders = /path/to/Twitter/accounts`
 
-**ADVICE:** You can _override it_ for an account(s) that resides in a special location, _e.g._ a shared folder for team collaborations.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
-
-Let's say we want BarnOwl to work with @QuoteCryptogram and @rsnbrgr.  We'll create two folders in the base path **without the @ sign**:
-* /path/to/Twitter/accounts/QuoteCryptogram
-* /path/to/Twitter/accounts/rsnbrgr
-
-You'll see below that it's easy to configure BarnOwl so multiple accounts can share files.  For example, they might all issue a shameless plug on a different day each week using the same tweets file.
+**ADVICE:** don't touch this default value.  You should _override it_ in `BarnOwl.ini` even if it's just for one account.  See [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file) for details.
 
 ### Maximum tweet length
 BarnOwl can construct a tweet in various ways.  When it does so, it will make decisions based on a maximum length value.  Twitter _currently_ allows up to 280 characters but you might decide to reduce this value for certain account(s).  This may prove useful if you obtain a text file of inspirational quotes but you only want to tweet the short & pithy ones.  If you tell BarnOwl to randomly build tweets from that file, it will skip any lines that push the tweet over this value.
 * `MaxTweetLength = 280`
 
-**ADVICE:** don't touch this default `MaxTweetLength` value.  You can _override it_ for the specific account(s) that need a smaller value.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
+**ADVICE:** don't touch this default `MaxTweetLength` value.  You can _override it_ for specific account(s) or tweet files that need a smaller value.  See [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details.
 
 ### Daily & Dated suffix range
 BarnOwl provides flexibility for immediate, daily, day-of-week, and dated tweets.  But in some cases you might want, say, _multiple_ random Wednesday tweets or _multiple_ dated tweets for a specific Twitter account.  BarnOwl provides a special `...SuffixRange` option to give you much more flexibility:
@@ -55,8 +49,15 @@ Each type of tweet file, plus the default 99 suffixes, gives you a total of 100 
 This suffix value **also** gives you to the power to work with 100 different _immediate_ tweet files.  You can create various "tweet series" for each of your products, each of your high-profile employees, each of your hobbies, each of your kids, etc.  And yes, we'll discuss it below in more detail.
 
 ### Testing options
-BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate after performing one round of duties by setting this option to "True":
+BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate each time after performing one round of duties by setting this option to "True":
 * `StopAfterOneRoundOfDuties = False`
+
+BarnOwl operates in an _endless loop_ but it will check each time after performing a "round of duties" for the existence of a certain file in the same location as `BarnOwl.py`.  A German speaker might want to change "BarnOwl.stop" to "BarnOwl.halt".  You can change the filename here:
+* `ProgramStopsIfFileExists = BarnOwl.stop`
+
+BarnOwl will write into its log the fact it found the file when it stops.
+
+This file can contain anything; only its existence matters.  Linux users can issue the shell command `touch BarnOwl.stop` to create it.
 
 ## Tweet controls
 **ADVICE:** only change these default values if you want to apply them to every account.  (For example, a German speaker might change "friday.txt" to "freitag.txt".)  Otherwise you can _override them_ as needed for any particular account.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
