@@ -62,9 +62,28 @@ In essence, this suffix range gives you a specific type of tweet file _plus 99 s
 
 Unlike HootSuite, BarnOwl lets you create various "tweet series" for each of your products, each of your high-profile employees, each of your hobbies, each of your kids -- for each account BarnOwl processes!  And yes, we'll discuss it below in more detail.
 
-THIS IS THE **ONLY** PARAMETER YOU MUST CHANGE IN `BarnOwl.defaults`.  If you wish to _reduce_ it, that's fine ... but if you wish to _increase_ it, you must also add the appropriate suffixed parameters to this file.  Of course BarnOwl includes a Python utility to create all the suffixed parameters up to any suffix value you declare.
+If you wish to _reduce_ this value -- say, to support an old reliable workhorse with limited RAM -- then feel free to specify it under the `[DEFAULT]` section in `BarnOwl.ini`.  But if you wish to _increase_ this value, you should change it in `BarnOwl.defaults` and supply all the appropriate suffixed parameters to this file.  BarnOwl includes a Python utility to create all the suffixed parameters up to any suffix value you declare.
 
 So! Why doesn't BarnOwl default to 999 suffixes? For starters, `BarnOwl.defaults` would increase ten-fold in size to nearly 9MB.  But hey, if you need more than 99 suffixes, feel free to go for it!  That's part of BarnOwl's beauty.
+
+### Suffix decision: a programming discussion
+BarnOwl **specifically** uses a suffix range of 1-99 like so:
+* `iddwrsSuffixRange = 99`
+* `ImmediateTweetsFile = immediate.txt`
+* `ImmediateTweetsFile1 = immediate1.txt`
+* `ImmediateTweetsFile1 = immediate2.txt`
+* ...
+* `ImmediateTweetsFile1 = immediate99.txt`
+
+This creates a bit of _extra(neous)_ programming in BarnOwl.  First: it immediately adds 1 to the value at readin.  This lets us create a simple data structure that we can index from 0 to 99.  Second: BarnOwl includes a simple global function that replaces index str(0) with a blank string.
+
+C & Python programmers may ask "why didn't you specify `ImmediateTweetsFile0` for simplicity's sake?"
+
+And it's a valid question: why did I go to so much effort in a program that only Python programmers will ever use?
+
+I answer by saying "I didn't write this program for me."  I actually wrote it to **show HootSuite how to better support their customers on Twitter!**  Their customers won't normally count from 0 -- and I went back to my days as a COBOL analyst where I _had_ to make decisions for the user at the expense of the programmer.
+
+"You made your own life harder just to show HootSuite how to better support PR wonks on Twitter who count in positive integers?"  Exactly!  The BarnOwl Case Study exists to teach HootSuite's [programmateurs](https://twitter.com/rsnbrgr/status/1082864449604800514) how to do their job.
 
 ## Tweet controls
 ### Immediate, dated, daily, and day-of-the-week tweets
