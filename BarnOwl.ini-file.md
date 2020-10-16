@@ -42,8 +42,12 @@ BarnOwl operates in an _endless loop_ to perform a "round of duties" at the star
 * `StopAfterOneRoundOfDuties = False`
 
 # Account parameters
-Most program defaults exist so they can be modified at the account level.
+Most program defaults exist so they can be modified at the account level.  BarnOwl knows which account(s) to work with because they appear in brackets after the `[DEFAULT]` section:
 * `[@TwitterAccount]` <- designates the Twitter account section
+
+BarnOwl processes accounts in the order they appear.  BarnOwl has **no limit** on the number of accounts it will process.
+
+_HootSuite limits the number of accounts based on what a customer will pay_
 
 You can specify a **unique** [base path for the account folder](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#base-path-for-account-folders) and/or a **unique** [maximum tweet length](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#maximum-tweet-length) here if needed.
 
@@ -205,24 +209,3 @@ BarnOwl can unlike tweets you specify by numeric ID, each on its own line in a t
 * `UnlikeTweetIDsInThisFile = unlike_these_tweets.txt`
 
 _HootSuite cannot yet un-like tweets for its customers_
-
-This concludes the `[DEFAULTS]` section.  After this comes the account defaults...
-
-
-# Account defaults / overrides
-BarnOwl knows which account(s) to work with because they appear in brackets, `e.g.` `[@example]`.  It will process accounts in the order they appear.  BarnOwl has no limit on the number of accounts you process.
-
-_HootSuite limits the number of accounts based on what a customer will pay_
-
-Each account can override _any_ default program option.  This is especially important if you work with multiple accounts.  Place each account name in brackets and list any override values below it.
-
-**ADVICE:** don't touch the default values.  Each account only needs to include options that must _override_ a default value.  For example:
-* `[@QuoteCryptogram]`
-* `OAuthToken = value`
-* `OAuthSecret = value`
-* `# We want pithy quotes for this account, so reduce the max tweet length...`
-* `MaxTweetLength = 210`
-* `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{text}`
-* `RandomFridayTweetsAtThisTime = 1200`
-* `# We don't want this account to be a narcissist, so...`
-* `UnlikeTweetsFromTheseAccounts = @QuoteCryptogram`
