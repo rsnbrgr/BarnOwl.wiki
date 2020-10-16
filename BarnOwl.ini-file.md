@@ -93,7 +93,7 @@ This **real-world example** shows how @rsnbrgr configured immediate tweets to bu
 
 
 ## Immediate tweets
-BarnOwl can of course send tweet(s) immediately from a file you specify.  Place each tweet on a line of its own in the file.
+BarnOwl can of course send tweet(s) immediately from a file you specify.  Place each tweet on a line of its own in the file.  You can control any given immediate tweets file by tweaking its associated parameters:
 * `ImmediateTweetsFile = immediate.txt` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter)
 * `ImmediateTweetsTemplate = {text}` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetstemplate-parameter)
 * `ImmediateTweetsAllowComments = True` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowcomments-parameter)
@@ -103,6 +103,9 @@ BarnOwl can of course send tweet(s) immediately from a file you specify.  Place 
 * `ImmediateTweetsReplyToID = 0` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsreplytoid-parameter)
 * `ImmediateTweetsAvoidStrings =` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsavoidstrings-parameter)
 * `ImmediateTweetsRequireStrings =` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsrequirestrings-parameter)
+
+Remember that you can append a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#suffix-range) to each parameter, giving you granular control for 100 different immediate tweets files:
+* `ImmediateTweetsFile7 = immediate7.txt` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter)
 
 You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
 * `ImmediateTweetsFile = immediate.txt`
