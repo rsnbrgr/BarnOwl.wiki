@@ -72,6 +72,7 @@ Having options for 100 different immediate tweets means you can:
 * ensure immediate tweets avoid various words or phrases
 
 This real-world example shows how @rsnbrgr configures immediate tweets suffix #1 so he can talk about the BarnOwl Case Study:
+* `[@rsnbrgr]`
 * `# BarnOwl Case Study immediate tweets use file immediate.BarnOwl`
 * `ImmediateTweetsFile1 = immediate.BarnOwl`
 * `ImmediateTweetsReplyToID1 = 1073856238117707776`
