@@ -56,7 +56,7 @@ In essence, this suffix range gives you a specific type of tweet file _plus 99 s
 * 100 different immediate tweet files
 * 100 different dated tweet files
 * 100 different random daily tweet files
-* 100 different sequential daily files
+* 100 different sequential daily tweet files
 * 700 different random Sunday-Saturday tweet files
 * 700 different sequential Sunday-Saturday tweet files
 
