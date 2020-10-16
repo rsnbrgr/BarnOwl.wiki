@@ -93,6 +93,20 @@ Please note that each tweet parameter can have a **suffix** that ranges from 1 t
 * 700 different random Sunday-Saturday tweet files
 * 700 different sequential Sunday-Saturday tweet files
 
+### `...TweetsFile` parameter
+* `ImmediateTweetsFile = immediate.txt`
+
+### `...TweetsTemplate` parameter
+* `ImmediateTweetsTemplate = {text}`
+* `ImmediateTweetsAllowComments = True`
+* `ImmediateTweetsAllowRetweetID = True`
+* `ImmediateTweetsAllowMedia = True`
+* `ImmediateTweetsAreThreaded = True`
+* `ImmediateTweetsReplyToID = 0`
+* `ImmediateTweetsAvoidStrings =` 
+* `ImmediateTweetsRequireStrings =` 
+
+
 See the "Suffix range" information in [the `BarnOwl.defaults` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#suffix-range) for more details.
 
 ### Random daily tweets
