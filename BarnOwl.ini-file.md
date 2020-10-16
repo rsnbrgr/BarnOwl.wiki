@@ -52,7 +52,7 @@ You can specify a **unique** [base path for the account folder](https://github.c
 
 ## Immediate tweets
 BarnOwl can of course send tweet(s) immediately from a file you specify.  Place each tweet on a line of its own in the file.
-* `Immediate[TweetsFile](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter) = immediate.txt`
+* `ImmediateTweetsFile = immediate.txt` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter)
 * `ImmediateTweetsTemplate = {text}`
 * `ImmediateTweetsAllowComments = True`
 * `ImmediateTweetsAllowRetweetID = True`
@@ -63,7 +63,7 @@ BarnOwl can of course send tweet(s) immediately from a file you specify.  Place 
 * `ImmediateTweetsRequireStrings =`
 
 You can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#suffix-range) ranging from 1 to 99, giving you the power to configure up to 100 different immediate tweet files:
-* `Immediate[TweetsFile](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter)7 = immediate7.txt`
+* `ImmediateTweetsFile7 = immediate7.txt`
 * `ImmediateTweetsTemplate7 = {text}`
 * `ImmediateTweetsAllowComments7 = True`
 * `ImmediateTweetsAllowRetweetID7 = True`
