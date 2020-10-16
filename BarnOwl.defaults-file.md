@@ -37,6 +37,17 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 
 **ADVICE:** don't touch this default `MaxTweetLength` value.  You can _override it_ for specific account(s) or tweet files that need a smaller value.  See [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details.
 
+### Testing options
+BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate each time after performing one round of duties by setting this option to "True":
+* `StopAfterOneRoundOfDuties = False`
+
+BarnOwl operates in an _endless loop_ but it will check each time after performing a "round of duties" for the existence of a certain file in the same location as `BarnOwl.py`.  A German speaker might want to change "BarnOwl.stop" to "BarnOwl.halt".  Change the filename in [the BarnOwl.ini file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file).
+* `ProgramStopsIfFileExists = BarnOwl.stop`
+
+NOTE: BarnOwl will write into its log file the fact it found a stop file.
+
+The stop file can contain anything; only its existence matters.  Linux users can issue the shell command `touch BarnOwl.stop` at any time to create it.
+
 ## Suffix range
 BarnOwl provides flexibility for immediate, dated, daily, and day-of-the-week tweets whether random or sequential.  But in some cases you might want, say, _multiple_ random Wednesday tweet files or _multiple_ dated tweet files for a specific Twitter account.  BarnOwl provides a special parameter to give you this flexibility:
 * `iddwrsSuffixRange = 99`
@@ -58,17 +69,6 @@ This means you can create various "tweet series" for each of your products, each
 THIS IS THE **ONLY** PARAMETER YOU MUST CHANGE IN `BarnOwl.defaults`.  If you wish to _reduce_ it, that's fine ... but if you wish to _increase_ it, you must also add the appropriate suffixed parameters to this file.  Of course BarnOwl includes a Python utility to create all the suffixed parameters up to any suffix value you declare.
 
 So! Why doesn't BarnOwl default to 999 suffixes? For starters, `BarnOwl.defaults` would increase ten-fold in size to nearly 9MB.  But hey, if you need more than 99 suffixes, feel free to go for it!  That's part of BarnOwl's beauty.
-
-### Testing options
-BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate each time after performing one round of duties by setting this option to "True":
-* `StopAfterOneRoundOfDuties = False`
-
-BarnOwl operates in an _endless loop_ but it will check each time after performing a "round of duties" for the existence of a certain file in the same location as `BarnOwl.py`.  A German speaker might want to change "BarnOwl.stop" to "BarnOwl.halt".  Change the filename in [the BarnOwl.ini file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file).
-* `ProgramStopsIfFileExists = BarnOwl.stop`
-
-NOTE: BarnOwl will write into its log file the fact it found a stop file.
-
-The stop file can contain anything; only its existence matters.  Linux users can issue the shell command `touch BarnOwl.stop` at any time to create it.
 
 ## Tweet controls
 **ADVICE:** only change these default values if you want to apply them to every account.  (For example, a German speaker might change "friday.txt" to "freitag.txt".)  Otherwise you can _override them_ as needed for any particular account.  [See below](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details on how to do this.
