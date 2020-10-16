@@ -45,6 +45,8 @@ BarnOwl operates in an _endless loop_ to perform a "round of duties" at the star
 Most program defaults exist so they can be modified at the account level.
 * `[@TwitterAccount]` <- designates the Twitter account section
 
+You can specify a **unique** [base path for the account folder](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#base-path-for-account-folders) and/or a **unique** [maximum tweet length](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#maximum-tweet-length) here if needed.
+
 **ADVICE:** Only change values at the `[DEFAULT]` level if you want to apply them to _every_ account.  For example, a German speaker might change "friday.txt" to "freitag.txt".  Otherwise, you can _override them_ as needed for a particular account.  See below for details on how to do this.
 
 ## Tweet parameters
@@ -59,7 +61,7 @@ Please note that each tweet parameter can have a **suffix** that ranges from 1 t
 See the "Suffix range" information in [the `BarnOwl.defaults` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#suffix-range) for more details.
 
 ### Random daily tweets
-BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
+BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
 * `RandomDailyTweetsFile = random_daily.txt`
 * `RandomDailyTweetsAtThisTime = 0134`
 * `RandomDailyTweetsTemplate = {text}`
