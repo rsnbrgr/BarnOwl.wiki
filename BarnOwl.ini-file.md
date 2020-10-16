@@ -1,6 +1,6 @@
 The `BarnOwl.ini` file _changes_ default parameters for the overall program and for each Twitter account.  Please store it in the same location as `BarnOwl.py`.  This file allows for [comments and blank lines](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates).
 
-# Program defaults
+# Program parameters
 We begin with default program options.  You can **override** any or all of these default values for **each** Twitter account that BarnOwl processes.
 * `[DEFAULT]` <- designates the default section
 
@@ -41,20 +41,36 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate after performing one round of duties by setting this option to True:
 * `StopAfterOneRoundOfDuties = False`
 
-# Account defaults
+# Account parameters
 Most program defaults exist so they can be modified at the account level.
 * `[@TwitterAccount]` <- designates the Twitter account section
 
 **ADVICE:** Only change values at the `[DEFAULT]` level if you want to apply them to _every_ account.  For example, a German speaker might change "friday.txt" to "freitag.txt".  Otherwise, you can _override them_ as needed for a particular account.  See below for details on how to do this.
 
-## Tweet controls
+## Tweet parameters
+Please note that each tweet parameter can have a **suffix** that ranges from 1 to 99.  This means _each Twitter account_ BarnOwl processes can handle up to 1,800 different tweet filenames, each with their own associated parameters:
+* 100 different immediate tweet files
+* 100 different dated tweet files
+* 100 different random daily tweet files
+* 100 different sequential daily tweet files
+* 700 different random Sunday-Saturday tweet files
+* 700 different sequential Sunday-Saturday tweet files
+
+See the "Suffix range" information in [the `BarnOwl.defaults` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#suffix-range) for more details.
+
 ### Random daily tweets
 BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
 * `RandomDailyTweetsFile = random_daily.txt`
-* `RandomDailyTweetsAtThisTime = 0130`
+* `RandomDailyTweetsAtThisTime = 0134`
 * `RandomDailyTweetsTemplate = {text}`
+* `RandomDailyTweetsOnTheseDays = Monday Tuesday Wednesday Thursday Friday Saturday Sunday`
 * `RandomDailyTweetsAllowComments = True`
+* `RandomDailyTweetsAllowRetweetID = True`
 * `RandomDailyTweetsAllowMedia = True`
+* `RandomDailyTweetsAreThreaded = True`
+* `RandomDailyTweetsReplyToID = 0`
+* `RandomDailyTweetsAvoidStrings =` 
+* `RandomDailyTweetsRequireStrings =` 
 
 _HootSuite cannot yet send a random daily tweet for its customers_
 
