@@ -60,7 +60,7 @@ In essence, this suffix range gives you a specific type of tweet file _plus 99 s
 * 700 different random Sunday-Saturday tweet files
 * 700 different sequential Sunday-Saturday tweet files
 
-This means you can create various "tweet series" for each of your products, each of your high-profile employees, each of your hobbies, each of your kids -- for each account BarnOwl processes.  And yes, we'll discuss it below in more detail.
+Unlike HootSuite, BarnOwl lets you create various "tweet series" for each of your products, each of your high-profile employees, each of your hobbies, each of your kids -- for each account BarnOwl processes!  And yes, we'll discuss it below in more detail.
 
 THIS IS THE **ONLY** PARAMETER YOU MUST CHANGE IN `BarnOwl.defaults`.  If you wish to _reduce_ it, that's fine ... but if you wish to _increase_ it, you must also add the appropriate suffixed parameters to this file.  Of course BarnOwl includes a Python utility to create all the suffixed parameters up to any suffix value you declare.
 
