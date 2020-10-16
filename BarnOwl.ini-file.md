@@ -4,19 +4,10 @@ The `BarnOwl.ini` file _changes_ default parameters for the overall program and 
 We begin with default program options.  You can **override** any or all of these default values for **each** Twitter account that BarnOwl processes.
 * `[DEFAULT]` <- designates the default section
 
-## Tokens
-Twitter requires _tokens_ to verify both the BarnOwl application and each Twitter account it will process.
-
-### Application tokens
+## Application tokens
 Twitter requires that BarnOwl users [obtain a pair of developer application codes](https://apps.twitter.com).  This product is part of a case study, _not_ an app in the traditional sense -- so you'll need to specify your own application codes here:
 * `ApplicationToken = value`
 * `ApplicationSecret = value`
-
-### Account tokens
-BarnOwl requires two authorization "tokens" for each Twitter account it will process.  If BarnOwl will process multiple accounts, then you _must_ specify these tokens in each account's section (see below).
-* `[@TwitterAccount]` <- designates the Twitter account parameters
-* `OAuthToken = value`
-* `OAuthSecret = value`
 
 ## Control options
 ### Base path for account folders
@@ -52,6 +43,12 @@ _HootSuite limits the number of accounts based on what a customer will pay_
 You can specify a **unique** [base path for the account folder](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#base-path-for-account-folders) and/or a **unique** [maximum tweet length](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#maximum-tweet-length) here if needed.
 
 **ADVICE:** Only change values at the `[DEFAULT]` level if you want to apply them to _every_ account.  For example, a German speaker might change "friday.txt" to "freitag.txt".  Otherwise, you can _override them_ as needed for a particular account.  See below for details on how to do this.
+
+### Account tokens
+BarnOwl requires two authorization "tokens" for each Twitter account it will process.  If BarnOwl will process multiple accounts, then you _must_ specify these tokens in each account's section (see below).
+* `[@TwitterAccount]` <- designates the Twitter account parameters
+* `OAuthToken = value`
+* `OAuthSecret = value`
 
 ## Tweet parameters
 Please note that each tweet parameter can have a **suffix** that ranges from 1 to 99.  This means _each Twitter account_ BarnOwl processes can handle up to 1,800 different tweet filenames, each with their own associated parameters:
