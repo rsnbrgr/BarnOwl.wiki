@@ -65,13 +65,14 @@ You can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defau
 * `ImmediateTweetsAvoidStrings7 =` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsavoidstrings-parameter)
 * `ImmediateTweetsRequireStrings7 =` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsrequirestrings-parameter)
 
-Having options for 100 different immediate tweets means you can:
-* use different templates for immediate tweets
-* attach immediate tweets to different threads
-* set immediate tweets to reply to a specific tweet ID
-* ensure immediate tweets avoid various words or phrases
+Having options for 100 different immediate, dated, daily, and day-of-the-week tweets means you can:
+* use different _templates_ for tweets
+* attach tweets to different _threads_
+* set tweets to reply to a _specific_ tweet ID
+* ensure tweets _avoid_ various words or phrases
+* ensure tweets _contain_ various words or phrases
 
-This real-world example shows how @rsnbrgr configures immediate tweets suffix #1 so he can talk about the BarnOwl Case Study:
+This real-world example shows how @rsnbrgr configured immediate tweets suffix #1 so he can discuss the BarnOwl Case Study:
 * `[@rsnbrgr]`
 * `# BarnOwl Case Study immediate tweets use file immediate.BarnOwl`
 * `ImmediateTweetsFile1 = immediate.BarnOwl`
