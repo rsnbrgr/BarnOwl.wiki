@@ -53,24 +53,24 @@ You can specify a **unique** [base path for the account folder](https://github.c
 ## Immediate tweets
 BarnOwl can of course send tweet(s) immediately from a file you specify.  Place each tweet on a line of its own in the file.
 * `ImmediateTweetsFile = immediate.txt` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter)
-* `ImmediateTweetsTemplate = {text}`
-* `ImmediateTweetsAllowComments = True`
-* `ImmediateTweetsAllowRetweetID = True`
-* `ImmediateTweetsAllowMedia = True`
-* `ImmediateTweetsAreThreaded = True`
-* `ImmediateTweetsReplyToID = 0`
-* `ImmediateTweetsAvoidStrings =`
+* `ImmediateTweetsTemplate = {text}` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetstemplate-parameter)
+* `ImmediateTweetsAllowComments = True` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowcomments-parameter)
+* `ImmediateTweetsAllowRetweetID = True` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowretweetid-parameter)
+* `ImmediateTweetsAllowMedia = True` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowmedia-parameter)
+* `ImmediateTweetsAreThreaded = True` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsarethreaded-parameter)
+* `ImmediateTweetsReplyToID = 0` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsreplytoid-parameter)
+* `ImmediateTweetsAvoidStrings =` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsavoidstrings-parameter)
 * `ImmediateTweetsRequireStrings =`
 
 You can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#suffix-range) ranging from 1 to 99, giving you the power to configure up to 100 different immediate tweet files:
 * `ImmediateTweetsFile7 = immediate7.txt` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter)
-* `ImmediateTweetsTemplate7 = {text}`
-* `ImmediateTweetsAllowComments7 = True`
-* `ImmediateTweetsAllowRetweetID7 = True`
-* `ImmediateTweetsAllowMedia7 = True`
-* `ImmediateTweetsAreThreaded7 = True`
-* `ImmediateTweetsReplyToID7 = 0`
-* `ImmediateTweetsAvoidStrings7 =`
+* `ImmediateTweetsTemplate7 = {text}` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetstemplate-parameter)
+* `ImmediateTweetsAllowComments7 = True` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowcomments-parameter)
+* `ImmediateTweetsAllowRetweetID7 = True` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowretweetid-parameter)
+* `ImmediateTweetsAllowMedia7 = True` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowmedia-parameter)
+* `ImmediateTweetsAreThreaded7 = True` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsarethreaded-parameter)
+* `ImmediateTweetsReplyToID7 = 0` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsreplytoid-parameter)
+* `ImmediateTweetsAvoidStrings7 =` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsavoidstrings-parameter)
 * `ImmediateTweetsRequireStrings7 =`
 
 Having options for 100 different immediate tweets means you can:
