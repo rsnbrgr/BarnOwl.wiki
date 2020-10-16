@@ -72,18 +72,15 @@ Having options for 100 different immediate, dated, daily, and day-of-the-week tw
 * ensure tweets _avoid_ various words or phrases
 * ensure tweets _contain_ various words or phrases
 
-This **real-world example** shows how @rsnbrgr configured immediate tweets so he can discuss various topics:
+This **real-world example** shows how @rsnbrgr configured immediate tweets to build up threads on various topics:
 * `[@rsnbrgr]`
 * `# BarnOwl Case Study immediate tweets use file immediate.BarnOwl`
 * `ImmediateTweetsFile1 = immediate.BarnOwl`
 * `ImmediateTweetsReplyToID1 = 1073856238117707776`
-* ` `
 * `# Pickup truck tweets use file immediate.pickup`
 * `ImmediateTweetsFile2 = immediate.pickup`
-* ` `
 * `# RV 2.0 tweets use file immediate.RV20`
 * `ImmediateTweetsFile3 = immediate.RV20`
-* ` `
 * `# RVing tweets use file immediate.RVing`
 * `ImmediateTweetsFile4 = immediate.RVing`
 
