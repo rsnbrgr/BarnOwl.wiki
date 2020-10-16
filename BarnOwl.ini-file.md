@@ -137,7 +137,7 @@ See the "Suffix range" information in [the `BarnOwl.defaults` file](https://gith
 ### `...TweetsAvoidStrings` parameter
 * `ImmediateTweetsAvoidStrings =` 
 
-### `...` parameter
+### `...TweetsRequireStrings` parameter
 * `ImmediateTweetsRequireStrings =` 
 
 
