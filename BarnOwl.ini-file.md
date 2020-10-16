@@ -32,6 +32,13 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But what if you wish to perform tests on the tweet files you develop?  You can make BarnOwl terminate after performing one round of duties by setting this option to True:
 * `StopAfterOneRoundOfDuties = False`
 
+BarnOwl operates in an _endless loop_ but it will check each time after performing a "round of duties" for the existence of a certain file in the same location as `BarnOwl.py`.  A German speaker might want to change "BarnOwl.stop" to "BarnOwl.halt".  Change the filename in [the BarnOwl.ini file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file).
+* `ProgramStopsIfFileExists = BarnOwl.stop`
+
+NOTE: BarnOwl will write into its log file the fact it found a stop file.
+
+The stop file can contain anything; only its existence matters.  Linux users can issue the shell command `touch BarnOwl.stop` at any time to create it.
+
 # Account parameters
 Most program defaults exist so they can be modified at the account level.  BarnOwl knows which account(s) to work with because they appear in brackets after the `[DEFAULT]` section:
 * `[@TwitterAccount]` <- designates a Twitter account section
