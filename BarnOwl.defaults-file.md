@@ -3,8 +3,8 @@ The `BarnOwl.defaults` file initializes **all** program-level parameters.  Pleas
 This file is LONG: it contains nearly **30,000 lines** of parameters with their settings.  Why?  Because unlike HootSuite, you can change ALL of BarnOwl's default behaviors if you wish!
 
 Some of these parameters originally appeared in [the BarnOwl.ini file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file).  However, the introduction of the `iddwrsSuffixRange` option (see below) created far too many new parameters; everything _had_ to move into a default file.  As a bonus, it streamlined `BarnOwl.ini` and the two files now complement each other:
-* `BarnOwl.defaults` _specifies_ the default parameters
-* `BarnOwl.ini` _overrides_ the default parameters
+* `BarnOwl.defaults` _specifies_ default parameters
+* `BarnOwl.ini` _overrides_ default parameters
 
 # Program defaults
 All of these parameters set default options in the `[DEFAULT]` section of the configuration file.  Use [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) to **override** any or all of these default values for **each** Twitter account BarnOwl will process.
