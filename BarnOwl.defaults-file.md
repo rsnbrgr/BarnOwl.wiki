@@ -52,9 +52,7 @@ BarnOwl provides flexibility for immediate, dated, daily, and day-of-the-week tw
 
 _TRIVIA: "iddwrs" stands for Immediate, Dated, Daily, Weekday, Random, Sequential_
 
-In essence, this suffix range gives you a specific type of tweet file _plus 99 suffixed_ files for a total of 100.  Every one of the immediate, daily, day-of-the-week, and dated tweet parameters can be suffixed to provide full granular control over any tweet series you wish to create.  We'll discuss this below in more detail.
-
-**Each type of tweet file plus its default 99 suffixes** gives you up to 100 different files to work with.  Each Twitter account BarnOwl processes can handle up to 1,800 different tweet filenames, each with their own associated parameters:
+In essence, this suffix range gives you a specific type of tweet file _plus 99 suffixed_ files for a total of 100.  Every one of the immediate, daily, day-of-the-week, and dated tweet parameters can be suffixed to provide full granular control over any tweet series you wish to create.  This means _each Twitter account_ BarnOwl processes can handle up to 1,800 different tweet filenames, each with their own associated parameters:
 * 100 different immediate tweet files
 * 100 different dated tweet files
 * 100 different random daily tweet files
