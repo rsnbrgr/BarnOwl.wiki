@@ -34,7 +34,7 @@ BarnOwl operates in an _endless loop_ to perform a "round of duties" at the star
 
 # Account parameters
 Most program defaults exist so they can be modified at the account level.  BarnOwl knows which account(s) to work with because they appear in brackets after the `[DEFAULT]` section:
-* `[@TwitterAccount]` <- designates the Twitter account section
+* `[@TwitterAccount]` <- designates a Twitter account section
 
 BarnOwl processes accounts in the order they appear.  BarnOwl has **no limit** on the number of accounts it will process.
 
