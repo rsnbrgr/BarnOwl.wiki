@@ -51,7 +51,7 @@ You can specify a **unique** [base path for the account folder](https://github.c
 **ADVICE:** Only change values at the `[DEFAULT]` level if you want to apply them to _every_ account.  For example, a German speaker might change "friday.txt" to "freitag.txt".  Otherwise, you can _override them_ as needed for a particular account.  See below for details on how to do this.
 
 ## Immediate tweets
-BarnOwl can of course send tweet(s) immediately from a file you specify.  Place each tweet on a line of its own in the file.  
+BarnOwl can of course send tweet(s) immediately from a file you specify.  Place each tweet on a line of its own in the file.
 * `ImmediateTweetsFile = immediate.txt`
 * `ImmediateTweetsTemplate = {text}`
 * `ImmediateTweetsAllowComments = True`
@@ -59,8 +59,26 @@ BarnOwl can of course send tweet(s) immediately from a file you specify.  Place 
 * `ImmediateTweetsAllowMedia = True`
 * `ImmediateTweetsAreThreaded = True`
 * `ImmediateTweetsReplyToID = 0`
-* `ImmediateTweetsAvoidStrings =` 
-* `ImmediateTweetsRequireStrings =` 
+* `ImmediateTweetsAvoidStrings =`
+* `ImmediateTweetsRequireStrings =`
+
+You can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#suffix-range) ranging from 1 to 99, giving you the power to configure up to 100 different immediate tweet files:
+* `ImmediateTweetsFile7 = immediate7.txt`
+* `ImmediateTweetsTemplate7 = {text}`
+* `ImmediateTweetsAllowComments7 = True`
+* `ImmediateTweetsAllowRetweetID7 = True`
+* `ImmediateTweetsAllowMedia7 = True`
+* `ImmediateTweetsAreThreaded7 = True`
+* `ImmediateTweetsReplyToID7 = 0`
+* `ImmediateTweetsAvoidStrings7 =`
+* `ImmediateTweetsRequireStrings7 =`
+
+Having options for 100 different immediate tweets means you can:
+* use different templates for immediate tweets
+* attach immediate tweets to different threads
+* set immediate tweets to reply to a specific tweet ID
+* ensure immediate tweets avoid various words or phrases
+
 
 You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
 * `ImmediateTweetsFile = immediate.txt`
@@ -93,21 +111,35 @@ Please note that each tweet parameter can have a **suffix** that ranges from 1 t
 * 700 different random Sunday-Saturday tweet files
 * 700 different sequential Sunday-Saturday tweet files
 
+See the "Suffix range" information in [the `BarnOwl.defaults` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#suffix-range) for more details.
+
 ### `...TweetsFile` parameter
 * `ImmediateTweetsFile = immediate.txt`
 
 ### `...TweetsTemplate` parameter
 * `ImmediateTweetsTemplate = {text}`
+
+### `...TweetsAllowComments` parameter
 * `ImmediateTweetsAllowComments = True`
+
+### `...TweetsAllowRetweetID` parameter
 * `ImmediateTweetsAllowRetweetID = True`
+
+### `...TweetsAllowMedia` parameter
 * `ImmediateTweetsAllowMedia = True`
+
+### `...TweetsAreThreaded` parameter
 * `ImmediateTweetsAreThreaded = True`
+
+### `...TweetsReplyToID` parameter
 * `ImmediateTweetsReplyToID = 0`
+
+### `...TweetsAvoidStrings` parameter
 * `ImmediateTweetsAvoidStrings =` 
+
+### `...` parameter
 * `ImmediateTweetsRequireStrings =` 
 
-
-See the "Suffix range" information in [the `BarnOwl.defaults` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#suffix-range) for more details.
 
 ### Random daily tweets
 BarnOwl can send a random daily tweet from a file you specify at a time of your choosing.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
