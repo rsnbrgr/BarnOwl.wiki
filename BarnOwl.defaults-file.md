@@ -37,15 +37,27 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 
 **ADVICE:** don't touch this default `MaxTweetLength` value.  You can _override it_ for specific account(s) or tweet files that need a smaller value.  See [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details.
 
-### Daily & Dated suffix range
-BarnOwl provides flexibility for immediate, daily, day-of-week, and dated tweets.  But in some cases you might want, say, _multiple_ random Wednesday tweets or _multiple_ dated tweets for a specific Twitter account.  BarnOwl provides a special `...SuffixRange` option to give you much more flexibility:
-* `DailyDatedSuffixRange = 99`
+## Suffix range
+BarnOwl provides flexibility for immediate, dated, daily, and day-of-the-week tweets whether random or sequential.  But in some cases you might want, say, _multiple_ random Wednesday tweet files or _multiple_ dated tweet files for a specific Twitter account.  BarnOwl provides a special parameter to give you this flexibility:
+* `iddwrsSuffixRange = 99`
 
-In essence, this suffix range gives you the power to control a dated tweet file _plus 99 suffixed_ files for a total of 100.  Every one of the daily, day-of-week, and dated tweet options can be suffixed to provide full granular control over any tweet series you wish to create.  We'll discuss this below in more detail.
+TRIVIA: "iddwrs" stands for Immediate, Dated, Daily, Weekday, Random, Sequential.
 
-Each type of tweet file, plus the default 99 suffixes, gives you a total of 100 tweet files to work with.  This means each Twitter account under your control could issue 100 different random daily tweets, 100 different sequential daily tweets, 100 different random Sunday to Saturday tweets (total 700), 100 different sequential Sunday to Saturday tweets (another 700), and 100 different dated tweets.  Again, we'll discuss it below in more detail.
+In essence, this suffix range gives you a specific type of tweet file _plus 99 suffixed_ files for a total of 100.  Every one of the immediate, daily, day-of-the-week, and dated tweet parameters can be suffixed to provide full granular control over any tweet series you wish to create.  We'll discuss this below in more detail.
 
-This suffix value **also** gives you to the power to work with 100 different _immediate_ tweet files.  You can create various "tweet series" for each of your products, each of your high-profile employees, each of your hobbies, each of your kids, etc.  And yes, we'll discuss it below in more detail.
+**Each type of tweet file plus its default 99 suffixes** gives you up to 100 different files to work with.  Each Twitter account BarnOwl processes can handle up to 1,800 different tweet filenames, each with their own associated parameters:
+* 100 different immediate tweet files
+* 100 different dated tweet files
+* 100 different random daily tweet files
+* 100 different sequential daily files
+* 700 different random Sunday-Saturday tweet files
+* 700 different sequential Sunday-Saturday tweet files
+
+This means you can create various "tweet series" for each of your products, each of your high-profile employees, each of your hobbies, each of your kids -- for each account BarnOwl processes.  And yes, we'll discuss it below in more detail.
+
+THIS IS THE **ONLY** PARAMETER YOU MUST CHANGE IN `BarnOwl.defaults`.  If you wish to _reduce_ it, that's fine ... but if you wish to _increase_ it, you must also add the appropriate suffixed parameters to this file.  Of course BarnOwl includes a Python utility to create all the suffixed parameters up to any suffix value you declare.
+
+So! Why doesn't BarnOwl default to 999 suffixes? For starters, `BarnOwl.defaults` would increase ten-fold in size to nearly 9MB.  But hey, if you need more than 99 suffixes, feel free to go for it!  That's part of BarnOwl's beauty.
 
 ### Testing options
 BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate each time after performing one round of duties by setting this option to "True":
