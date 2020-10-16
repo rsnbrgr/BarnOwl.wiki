@@ -73,7 +73,7 @@ BarnOwl **specifically** uses a suffix range of 1-99 like so:
 * `ImmediateTweetsFile1 = immediate1.txt`
 * `ImmediateTweetsFile1 = immediate2.txt`
 * ...
-* `ImmediateTweetsFile1 = immediate99.txt`
+* `ImmediateTweetsFile99 = immediate99.txt`
 
 This creates a bit of _extra(neous)_ programming in BarnOwl.  First: it immediately adds 1 to the value at readin.  This lets us create a simple data structure that we can index from 0 to 99.  Second: BarnOwl includes a simple global function that replaces index str(0) with a blank string.
 
