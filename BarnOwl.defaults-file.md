@@ -50,7 +50,7 @@ The stop file can contain anything; only its existence matters.  Linux users can
 BarnOwl provides flexibility for immediate, dated, daily, and day-of-the-week tweets whether random or sequential.  But in some cases you might want, say, _multiple_ random Wednesday tweet files or _multiple_ dated tweet files for a specific Twitter account.  BarnOwl provides a special parameter to give you this flexibility:
 * `iddwrsSuffixRange = 99`
 
-TRIVIA: "iddwrs" stands for Immediate, Dated, Daily, Weekday, Random, Sequential.
+_TRIVIA: "iddwrs" stands for Immediate, Dated, Daily, Weekday, Random, Sequential_
 
 In essence, this suffix range gives you a specific type of tweet file _plus 99 suffixed_ files for a total of 100.  Every one of the immediate, daily, day-of-the-week, and dated tweet parameters can be suffixed to provide full granular control over any tweet series you wish to create.  We'll discuss this below in more detail.
 
