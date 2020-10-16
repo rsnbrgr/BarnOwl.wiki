@@ -54,7 +54,7 @@ You can specify a **unique** [base path for the account folder](https://github.c
 Tweet parameters appear under a `[@TwitterAccount]` section.  You only need to specify the parameters you wish to **change**.
 
 ## Suffix range
-You can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#suffix-range) for every tweet parameter ranging from 1 to 99, giving you the power to configure up to 100 _different_ immediate, dated, daily, and day-of-the-week tweet files.  This example shows the defaults you can change for immediate tweets suffix #7:
+You can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#suffix-range) from 1 to 99 for every tweet parameter, giving you the power to configure up to 100 _different_ immediate, dated, daily, and day-of-the-week tweet files.  This example shows the defaults you can change for immediate tweets suffix #7:
 * `ImmediateTweetsFile7 = immediate7.txt` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter)
 * `ImmediateTweetsTemplate7 = {text}` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetstemplate-parameter)
 * `ImmediateTweetsAllowComments7 = True` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowcomments-parameter)
