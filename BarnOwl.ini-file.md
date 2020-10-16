@@ -84,10 +84,13 @@ This **real-world example** shows how @rsnbrgr configured immediate tweets to bu
 * `# BarnOwl Case Study immediate tweets use file immediate.BarnOwl`
 * `ImmediateTweetsFile1 = immediate.BarnOwl`
 * `ImmediateTweetsReplyToID1 = 1073856238117707776`
+* ` `
 * `# Pickup truck tweets use file immediate.pickup`
 * `ImmediateTweetsFile2 = immediate.pickup`
+* ` `
 * `# RV 2.0 tweets use file immediate.RV20`
 * `ImmediateTweetsFile3 = immediate.RV20`
+* ` `
 * `# RVing tweets use file immediate.RVing`
 * `ImmediateTweetsFile4 = immediate.RVing`
 
