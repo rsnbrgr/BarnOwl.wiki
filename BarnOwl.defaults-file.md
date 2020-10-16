@@ -37,7 +37,7 @@ BarnOwl can construct a tweet in various ways.  When it does so, it will make de
 
 **ADVICE:** don't touch this default `MaxTweetLength` value.  You can _override it_ for specific account(s) or tweet files that need a smaller value.  See [the `BarnOwl.ini` file](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#account-defaults--overrides) for details.
 
-### Testing options
+### Testing control
 BarnOwl operates in an _endless loop_ to perform a "round of duties" at the start of each minute for all configured Twitter accounts.  But you may want to perform tests on the tweet files you develop or the code you modify.  You can make BarnOwl terminate each time after performing one round of duties by setting this option to "True":
 * `StopAfterOneRoundOfDuties = False`
 
