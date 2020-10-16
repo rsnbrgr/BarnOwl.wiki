@@ -50,6 +50,40 @@ You can specify a **unique** [base path for the account folder](https://github.c
 
 **ADVICE:** Only change values at the `[DEFAULT]` level if you want to apply them to _every_ account.  For example, a German speaker might change "friday.txt" to "freitag.txt".  Otherwise, you can _override them_ as needed for a particular account.  See below for details on how to do this.
 
+## Immediate tweets
+BarnOwl can of course send tweet(s) immediately from a file you specify.  Place each tweet on a line of its own in the file.  
+* `ImmediateTweetsFile = immediate.txt`
+* `ImmediateTweetsTemplate = {text}`
+* `ImmediateTweetsAllowComments = True`
+* `ImmediateTweetsAllowRetweetID = True`
+* `ImmediateTweetsAllowMedia = True`
+* `ImmediateTweetsAreThreaded = True`
+* `ImmediateTweetsReplyToID = 0`
+* `ImmediateTweetsAvoidStrings =` 
+* `ImmediateTweetsRequireStrings =` 
+
+You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
+* `ImmediateTweetsFile = immediate.txt`
+* `ImmediateTweetsTemplate = {text}`
+* `ImmediateTweetsAllowComments = True`
+* `ImmediateTweetsAllowMedia = True`
+
+BarnOwl can "thread" multiple immediate tweets in a file as a series of replies.  If you set this to "False", then multiple immediate tweets in a file will go out each as its own independent status, not as a reply or as a thread.
+* `ImmediateTweetsAreThreaded = True`
+
+_HootSuite cannot yet send tweets as a thread for its customers_
+
+BarnOwl can make immediate tweets reply to another tweet by its ID number which you can find at the end of its URL.  This may prove useful if, say, you want all "Friday" tweets to be a reply to some "master" tweet for a series.  **NOTE:** if you set this value AND you choose to thread multiple immediate tweets, then the first tweet will be a reply to the ID number and subsequent tweets in the immediate file will "thread" from the first tweet in the file.
+* `ImmediateTweetsReplyToID = 0`
+
+**IMPORTANT:** if you set this value to a tweet ID number, then you _must_ begin your first immediate tweet with the Twitter handle (usually your own) that created the tweet.
+
+BarnOwl can _avoid_ certain lines in a tweet file if they contain one or more strings in the tweet.  Likewise, it can _require_ lines in a tweet file to contain one or more strings in the tweet.  This may prove useful if, say, you want to make sure your tweets never include a swear word.  Place each string on a line of its own; you can use multiple lines if you indent each subsequent line with spaces or tabs.
+* `ImmediateTweetsAvoidStrings =`
+* `ImmediateTweetsRequireStrings =`
+
+**Logic:** BarnOwl will not send it a tweet if it contains _any_ of the avoidance string you specify. It will only send a tweet that contains _every_ required string you specify.
+
 ## Tweet parameters
 Please note that each tweet parameter can have a **suffix** that ranges from 1 to 99.  This means _each Twitter account_ BarnOwl processes can handle up to 1,800 different tweet filenames, each with their own associated parameters:
 * 100 different immediate tweet files
@@ -140,29 +174,6 @@ BarnOwl can send an ordered series of tweets on a specific day of the week (Sund
 **Hint:** You can set `...TweetsFile` so various days point to the same file, or so multiple accounts point to the same file.  For example, an account might use the same file on both Tuesdays & Saturdays, or multiple accounts might use the same file on Thursdays.
 
 _HootSuite cannot yet send a sequence of day-of-the-week tweets for its customers_
-
-### Immediate tweets
-BarnOwl can of course send tweet(s) immediately from a file you specify.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  Place each tweet on a line of its own in the file.  You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
-* `ImmediateTweetsFile = immediate.txt`
-* `ImmediateTweetsTemplate = {text}`
-* `ImmediateTweetsAllowComments = True`
-* `ImmediateTweetsAllowMedia = True`
-
-BarnOwl can "thread" multiple immediate tweets in a file as a series of replies.  If you set this to "False", then multiple immediate tweets in a file will go out each as its own independent status, not as a reply or as a thread.
-* `ImmediateTweetsAreThreaded = True`
-
-_HootSuite cannot yet send tweets as a thread for its customers_
-
-BarnOwl can make immediate tweets reply to another tweet by its ID number which you can find at the end of its URL.  This may prove useful if, say, you want all "Friday" tweets to be a reply to some "master" tweet for a series.  **NOTE:** if you set this value AND you choose to thread multiple immediate tweets, then the first tweet will be a reply to the ID number and subsequent tweets in the immediate file will "thread" from the first tweet in the file.
-* `ImmediateTweetsReplyToID = 0`
-
-**IMPORTANT:** if you set this value to a tweet ID number, then you _must_ begin your first immediate tweet with the Twitter handle (usually your own) that created the tweet.
-
-BarnOwl can _avoid_ certain lines in a tweet file if they contain one or more strings in the tweet.  Likewise, it can _require_ lines in a tweet file to contain one or more strings in the tweet.  This may prove useful if, say, you want to make sure your tweets never include a swear word.  Place each string on a line of its own; you can use multiple lines if you indent each subsequent line with spaces or tabs.
-* `ImmediateTweetsAvoidStrings =`
-* `ImmediateTweetsRequireStrings =`
-
-**Logic:** BarnOwl will not send it a tweet if it contains _any_ of the avoidance string you specify. It will only send a tweet that contains _every_ required string you specify.
 
 ### _Dated_ tweets
 BarnOwl can send a dated tweet from a file you specify at a time of your choosing.  You can specify a /path/to/file if you wish or you can let it look for the filename in your Twitter account's base path folder.  This can prove useful if you want to tweet a "10 YEARS AGO TODAY" series, for example.
