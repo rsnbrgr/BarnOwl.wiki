@@ -72,7 +72,7 @@ Having options for 100 different immediate, dated, daily, and day-of-the-week tw
 * ensure tweets _avoid_ various words or phrases
 * ensure tweets _contain_ various words or phrases
 
-This real-world example shows how @rsnbrgr configured immediate tweets suffix #1 so he can discuss the BarnOwl Case Study:
+This **real-world example** shows how @rsnbrgr configured immediate tweets suffix #1 so he can discuss the BarnOwl Case Study:
 * `[@rsnbrgr]`
 * `# BarnOwl Case Study immediate tweets use file immediate.BarnOwl`
 * `ImmediateTweetsFile1 = immediate.BarnOwl`
