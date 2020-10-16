@@ -71,6 +71,11 @@ Having options for 100 different immediate tweets means you can:
 * set immediate tweets to reply to a specific tweet ID
 * ensure immediate tweets avoid various words or phrases
 
+This real-world example shows how @rsnbrgr configures immediate tweets suffix #1 so he can talk about the BarnOwl Case Study:
+* `# BarnOwl Case Study immediate tweets use file immediate.BarnOwl`
+* `ImmediateTweetsFile1 = immediate.BarnOwl`
+* `ImmediateTweetsReplyToID1 = 1073856238117707776`
+
 ## Immediate tweets
 BarnOwl can of course send tweet(s) immediately from a file you specify.  Place each tweet on a line of its own in the file.
 * `ImmediateTweetsFile = immediate.txt` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter)
