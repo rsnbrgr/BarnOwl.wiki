@@ -107,10 +107,10 @@ BarnOwl can of course send tweet(s) immediately from a file you specify.  Place 
 * `ImmediateTweetsAvoidStrings =` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsavoidstrings-parameter)
 * `ImmediateTweetsRequireStrings =` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsrequirestrings-parameter)
 
-Remember that you can append a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#suffix-range) to each parameter, giving you granular control for 100 different immediate tweets files:
-* `ImmediateTweetsFile7 = immediate7.txt` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter)
+Remember that you can append a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#suffix-range) to each parameter, giving you granular control for 100 different immediate tweets files.  For example:
+* `ImmediateTweetsFile7 = AnyFilenameYouChoose.txt`
 
-You can add headers & footers to your tweets via the `...Template` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for details).  You can decide if your tweets file allows comments via the `...AllowComments` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for details).  You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
+You can decide if your tweets allow media such as photos & videos via the `...AllowMedia` option ([click here](https://github.com/rsnbrgr/BarnOwl/wiki/Media-files-in-tweets) for details).
 * `ImmediateTweetsFile = immediate.txt`
 * `ImmediateTweetsTemplate = {text}`
 * `ImmediateTweetsAllowComments = True`
@@ -145,10 +145,16 @@ See the "Suffix range" information in [the `BarnOwl.defaults` file](https://gith
 
 ### `...TweetsFile` parameter
 * `ImmediateTweetsFile = immediate.txt`
-This file ignores blank lines; it also allows for [comments](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) if the [...TweetsAllowComments](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowcomments-parameter) parameter allows it.
+This file ignores blank lines; it also allows for [comments](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) _if_ (repeat _"if"_) the [...TweetsAllowComments](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowcomments-parameter) parameter allows it.  [Click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for more details.
 
 ### `...TweetsTemplate` parameter
 * `ImmediateTweetsTemplate = {text}`
+This parameter adds headers & footers to your tweets.  Let's say you specify `Prepend\n{text}\nAppend` and BarnOwl processes a tweet line containing the phrase "This is a tweet".  The constructed tweet will look like this:
+> Prepend
+> This is a tweet
+> Append
+
+Notice how `\n` starts a new line. [Click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for more details.
 
 ### `...TweetsAllowComments` parameter
 * `ImmediateTweetsAllowComments = True`
