@@ -145,13 +145,17 @@ See the "Suffix range" information in [the `BarnOwl.defaults` file](https://gith
 
 ### `...TweetsFile` parameter
 * `ImmediateTweetsFile = immediate.txt`
+
 This file ignores blank lines; it also allows for [comments](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) _if_ (repeat _"if"_) the [...TweetsAllowComments](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowcomments-parameter) parameter allows it.  [Click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for more details.
 
 ### `...TweetsTemplate` parameter
 * `ImmediateTweetsTemplate = {text}`
+
 This parameter adds headers & footers to your tweets.  Let's say you specify `Prepend\n{text}\nAppend` and BarnOwl processes a tweet line containing the phrase "This is a tweet".  The constructed tweet will look like this:
 > Prepend
+
 > This is a tweet
+
 > Append
 
 Notice how `\n` starts a new line. [Click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for more details.
