@@ -32,6 +32,8 @@ BarnOwl constructs tweets based on a **template** that can be unique for each fi
 * `[@QuoteCryptogram]`
 * `RandomDailyTweetsTemplate = Can you solve today's famous quote #cryptogram? No letter represents itself:\n\n{text}`
 
+_HootSuite cannot yet provide a templates option to its customers_
+
 
 ## Security decision for templates
 [Python PEP 3101](https://www.python.org/dev/peps/pep-3101/#id29) discusses the "security considerations" for the type of string formatting used for BarnOwl's `...Template` options.  The author has considered this.
