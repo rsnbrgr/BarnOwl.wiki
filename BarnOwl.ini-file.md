@@ -146,7 +146,7 @@ See the "Suffix range" information in [the `BarnOwl.defaults` file](https://gith
 ### `...TweetsFile` parameter
 * `ImmediateTweetsFile = immediate.txt`
 
-This file ignores blank lines; it also allows for [comments](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) _if_ (repeat _"if"_) the [...TweetsAllowComments](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowcomments-parameter) parameter allows it.  [Click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for more details.
+The file you specify here may contain blank lines.  It also may contain [comments](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) _if_ (repeat _"if"_) the [...TweetsAllowComments](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowcomments-parameter) parameter allows it.  [Click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for more details.
 
 ### `...TweetsTemplate` parameter
 * `ImmediateTweetsTemplate = {text}`
