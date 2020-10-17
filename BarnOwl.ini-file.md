@@ -177,7 +177,7 @@ This parameter adds headers & footers to your tweets.  Let's say you specify `De
 
 This parameter helps you avoid tweeting a horrible swear word; mentioning your competitors by name; tooting your own account in an "#ff" tweet file...
 
-NOTE: BarnOwl will avoid a tweet line if it contains ANY of the forbidden words or phrases you specify.
+NOTES: BarnOwl will avoid a tweet line if it contains ANY of the forbidden words or phrases you specify.  It is case-insensitive meaning "Value" is the same as "value" is the same as "VALUE".
 
 ### `...TweetsRequireStrings` parameter
 * `ImmediateTweetsRequireStrings =`
@@ -187,8 +187,7 @@ This parameter ensures BarnOwl will only tweet a line if it contains word(s) or 
 * `SequentialSundayTweetsTemplate = {text}`
 * `SequentialSundayTweetsRequireStrings = boaz`
 
-NOTE: BarnOwl will process a tweet line if it contains ANY of the required words or phrases you specify.
-
+NOTES: BarnOwl will process a tweet line if it contains ANY of the required words or phrases you specify.  It is case-insensitive meaning "Value" is the same as "value" is the same as "VALUE".
 
 
 ### Random daily tweets
