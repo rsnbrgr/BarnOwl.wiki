@@ -151,20 +151,17 @@ This file ignores blank lines; it also allows for [comments](https://github.com/
 ### `...TweetsTemplate` parameter
 * `ImmediateTweetsTemplate = {text}`
 
-This parameter adds headers & footers to your tweets.  Let's say you specify `Prepend\n{text}\nAppend` and BarnOwl processes a tweet line containing the phrase "This is a tweet".  The constructed tweet will look like this:
-> Prepend
-
-> This is a tweet
-
-> Append
-
-Notice how `\n` starts a new line. [Click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for more details.
+This parameter adds headers & footers to your tweets.  Let's say you specify `Dear Computer Users,\n\n{text}\n\nLove,\nRob` as your template.  BarnOwl will construct a tweet that looks like [this actual tweet](https://twitter.com/vmyths/status/860446727249305600).  Notice how `\n` starts a new line. [Click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates#templates) for more details.
 
 ### `...TweetsAllowComments` parameter
 * `ImmediateTweetsAllowComments = True`
 
+[Click here](https://github.com/rsnbrgr/BarnOwl/wiki/Comments,-blank-lines,-templates) for more details.
+
 ### `...TweetsAllowRetweetID` parameter
 * `ImmediateTweetsAllowRetweetID = True`
+
+[Click here](https://github.com/rsnbrgr/BarnOwl/wiki/RTs-&-QTs:-Retweets-and-Quote-tweets#what-if-you-need-to-tweet-just-an-integer) for more details.
 
 ### `...TweetsAllowMedia` parameter
 * `ImmediateTweetsAllowMedia = True`
@@ -176,10 +173,22 @@ Notice how `\n` starts a new line. [Click here](https://github.com/rsnbrgr/BarnO
 * `ImmediateTweetsReplyToID = 0`
 
 ### `...TweetsAvoidStrings` parameter
-* `ImmediateTweetsAvoidStrings =` 
+* `ImmediateTweetsAvoidStrings =`
+
+This parameter helps you avoid tweeting a horrible swear word; mentioning your competitors by name; tooting your own account in an "#ff" tweet file...
+
+NOTE: BarnOwl will avoid a tweet line if it contains ANY of the forbidden words or phrases you specify.
 
 ### `...TweetsRequireStrings` parameter
-* `ImmediateTweetsRequireStrings =` 
+* `ImmediateTweetsRequireStrings =`
+
+This parameter ensures BarnOwl will only tweet a line if it contains word(s) or phrase(s) you specify.  Let's say you want to do a series of sequential Sunday tweets where you recite every verse from the Bible that mentions "Boaz."  If you already have a file with every Bible verse, then you can do the following:
+* `SequentialSundayTweetsFile = EveryBibleVerse.txt`
+* `SequentialSundayTweetsTemplate = {text}`
+* `SequentialSundayTweetsRequireStrings = boaz`
+
+NOTE: BarnOwl will process a tweet line if it contains ANY of the required words or phrases you specify.
+
 
 
 ### Random daily tweets
