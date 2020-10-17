@@ -71,7 +71,7 @@ BarnOwl **specifically** uses a suffix range of 1-99 like so:
 * `iddwrsSuffixRange = 99`
 * `ImmediateTweetsFile = immediate.txt`
 * `ImmediateTweetsFile1 = immediate1.txt`
-* `ImmediateTweetsFile1 = immediate2.txt`
+* `ImmediateTweetsFile2 = immediate2.txt`
 * ...
 * `ImmediateTweetsFile99 = immediate99.txt`
 
