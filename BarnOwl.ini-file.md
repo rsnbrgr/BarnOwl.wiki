@@ -72,7 +72,7 @@ By default you can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/Ad
 * ensure tweets _avoid_ various words or phrases
 * ensure tweets _contain_ various words or phrases
 
-This **real-world example** shows how @rsnbrgr configures immediate tweets to build up threads on various topics:
+This **real-world example** shows how @rsnbrgr configures immediate tweets suffix #1 to build up threads on various topics:
 * `[@rsnbrgr]`
 * `# BarnOwl Case Study immediate tweets use file immediate.BarnOwl`
 * `ImmediateTweetsFile1 = immediate.BarnOwl`
@@ -82,7 +82,7 @@ This example shows a few of the many defaults specific to dated tweets suffix #7
 * `DatedTweetsFile7 = dated7.txt`
 * `DatedTweetsTemplate7 = {text}`
 
-You can of increase the default suffix range if you need more flexibility.  See [this page](https://github.com/rsnbrgr/BarnOwl/wiki/Advanced-topic:-iddwrsSuffixRange) for specific details.
+You can _increase_ the default suffix range if you need more flexibility.  See [this page](https://github.com/rsnbrgr/BarnOwl/wiki/Advanced-topic:-iddwrsSuffixRange) for specific details.
 
 
 ## Immediate tweets
