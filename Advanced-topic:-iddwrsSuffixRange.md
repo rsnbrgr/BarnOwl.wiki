@@ -14,7 +14,7 @@ In essence, this suffix range gives you any specific type of tweet file _plus 9 
 
 Unlike HootSuite, BarnOwl lets you create various "tweet series" for each of your products, each of your high-profile employees, each of your hobbies, each of your kids -- for each account BarnOwl processes!  And yes, we'll discuss it below in more detail.
 
-You can **increase** the `iddwrsSuffixRange` value anytime you need more flexibility.  That's part of BarnOwl's beauty!  Author @rsnbrgr did exactly this, setting it to 99 so he can work with _dozens_ of dated tweet files.
+You can **increase** the `iddwrsSuffixRange` value anytime you need more flexibility.  That's part of BarnOwl's beauty!  Author @rsnbrgr did exactly this, setting it to 99 so he can work with [dozens of dated tweet files](https://twitter.com/search?q=this%20date%20in%20hysteria%20from%3Avmyths&src=typed_query&f=live).
 
 ### Suffix: a programming decision
 BarnOwl **specifically** uses a suffix range of 1-9 like so:
