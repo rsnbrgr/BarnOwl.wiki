@@ -65,7 +65,7 @@ You can specify a **unique** [base path for the account folder](https://github.c
 Tweet parameters appear under a `[@TwitterAccount]` section.  You only need to specify the parameters you wish to **change**.
 
 ## Suffix range, part 2
-By default you can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/Advanced-topic:-iddwrsSuffixRange) from 1 to 9 for every tweet parameter, giving you the power to configure up to 10 _different_ immediate, dated, daily, and day-of-the-week tweet files.  Having options for different immediate, dated, daily, and day-of-the-week tweets means you can:
+By default you can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/Advanced-topic:-iddwrsSuffixRange) from 1 to 9 for every tweet parameter, giving you the power to configure up to 10 _different_ immediate, dated, daily, and day-of-the-week tweet files.  This means you can:
 * use different _templates_ for tweets
 * attach tweets to different _threads_
 * set tweets to reply to a _specific_ tweet ID
