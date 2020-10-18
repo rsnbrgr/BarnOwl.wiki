@@ -10,7 +10,7 @@ Twitter requires that BarnOwl users [obtain a pair of developer application code
 * `ApplicationSecret = value`
 
 ## Control options
-### Suffix range
+### Suffix range, part 1
 BarnOwl provides flexibility for immediate, dated, daily, and day-of-the-week tweets whether random or sequential. But in some cases you might want, say, _multiple_ random Wednesday tweet files or _multiple_ dated tweet files for a specific Twitter account. BarnOwl provides a special parameter to give you this flexibility.  [This parameter has its own page](https://github.com/rsnbrgr/BarnOwl/wiki/Advanced-topic:-iddwrsSuffixRange) to explain why & when you'd want to increase its value:
 * `iddwrsSuffixRange = 9`
 
@@ -64,7 +64,7 @@ You can specify a **unique** [base path for the account folder](https://github.c
 # Tweet parameters
 Tweet parameters appear under a `[@TwitterAccount]` section.  You only need to specify the parameters you wish to **change**.
 
-## Suffix range
+## Suffix range, part 2
 By default you can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/Advanced-topic:-iddwrsSuffixRange) from 1 to 9 for every tweet parameter, giving you the power to configure up to 10 _different_ immediate, dated, daily, and day-of-the-week tweet files.  This example shows the defaults you can change for immediate tweets suffix #7:
 * `ImmediateTweetsFile7 = immediate7.txt` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter)
 * `ImmediateTweetsTemplate7 = {text}` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetstemplate-parameter)
