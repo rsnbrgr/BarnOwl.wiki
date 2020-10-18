@@ -65,7 +65,7 @@ You can specify a **unique** [base path for the account folder](https://github.c
 Tweet parameters appear under a `[@TwitterAccount]` section.  You only need to specify the parameters you wish to **change**.
 
 ## Suffix range
-You can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#suffix-range) from 1 to 99 for every tweet parameter, giving you the power to configure up to 100 _different_ immediate, dated, daily, and day-of-the-week tweet files.  This example shows the defaults you can change for immediate tweets suffix #7:
+By default you can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/Advanced-topic:-iddwrsSuffixRange) from 1 to 9 for every tweet parameter, giving you the power to configure up to 10 _different_ immediate, dated, daily, and day-of-the-week tweet files.  This example shows the defaults you can change for immediate tweets suffix #7:
 * `ImmediateTweetsFile7 = immediate7.txt` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsfile-parameter)
 * `ImmediateTweetsTemplate7 = {text}` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetstemplate-parameter)
 * `ImmediateTweetsAllowComments7 = True` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsallowcomments-parameter)
@@ -76,7 +76,7 @@ You can specify a [suffix](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defau
 * `ImmediateTweetsAvoidStrings7 =` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsavoidstrings-parameter)
 * `ImmediateTweetsRequireStrings7 =` [<- details](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#tweetsrequirestrings-parameter)
 
-Having options for 100 different immediate, dated, daily, and day-of-the-week tweets means you can:
+Having options for different immediate, dated, daily, and day-of-the-week tweets means you can:
 * use different _templates_ for tweets
 * attach tweets to different _threads_
 * set tweets to reply to a _specific_ tweet ID
@@ -88,6 +88,8 @@ This **real-world example** shows how @rsnbrgr configures immediate tweets to bu
 * `# BarnOwl Case Study immediate tweets use file immediate.BarnOwl`
 * `ImmediateTweetsFile1 = immediate.BarnOwl`
 * `ImmediateTweetsReplyToID1 = 1073856238117707776`
+
+You can of increase the default suffix range if you need more flexibility.  See [this page](https://github.com/rsnbrgr/BarnOwl/wiki/Advanced-topic:-iddwrsSuffixRange) for specific details.
 
 
 ## Immediate tweets
