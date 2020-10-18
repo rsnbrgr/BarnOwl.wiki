@@ -10,6 +10,10 @@ Twitter requires that BarnOwl users [obtain a pair of developer application code
 * `ApplicationSecret = value`
 
 ## Control options
+### Suffix range
+BarnOwl provides flexibility for immediate, dated, daily, and day-of-the-week tweets whether random or sequential. But in some cases you might want, say, _multiple_ random Wednesday tweet files or _multiple_ dated tweet files for a specific Twitter account. BarnOwl provides a special parameter to give you this flexibility.  [This parameter has its own page](https://github.com/rsnbrgr/BarnOwl/wiki/Advanced-topic:-iddwrsSuffixRange) to explain why & when you'd want to increase its value:
+* `iddwrsSuffixRange = 9`
+
 ### Base path for account folders
 BarnOwl needs to know the base path where you will store files related to your Twitter account(s).  By default it will look first in the current directory; then it will look in the directory where BarnOwl.py resides; finally it will look for this option.  You can specify the base path here or you can specify a different base path for each account.
 * `BasePathForAccountFolders = /path/to/Twitter/accounts`
