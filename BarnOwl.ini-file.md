@@ -55,7 +55,7 @@ BarnOwl requires two authorization "tokens" for each Twitter account it will pro
 * `OAuthToken = value`
 * `OAuthSecret = value`
 
-You can specify a **unique** [base path for the account folder](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#base-path-for-account-folders) and/or a **unique** [maximum tweet length](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.defaults-file#maximum-tweet-length) here if needed:
+You can specify a **unique** [base path for the account folder](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#base-path-for-account-folders) and/or a **unique** [maximum tweet length](https://github.com/rsnbrgr/BarnOwl/wiki/BarnOwl.ini-file#maximum-tweet-length) here if needed:
 * `BasePathForAccountFolders = /path/to/Twitter/accounts`
 * `MaxTweetLength = 280`
 
